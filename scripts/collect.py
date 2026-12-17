@@ -53,7 +53,7 @@ def main():
                 if prev7 is None and age>=144: prev7=stars-int(snap["stars"][full])
                 if prev24 is not None and prev7 is not None: break
         hn_points,hn_count,hn_stories=hn_search(r.get("name",""),full)
-        projects.append({"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":prev7,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id")}))
+        projects.append({"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":prev7,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id")})
         time.sleep(0.08)
     snapshots.append({"at":NOW.isoformat(),"stars":current})
     snapshots=snapshots[-10:]

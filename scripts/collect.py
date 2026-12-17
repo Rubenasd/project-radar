@@ -250,5 +250,16 @@ def main():
     projects.sort(key=lambda p:(p.get("source","").startswith("Hacker News 外部"),p["is_hidden_gem"],p["hn_points"]>0,p["stars"]),reverse=True)
     meta={"generated_at":NOW.isoformat(),"project_count":len(projects),"github_project_count":sum(1 for p in projects if not p.get("full_name","").startswith("web:")),"external_candidate_count":sum(1 for p in projects if p.get("full_name","").startswith("web:")),"hidden_gem_count":sum(p["is_hidden_gem"] for p in projects),"sources":["GitHub Search API","Hacker News Algolia API（含外部网站/产品发现）","精选目录 README 链接解析"],"seed_directories":[{"name":name,"url":"https://github.com/"+slug} for name,slug in SEED_DIRECTORIES],"projects":projects}
     (DATA/"projects.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
+    # Keep one dated snapshot per Beijing calendar day for the daily archive calendar.
+    archive_dir=DATA/"archive"
+    archive_dir.mkdir(exist_ok=True)
+    local_date=(NOW+timedelta(hours=8)).date().isoformat()
+    archive_file=archive_dir/(local_date+".json")
+    archive_file.write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
+    archive_index=archive_dir/"index.json"
+    try: dates=json.loads(archive_index.read_text(encoding="utf-8")).get("dates",[])
+    except Exception: dates=[]
+    dates=sorted(set(dates+[local_date]))[-90:]
+    archive_index.write_text(json.dumps({"updated_at":NOW.isoformat(),"dates":dates},ensure_ascii=False,indent=2),encoding="utf-8")
     print("Collected",len(projects),"projects;",meta["hidden_gem_count"],"hidden-gem candidates at",NOW.isoformat())
 if __name__=="__main__": main()

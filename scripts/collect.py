@@ -1,4 +1,4 @@
-import json, os, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -32,7 +32,7 @@ def directory_candidates():
                 headers={**HEADERS,**AUTH,"Accept":"application/vnd.github.raw"})
             with urllib.request.urlopen(req,timeout=25) as response:
                 readme=response.read().decode("utf-8","replace")
-            for owner,name in __import__("re").findall(r"https?://github\\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)",readme):
+            for owner,name in __import__("re").findall(r"https?://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)",readme):
                 full=owner+"/"+name.rstrip(".,);]}")
                 low=full.lower()
                 if owner.lower() in {"sponsors","topics","collections","settings","orgs","marketplace"}: continue
@@ -53,6 +53,65 @@ def directory_candidates():
         time.sleep(.08)
     print("Resolved",len(resolved),"projects from curated directories")
     return resolved
+# High-confidence abuse / SEO patterns. These are exclusion rules, not quality rankings.
+BLOCK_TERMS = (
+    "crack", "cracked", "keygen", "key generator", "serial key", "kms activator",
+    "software activator", "pirated", "warez", "aimbot", "wallhack", "game cheat",
+    "game cheats", "cheat engine", "mod menu", "game hack", "frp bypass",
+    "samsung mtp", "mtp tool", "camtasia 2025"
+)
+SEO_PHRASES = (
+    "download full version", "free full version", "crack download",
+    "serial number", "license key", "activation key", "100% working",
+    "latest version download", "official download"
+)
+BRAND_BAIT = ("camtasia", "photoshop", "samsung", "office", "windows", "winrar", "autocad")
+
+def repo_quality(repo):
+    """Return (eligible, score, flags); never treat discovery as software verification."""
+    name = (repo.get("name") or "").lower()
+    desc = (repo.get("description") or "").lower()
+    topics = " ".join(repo.get("topics") or []).lower()
+    text = " ".join((name, desc, topics))
+    flags = []
+    if any(term in text for term in BLOCK_TERMS):
+        return False, 0, ["blocked_term"]
+    if any(term in desc for term in SEO_PHRASES):
+        return False, 0, ["seo_download_phrase"]
+    if re.search(r"\\b20(?:2[0-9]|3[0-5])\\b", name) and any(brand in name for brand in BRAND_BAIT):
+        return False, 0, ["brand_year_bait"]
+    # Repeated keyword stuffing is a strong SEO-farm signal.
+    words = re.findall(r"[a-z0-9]{3,}", desc)
+    if len(words) >= 12 and len(set(words)) / max(len(words), 1) < 0.48:
+        return False, 0, ["keyword_stuffing"]
+    score = 0
+    stars = int(repo.get("stargazers_count") or 0)
+    forks = int(repo.get("forks_count") or 0)
+    size = int(repo.get("size") or 0)
+    if repo.get("description"): score += 10
+    if repo.get("topics"): score += min(15, len(repo.get("topics") or []) * 3)
+    if repo.get("homepage"): score += 8
+    if repo.get("license"): score += 8
+    if repo.get("has_issues"): score += 5
+    if repo.get("has_wiki"): score += 2
+    if stars >= 10: score += 8
+    if stars >= 100: score += 8
+    if forks >= 5: score += 8
+    if size >= 100: score += 8
+    pushed = repo.get("pushed_at")
+    if pushed:
+        try:
+            age = (NOW - datetime.fromisoformat(pushed.replace("Z", "+00:00"))).days
+            score += 15 if age <= 90 else 8 if age <= 365 else 0
+        except Exception:
+            flags.append("invalid_push_date")
+    if not repo.get("description"): flags.append("missing_description")
+    if not repo.get("homepage"): flags.append("no_homepage")
+    if not repo.get("license"): flags.append("no_license")
+    if stars < 3 and forks == 0: flags.append("very_low_community_signal")
+    if size < 20: flags.append("tiny_repository")
+    return True, min(score, 100), flags
+
 def category(repo):
     text=" ".join([repo.get("name",""),repo.get("description") or ""]+repo.get("topics",[])).lower()
     if any(x in text for x in ["ai","llm","gpt","machine-learning","agent","模型","人工智能"]): return "AI"
@@ -106,9 +165,21 @@ def main():
     current={}
     projects=[]
     # Keep a useful blend: smaller projects first in the hidden-gem lane, then broader candidates.
-    candidates=sorted(found.values(),key=lambda r:(
+    eligible=[]
+    rejected=0
+    for repo in found.values():
+        ok, quality, flags = repo_quality(repo)
+        if not ok:
+            rejected += 1
+            continue
+        repo["_quality_score"] = quality
+        repo["_quality_flags"] = flags
+        eligible.append(repo)
+    print("Quality gate:",len(eligible),"eligible;",rejected,"rejected as spam / abuse")
+    candidates=sorted(eligible,key=lambda r:(
+      -int(r.get("_quality_score",0)),
       0 if "hidden" in r.get("_lanes",[]) else 1,
-      int(r.get("stargazers_count",0)),
+      -int(r.get("stargazers_count",0)),
       r.get("pushed_at") or ""
     ),reverse=False)[:160]
     for r in candidates[:120]:
@@ -124,7 +195,7 @@ def main():
         hn_points,hn_count,hn_stories=hn_search(r.get("name",""),full)
         lanes=r.get("_lanes",[])
         hidden=stars<=3000 and (("hidden" in lanes) or stars<=1200)
-        p={"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":prev7,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id"),"source":"精选目录 + GitHub Search" if "directory" in lanes else "GitHub Search","directory_sources":r.get("_directory_sources",[]),"homepage":r.get("homepage") or "","discovery_lanes":lanes,"is_hidden_gem":hidden,"video_angle":"用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。","verification_note":"发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"}
+        p={"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":prev7,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id"),"source":"精选目录 + GitHub Search" if "directory" in lanes else "GitHub Search","directory_sources":r.get("_directory_sources",[]),"homepage":r.get("homepage") or "","discovery_lanes":lanes,"is_hidden_gem":hidden,"quality_score":r.get("_quality_score",0),"quality_flags":r.get("_quality_flags",[]),"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。","verification_note":"发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"}
         projects.append(p)
         time.sleep(.06)
     snapshots.append({"at":NOW.isoformat(),"stars":current})

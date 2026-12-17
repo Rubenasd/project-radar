@@ -148,7 +148,8 @@ def main():
     # Broad discovery plus a deliberately low-star, recently maintained "hidden gem" lane.
     queries=[
       ("fresh",f"created:>{(NOW-timedelta(days=60)).date().isoformat()} stars:>=20 fork:false"),
-      ("active",f"pushed:>{(NOW-timedelta(days=14)).date().isoformat()} stars:>=100 fork:false"),\n      ("rising",f"pushed:>{recent} stars:>=500 fork:false"),
+      ("active",f"pushed:>{(NOW-timedelta(days=14)).date().isoformat()} stars:>=100 fork:false"),
+      ("rising",f"pushed:>{recent} stars:>=500 fork:false"),
       ("hidden",f"pushed:>{recent} stars:20..3000 fork:false"),
       ("hidden",f"created:>{(NOW-timedelta(days=180)).date().isoformat()} pushed:>{recent} stars:30..1500 fork:false topic:tool"),
       ("ai",f"pushed:>{recent} stars:20..3000 fork:false (topic:ai OR topic:llm OR topic:machine-learning)"),

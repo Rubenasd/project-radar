@@ -12,6 +12,7 @@ on:
       - "app.js"
       - ".github/workflows/**"
       - "requirements.txt"
+      - "video-radar/**"
 permissions:
   contents: write
   pages: write

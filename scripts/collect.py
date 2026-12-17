@@ -58,7 +58,7 @@ BLOCK_TERMS = (
     "crack", "cracked", "keygen", "key generator", "serial key", "kms activator",
     "software activator", "pirated", "warez", "aimbot", "wallhack", "game cheat",
     "game cheats", "cheat engine", "mod menu", "game hack", "frp bypass",
-    "samsung mtp", "mtp tool", "camtasia 2025"
+    "samsung mtp", "mtp tool", "camtasia 2025", "外挂", "破解", "免激活", "激活工具", "破解器", "注册码", "序列号", "盗版", "注入器", "游戏修改器"
 )
 SEO_PHRASES = (
     "download full version", "free full version", "crack download",
@@ -78,7 +78,7 @@ def repo_quality(repo):
         return False, 0, ["blocked_term"]
     if any(term in desc for term in SEO_PHRASES):
         return False, 0, ["seo_download_phrase"]
-    if re.search(r"\\b20(?:2[0-9]|3[0-5])\\b", name) and any(brand in name for brand in BRAND_BAIT):
+    if re.search(r"\b20(?:2[0-9]|3[0-5])\b", name) and any(brand in name for brand in BRAND_BAIT):
         return False, 0, ["brand_year_bait"]
     # Repeated keyword stuffing is a strong SEO-farm signal.
     words = re.findall(r"[a-z0-9]{3,}", desc)

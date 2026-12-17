@@ -130,6 +130,31 @@ def star_growth_history(full_name):
         print("Star history unavailable:",full_name,e)
         return {"growth1d":None,"growth7d":None,"growth30d":None,"growth_source":"unavailable"}
 
+def external_candidates():
+    """Discover non-GitHub products and websites from public Hacker News stories."""
+    searches=["Show HN tool","free software alternative","AI tool","Chrome extension","productivity app","useful website","open source alternative","automation tool"]
+    blocked=("youtube.com","youtu.be","twitter.com","x.com","reddit.com","linkedin.com","facebook.com","instagram.com","tiktok.com","news.ycombinator.com","github.com")
+    found={}
+    for term in searches:
+        try:
+            url="https://hn.algolia.com/api/v1/search?"+urllib.parse.urlencode({"query":term,"tags":"story","hitsPerPage":30,"numericFilters":"points>=2"})
+            for hit in get_json(url).get("hits",[]):
+                link=hit.get("url") or ""; title=(hit.get("title") or "").strip()
+                if not link or not title: continue
+                parsed=urllib.parse.urlparse(link); host=(parsed.netloc or "").lower().removeprefix("www.")
+                if parsed.scheme not in ("http","https") or not host or any(host==d or host.endswith("."+d) for d in blocked): continue
+                key=link.split("#",1)[0].rstrip("/")
+                if key not in found:
+                    points=int(hit.get("points") or 0)
+                    found[key]={"full_name":"web:"+host+parsed.path[:80],"name":title[:140],"description":(hit.get("story_text") or "").strip()[:500],"url":link,"homepage":link,"stars":0,"growth24h":None,"growth7d":None,"growth1d":None,"growth30d":None,"growth_source":"not_applicable","star_growth_rate7d":None,"updated_at":hit.get("created_at"),"language":None,"topics":[],"category":"other","hn_points":points,"hn_count":1,"hn_stories":[{"title":title,"url":link,"points":points}],"license":None,"source":"Hacker News 外部产品/网站发现","directory_sources":[],"discovery_lanes":["external_web"],"is_hidden_gem":False,"is_rising_star":False,"quality_score":None,"quality_flags":["external_site_not_verified"],"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"打开网站或产品，验证一个普通用户能完成的具体任务。","verification_note":"外部网站候选，需核验真实性、价格、隐私政策、可用性及短视频平台重复度。"}
+                else:
+                    found[key]["hn_points"]+=int(hit.get("points") or 0); found[key]["hn_count"]+=1
+        except Exception as e: print("External discovery failed:",term,e)
+        time.sleep(.15)
+    results=sorted(found.values(),key=lambda x:(x["hn_points"],x["hn_count"]),reverse=True)[:40]
+    print("Discovered",len(results),"non-GitHub website/product candidates")
+    return results
+
 def category(repo):
     text=" ".join([repo.get("name",""),repo.get("description") or ""]+repo.get("topics",[])).lower()
     if any(x in text for x in ["ai","llm","gpt","machine-learning","agent","模型","人工智能"]): return "AI"
@@ -219,10 +244,11 @@ def main():
         projects.append(p)
         time.sleep(.06)
     snapshots.append({"at":NOW.isoformat(),"stars":current})
-    snapshots=snapshots[-10:]
+    snapshots=snapshots[-40:]
     history_path.write_text(json.dumps({"snapshots":snapshots},ensure_ascii=False,indent=2),encoding="utf-8")
-    projects.sort(key=lambda p:(p["is_hidden_gem"],p["hn_points"]>0,p["stars"]),reverse=True)
-    meta={"generated_at":NOW.isoformat(),"project_count":len(projects),"hidden_gem_count":sum(p["is_hidden_gem"] for p in projects),"sources":["GitHub Search API","Hacker News Algolia API","精选目录 README 链接解析"],"seed_directories":[{"name":name,"url":"https://github.com/"+slug} for name,slug in SEED_DIRECTORIES],"projects":projects}
+    projects.extend(external_candidates())
+    projects.sort(key=lambda p:(p.get("source","").startswith("Hacker News 外部"),p["is_hidden_gem"],p["hn_points"]>0,p["stars"]),reverse=True)
+    meta={"generated_at":NOW.isoformat(),"project_count":len(projects),"github_project_count":sum(1 for p in projects if not p.get("full_name","").startswith("web:")),"external_candidate_count":sum(1 for p in projects if p.get("full_name","").startswith("web:")),"hidden_gem_count":sum(p["is_hidden_gem"] for p in projects),"sources":["GitHub Search API","Hacker News Algolia API（含外部网站/产品发现）","精选目录 README 链接解析"],"seed_directories":[{"name":name,"url":"https://github.com/"+slug} for name,slug in SEED_DIRECTORIES],"projects":projects}
     (DATA/"projects.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Collected",len(projects),"projects;",meta["hidden_gem_count"],"hidden-gem candidates at",NOW.isoformat())
 if __name__=="__main__": main()

@@ -112,6 +112,24 @@ def repo_quality(repo):
     if size < 20: flags.append("tiny_repository")
     return True, min(score, 100), flags
 
+def star_growth_history(full_name):
+    """Use GitHub's privacy-safe aggregated star history; no individual stargazer data."""
+    try:
+        payload=get_json("https://api.github.com/repos/"+full_name+"/stargazers/history?per_page=30",AUTH)
+        daily={}
+        for week in payload:
+            start=datetime.fromtimestamp(int(week.get("week",0)),timezone.utc).date()
+            for offset,count in enumerate(week.get("days",[])):
+                daily[start+timedelta(days=offset)]=int(count or 0)
+        today=NOW.date()
+        g1=sum(v for d,v in daily.items() if d>=today-timedelta(days=1) and d<=today)
+        g7=sum(v for d,v in daily.items() if d>today-timedelta(days=7) and d<=today)
+        g30=sum(v for d,v in daily.items() if d>today-timedelta(days=30) and d<=today)
+        return {"growth1d":g1,"growth7d":g7,"growth30d":g30,"growth_source":"GitHub daily star history"}
+    except Exception as e:
+        print("Star history unavailable:",full_name,e)
+        return {"growth1d":None,"growth7d":None,"growth30d":None,"growth_source":"unavailable"}
+
 def category(repo):
     text=" ".join([repo.get("name",""),repo.get("description") or ""]+repo.get("topics",[])).lower()
     if any(x in text for x in ["ai","llm","gpt","machine-learning","agent","模型","人工智能"]): return "AI"
@@ -130,7 +148,7 @@ def main():
     # Broad discovery plus a deliberately low-star, recently maintained "hidden gem" lane.
     queries=[
       ("fresh",f"created:>{(NOW-timedelta(days=60)).date().isoformat()} stars:>=20 fork:false"),
-      ("active",f"pushed:>{(NOW-timedelta(days=14)).date().isoformat()} stars:>=100 fork:false"),
+      ("active",f"pushed:>{(NOW-timedelta(days=14)).date().isoformat()} stars:>=100 fork:false"),\n      ("rising",f"pushed:>{recent} stars:>=500 fork:false"),
       ("hidden",f"pushed:>{recent} stars:20..3000 fork:false"),
       ("hidden",f"created:>{(NOW-timedelta(days=180)).date().isoformat()} pushed:>{recent} stars:30..1500 fork:false topic:tool"),
       ("ai",f"pushed:>{recent} stars:20..3000 fork:false (topic:ai OR topic:llm OR topic:machine-learning)"),
@@ -192,10 +210,10 @@ def main():
                 if prev24 is None and age>=20: prev24=stars-int(snap["stars"][full])
                 if prev7 is None and age>=144: prev7=stars-int(snap["stars"][full])
                 if prev24 is not None and prev7 is not None: break
-        hn_points,hn_count,hn_stories=hn_search(r.get("name",""),full)
+        hn_points,hn_count,hn_stories=hn_search(r.get("name",""),full)\n        star_history=star_growth_history(full)
         lanes=r.get("_lanes",[])
         hidden=stars<=3000 and (("hidden" in lanes) or stars<=1200)
-        p={"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":prev7,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id"),"source":"精选目录 + GitHub Search" if "directory" in lanes else "GitHub Search","directory_sources":r.get("_directory_sources",[]),"homepage":r.get("homepage") or "","discovery_lanes":lanes,"is_hidden_gem":hidden,"quality_score":r.get("_quality_score",0),"quality_flags":r.get("_quality_flags",[]),"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。","verification_note":"发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"}
+        p={"full_name":full,"name":r.get("name"),"description":r.get("description") or "","url":r.get("html_url"),"stars":stars,"growth24h":prev24,"growth7d":star_history.get("growth7d") if star_history.get("growth7d") is not None else prev7,"growth1d":star_history.get("growth1d"),"growth30d":star_history.get("growth30d"),"growth_source":star_history.get("growth_source"),"star_growth_rate7d":round((star_history.get("growth7d") or 0)/max(stars-(star_history.get("growth7d") or 0),1)*100,2) if star_history.get("growth7d") is not None else None,"updated_at":r.get("pushed_at") or r.get("updated_at"),"language":r.get("language"),"topics":r.get("topics",[]),"category":category(r),"hn_points":hn_points,"hn_count":hn_count,"hn_stories":hn_stories,"license":(r.get("license") or {}).get("spdx_id"),"source":"精选目录 + GitHub Search" if "directory" in lanes else "GitHub Search","directory_sources":r.get("_directory_sources",[]),"homepage":r.get("homepage") or "","discovery_lanes":lanes,"is_hidden_gem":hidden,"is_rising_star":bool(star_history.get("growth7d") is not None and star_history.get("growth7d",0)>=15 and (star_history.get("growth7d",0)/max(stars-star_history.get("growth7d",0),1))>=0.02),"quality_score":r.get("_quality_score",0),"quality_flags":r.get("_quality_flags",[]),"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。","verification_note":"发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"}
         projects.append(p)
         time.sleep(.06)
     snapshots.append({"at":NOW.isoformat(),"stars":current})

@@ -161,8 +161,8 @@ def category(repo):
     groups=[
       ("AI",["agent skill","agent-skills","claude skill","mcp","llm","gpt","ai ","ai-","artificial intelligence","machine-learning","machine learning","prompt","人工智能","大模型","智能体","技能包"]),
       ("network",["cloud drive","cloud storage","nas","alist","openlist","aria2","motrix","download manager","downloader","file transfer","localsend","网盘","下载加速","下载器","文件传输","网络加速","同步盘"]),
-      ("fun",["game","小游戏","小游戏","funny","joke","prank","meme","toy","desktop pet","virtual pet","screensaver","摸鱼","宠物","解压","小游戏"]),
-      ("magic",["wallpaper","desktop customization","desktop pet","screen effect","visualizer","live wallpaper","奇特","创意软件","桌面美化","动态壁纸","屏幕特效"]),
+      ("fun",["game","小游戏","funny","joke","prank","meme","toy","摸鱼","解压","interactive game","online game","neal.fun"]),
+      ("magic",["wallpaper","desktop customization","desktop pet","virtual pet","screensaver","screen effect","visualizer","live wallpaper","奇特","创意软件","桌面美化","动态壁纸","屏幕特效"]),
       ("productivity",["productivity","workflow","automation","clipboard","launcher","window manager","keyboard shortcut","batch rename","效率","自动化","快捷启动","剪贴板","批量重命名"]),
       ("practical",["utility","converter","compress","ocr","pdf","backup","cleaner","optimizer","file search","password manager","privacy","工具","转换","压缩","识别","备份","清理","搜索","隐私"])
     ]

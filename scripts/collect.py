@@ -146,7 +146,7 @@ def external_candidates():
                 key=link.split("#",1)[0].rstrip("/")
                 if key not in found:
                     points=int(hit.get("points") or 0)
-                    found[key]={"full_name":"web:"+host+parsed.path[:80],"name":title[:140],"description":(hit.get("story_text") or "").strip()[:500],"url":link,"homepage":link,"stars":0,"growth24h":None,"growth7d":None,"growth1d":None,"growth30d":None,"growth_source":"not_applicable","star_growth_rate7d":None,"updated_at":hit.get("created_at"),"language":None,"topics":[],"category":"other","hn_points":points,"hn_count":1,"hn_stories":[{"title":title,"url":link,"points":points}],"license":None,"source":"Hacker News 外部产品/网站发现","directory_sources":[],"discovery_lanes":["external_web"],"is_hidden_gem":False,"is_rising_star":False,"quality_score":None,"quality_flags":["external_site_not_verified"],"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"打开网站或产品，验证一个普通用户能完成的具体任务。","verification_note":"外部网站候选，需核验真实性、价格、隐私政策、可用性及短视频平台重复度。"}
+                    found[key]={"full_name":"web:"+host+parsed.path[:80],"name":title[:140],"description":(hit.get("story_text") or "").strip()[:500],"url":link,"homepage":link,"stars":0,"growth24h":None,"growth7d":None,"growth1d":None,"growth30d":None,"growth_source":"not_applicable","star_growth_rate7d":None,"updated_at":hit.get("created_at"),"language":None,"topics":[],"category":category({"name":title,"description":(hit.get("story_text") or ""),"topics":[]}),"hn_points":points,"hn_count":1,"hn_stories":[{"title":title,"url":link,"points":points}],"license":None,"source":"Hacker News 外部产品/网站发现","directory_sources":[],"discovery_lanes":["external_web"],"is_hidden_gem":False,"is_rising_star":False,"quality_score":None,"quality_flags":["external_site_not_verified"],"review_status":"needs_human_verification","safe_to_download":False,"video_angle":"打开网站或产品，验证一个普通用户能完成的具体任务。","verification_note":"外部网站候选，需核验真实性、价格、隐私政策、可用性及短视频平台重复度。"}
                 else:
                     found[key]["hn_points"]+=int(hit.get("points") or 0); found[key]["hn_count"]+=1
         except Exception as e: print("External discovery failed:",term,e)
@@ -181,7 +181,23 @@ def deduplicate_daily(projects):
     seen_path=DATA/"seen-items.json"
     try: history=json.loads(seen_path.read_text(encoding="utf-8"))
     except Exception: history={}
+    # Seed the guard from earlier daily archives when enabling dedup for the first time.
+    if not history:
+        for archived in (DATA/"archive").glob("????-??-??.json"):
+            try:
+                archived_date=datetime.strptime(archived.stem,"%Y-%m-%d").replace(tzinfo=timezone.utc)
+                archived_data=json.loads(archived.read_text(encoding="utf-8"))
+                for old_item in archived_data.get("projects",[]):
+                    old_full=(old_item.get("full_name") or "").strip().lower()
+                    old_url=(old_item.get("url") or old_item.get("homepage") or "").strip()
+                    if old_full.startswith("web:"):
+                        old_parsed=urllib.parse.urlsplit(old_url)
+                        old_key="web:"+(old_parsed.netloc or "").lower().removeprefix("www.")+old_parsed.path.rstrip("/")
+                    else: old_key="repo:"+old_full if old_full else "url:"+old_url.lower().split("#",1)[0].rstrip("/")
+                    if old_key: history[old_key]={"name":old_item.get("name") or old_full,"url":old_url,"first_seen":archived_date.isoformat(),"last_seen":archived_date.isoformat(),"appearances":1}
+            except Exception as e: print("Archive dedup seed skipped:",archived,e)
     cutoff=NOW-timedelta(days=30)
+    beijing_date=(NOW+timedelta(hours=8)).date()
     active={}
     for key,value in history.items():
         try:
@@ -205,9 +221,14 @@ def deduplicate_daily(projects):
             continue
         batch.add(key)
         if key in active:
-            repeated+=1
+            last=datetime.fromisoformat(active[key]["last_seen"].replace("Z","+00:00"))
+            if last.tzinfo is None: last=last.replace(tzinfo=timezone.utc)
             active[key]["last_seen"]=NOW.isoformat()
             active[key]["appearances"]=int(active[key].get("appearances",1))+1
+            # Keep same-day reruns stable; suppress only discoveries from earlier days.
+            if (last+timedelta(hours=8)).date()==beijing_date:
+                unique.append(p)
+            else: repeated+=1
             continue
         active[key]={"name":p.get("name") or full,"url":url,"first_seen":NOW.isoformat(),"last_seen":NOW.isoformat(),"appearances":1}
         unique.append(p)

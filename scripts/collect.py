@@ -156,11 +156,19 @@ def external_candidates():
     return results
 
 def category(repo):
+    """Classify discoveries into the six Resource Daily editorial lanes."""
     text=" ".join([repo.get("name",""),repo.get("description") or ""]+repo.get("topics",[])).lower()
-    if any(x in text for x in ["ai","llm","gpt","machine-learning","agent","模型","人工智能"]): return "AI"
-    if any(x in text for x in ["productivity","notes","todo","workflow","automation","效率","笔记"]): return "productivity"
-    if any(x in text for x in ["developer","devtool","cli","ide","editor","terminal","api","sdk"]): return "developer"
-    return "other"
+    groups=[
+      ("AI",["agent skill","agent-skills","claude skill","mcp","llm","gpt","ai ","ai-","artificial intelligence","machine-learning","machine learning","prompt","人工智能","大模型","智能体","技能包"]),
+      ("network",["cloud drive","cloud storage","nas","alist","openlist","aria2","motrix","download manager","downloader","file transfer","localsend","网盘","下载加速","下载器","文件传输","网络加速","同步盘"]),
+      ("fun",["game","小游戏","小游戏","funny","joke","prank","meme","toy","desktop pet","virtual pet","screensaver","摸鱼","宠物","解压","小游戏"]),
+      ("magic",["wallpaper","desktop customization","desktop pet","screen effect","visualizer","live wallpaper","奇特","创意软件","桌面美化","动态壁纸","屏幕特效"]),
+      ("productivity",["productivity","workflow","automation","clipboard","launcher","window manager","keyboard shortcut","batch rename","效率","自动化","快捷启动","剪贴板","批量重命名"]),
+      ("practical",["utility","converter","compress","ocr","pdf","backup","cleaner","optimizer","file search","password manager","privacy","工具","转换","压缩","识别","备份","清理","搜索","隐私"])
+    ]
+    for lane,terms in groups:
+        if any(term in text for term in terms): return lane
+    return "magic"
 def hn_search(name,full_name):
     try:
         query=urllib.parse.quote(full_name)
@@ -168,6 +176,45 @@ def hn_search(name,full_name):
         if not hits and name: hits=get_json("https://hn.algolia.com/api/v1/search?query="+urllib.parse.quote(name)+"&tags=story").get("hits",[])
         return sum(int(x.get("points") or 0) for x in hits[:10]),len(hits),[{"title":x.get("title"),"url":x.get("url") or ("https://news.ycombinator.com/item?id="+str(x.get("objectID"))),"points":x.get("points",0)} for x in hits[:5]]
     except Exception: return 0,0,[]
+def deduplicate_daily(projects):
+    """Suppress exact discoveries already shown in the previous 30 days."""
+    seen_path=DATA/"seen-items.json"
+    try: history=json.loads(seen_path.read_text(encoding="utf-8"))
+    except Exception: history={}
+    cutoff=NOW-timedelta(days=30)
+    active={}
+    for key,value in history.items():
+        try:
+            last=datetime.fromisoformat(value.get("last_seen","").replace("Z","+00:00"))
+            if last.tzinfo is None: last=last.replace(tzinfo=timezone.utc)
+            if last>=cutoff: active[key]=value
+        except Exception: continue
+    unique=[]; batch=set(); repeated=0
+    for p in projects:
+        full=(p.get("full_name") or "").strip().lower()
+        url=(p.get("url") or p.get("homepage") or "").strip()
+        if full.startswith("web:"):
+            parsed=urllib.parse.urlsplit(url)
+            host=(parsed.netloc or "").lower().removeprefix("www.")
+            path=parsed.path.rstrip("/")
+            key="web:"+host+path
+        else:
+            key="repo:"+full if full else "url:"+url.lower().split("#",1)[0].rstrip("/")
+        if not key or key in batch:
+            repeated+=1
+            continue
+        batch.add(key)
+        if key in active:
+            repeated+=1
+            active[key]["last_seen"]=NOW.isoformat()
+            active[key]["appearances"]=int(active[key].get("appearances",1))+1
+            continue
+        active[key]={"name":p.get("name") or full,"url":url,"first_seen":NOW.isoformat(),"last_seen":NOW.isoformat(),"appearances":1}
+        unique.append(p)
+    seen_path.write_text(json.dumps(active,ensure_ascii=False,indent=2),encoding="utf-8")
+    print("Duplicate guard:",len(unique),"new;",repeated,"repeated/duplicate candidates suppressed")
+    return unique
+
 def main():
     recent=(NOW-timedelta(days=30)).date().isoformat()
     # Broad discovery plus a deliberately low-star, recently maintained "hidden gem" lane.
@@ -247,8 +294,9 @@ def main():
     snapshots=snapshots[-40:]
     history_path.write_text(json.dumps({"snapshots":snapshots},ensure_ascii=False,indent=2),encoding="utf-8")
     projects.extend(external_candidates())
-    projects.sort(key=lambda p:(p.get("source","").startswith("Hacker News 外部"),p["is_hidden_gem"],p["hn_points"]>0,p["stars"]),reverse=True)
-    meta={"generated_at":NOW.isoformat(),"project_count":len(projects),"github_project_count":sum(1 for p in projects if not p.get("full_name","").startswith("web:")),"external_candidate_count":sum(1 for p in projects if p.get("full_name","").startswith("web:")),"hidden_gem_count":sum(p["is_hidden_gem"] for p in projects),"sources":["GitHub Search API","Hacker News Algolia API（含外部网站/产品发现）","精选目录 README 链接解析"],"seed_directories":[{"name":name,"url":"https://github.com/"+slug} for name,slug in SEED_DIRECTORIES],"projects":projects}
+    projects=deduplicate_daily(projects)
+    projects.sort(key=lambda p:(p.get("source","").startswith("Hacker News 外部"),p.get("category") in ("magic","fun"),p.get("is_hidden_gem"),p.get("hn_points",0),p.get("stars",0)),reverse=True)
+    meta={"generated_at":NOW.isoformat(),"project_count":len(projects),"github_project_count":sum(1 for p in projects if not p.get("full_name","").startswith("web:")),"duplicate_guard":"30-day cooldown by canonical repository/site URL","external_candidate_count":sum(1 for p in projects if p.get("full_name","").startswith("web:")),"hidden_gem_count":sum(p["is_hidden_gem"] for p in projects),"sources":["GitHub Search API","Hacker News Algolia API（含外部网站/产品发现）","精选目录 README 链接解析"],"seed_directories":[{"name":name,"url":"https://github.com/"+slug} for name,slug in SEED_DIRECTORIES],"projects":projects}
     (DATA/"projects.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
     # Keep one dated snapshot per Beijing calendar day for the daily archive calendar.
     archive_dir=DATA/"archive"

@@ -1,0 +1,3483 @@
+{
+  "generated_at": "2026-12-22T02:47:05.298891+00:00",
+  "project_count": 52,
+  "github_project_count": 52,
+  "duplicate_guard": "30-day cooldown by canonical repository/site URL",
+  "external_candidate_count": 0,
+  "hidden_gem_count": 29,
+  "sources": [
+    "GitHub Search API",
+    "Hacker News Algolia API（含外部网站/产品发现）",
+    "精选目录 README 链接解析"
+  ],
+  "seed_directories": [
+    {
+      "name": "HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub"
+    },
+    {
+      "name": "awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+    },
+    {
+      "name": "awesome-curated",
+      "url": "https://github.com/JuanTorchia/awesome-curated"
+    },
+    {
+      "name": "awesome-tools",
+      "url": "https://github.com/kritagyadubey/awesome-tools"
+    },
+    {
+      "name": "trending-open-sources",
+      "url": "https://github.com/tawanorg/trending-open-sources"
+    },
+    {
+      "name": "awesome-free-tools",
+      "url": "https://github.com/leoraclet/awesome-free-tools"
+    }
+  ],
+  "projects": [
+    {
+      "full_name": "Cawlumm/lyftr",
+      "name": "lyftr",
+      "description": "Self-hosted fitness tracker. Log workouts, track nutrition, and monitor progress. Docker deployment, mobile-friendly.",
+      "url": "https://github.com/Cawlumm/lyftr",
+      "stars": 386,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 0,
+      "growth30d": 13,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.78,
+      "updated_at": "2026-12-22T02:35:46Z",
+      "language": "TypeScript",
+      "topics": [
+        "docker",
+        "fitness",
+        "go",
+        "gym",
+        "health",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "strength-training",
+        "workout-tracker"
+      ],
+      "category": "magic",
+      "hn_points": 7413,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Lyft Fare Estimate",
+          "url": "https://lyftrideestimate.com/",
+          "points": 2
+        },
+        {
+          "title": "LibreTaxi – A free and open source alternative to Uber and Lyft",
+          "url": "http://libretaxi.org/",
+          "points": 1275
+        },
+        {
+          "title": "Uber's playbook for sabotaging Lyft",
+          "url": "http://www.theverge.com/2014/8/26/6067663/this-is-ubers-playbook-for-sabotaging-lyft",
+          "points": 1224
+        },
+        {
+          "title": "ColorBox by Lyft Design",
+          "url": "https://www.colorbox.io",
+          "points": 907
+        },
+        {
+          "title": "Uber and Lyft ordered by California judge to classify drivers as employees",
+          "url": "https://www.theverge.com/2020/8/10/21362460/uber-lyft-drivers-employees-california-court-ruling",
+          "points": 769
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://lyftr-app.pages.dev",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "withmarfa/marfa",
+      "name": "marfa",
+      "description": "A typed, self-hosted data layer for structured personal data, built to make that data usable anywhere.",
+      "url": "https://github.com/withmarfa/marfa",
+      "stars": 212,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 4,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.47,
+      "updated_at": "2026-12-22T02:35:52Z",
+      "language": "Rust",
+      "topics": [
+        "api",
+        "cli",
+        "data-layer",
+        "developer-tools",
+        "personal-data",
+        "rust",
+        "self-hosted",
+        "typed-data"
+      ],
+      "category": "magic",
+      "hn_points": 524,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Marfa Public Radio Puts You to Sleep",
+          "url": "https://www.marfapublicradio.org/podcast/marfa-public-radio-puts-you-to-sleep",
+          "points": 417
+        },
+        {
+          "title": "Gibellina, known as \"Sicily’s Marfa\", is looking for a revival",
+          "url": "https://www.atlasobscura.com/articles/gibellina-failed-modernist-utopia",
+          "points": 71
+        },
+        {
+          "title": "Prada Marfa",
+          "url": "https://en.wikipedia.org/wiki/Prada_Marfa",
+          "points": 3
+        },
+        {
+          "title": "Texas Marfa lights mystery",
+          "url": "https://www.bbc.com/reel/video/p05tqcxs/the-mysterious-ghost-lights-of-marfa-texas",
+          "points": 3
+        },
+        {
+          "title": "Prada Marfa",
+          "url": "https://en.wikipedia.org/wiki/Prada_Marfa",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "docs.marfa.so",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "alexbates/Tamari",
+      "name": "Tamari",
+      "description": "A fully-featured recipe manager web application built using Python and the Flask Framework.",
+      "url": "https://github.com/alexbates/Tamari",
+      "stars": 151,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 3,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.34,
+      "updated_at": "2026-12-22T02:29:51Z",
+      "language": "Python",
+      "topics": [
+        "cooking",
+        "cooking-recipes",
+        "docker",
+        "flask",
+        "meal-planner",
+        "recipe-app",
+        "recipe-manager",
+        "self-hosted",
+        "shopping-list"
+      ],
+      "category": "magic",
+      "hn_points": 300,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Juan Tamariz, the godfather of close-up card magic",
+          "url": "https://www.nytimes.com/2023/01/02/magazine/juan-tamariz-magic.html",
+          "points": 191
+        },
+        {
+          "title": "Launch HN: Tamarind Bio (YC W24) – AI Inference Provider for Drug Discovery",
+          "url": "https://news.ycombinator.com/item?id=46515777",
+          "points": 85
+        },
+        {
+          "title": "Juan Tamariz dies at 83, magician who turned card magic into popular phenomenon",
+          "url": "https://www.democrata.es/en/current-events/juan-tamariz-dies-at-83-the-magician-who-turned-card-magic-into-a-popular-phenomenon/",
+          "points": 7
+        },
+        {
+          "title": "Meet QVM, the new Tamarin VM contributed to Mozilla (written in Forth)",
+          "url": "http://www.onflex.org/ted/2007/12/meet-qvm-new-tamarin-vm-contributed-to.php",
+          "points": 4
+        },
+        {
+          "title": "Tamarin-C: Hardware hacking tooling for the new iPhone generation (USB-C Debug) [video]",
+          "url": "https://media.ccc.de/v/37c3-12074-apple_s_iphone_15_under_the_c",
+          "points": 3
+        }
+      ],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://tamariapp.com",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "mattrax/Mattrax",
+      "name": "Mattrax",
+      "description": "MDM without surprises",
+      "url": "https://github.com/mattrax/Mattrax",
+      "stars": 129,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 1,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.78,
+      "updated_at": "2026-12-22T02:43:48Z",
+      "language": "Rust",
+      "topics": [
+        "android",
+        "android-mdm",
+        "apple-mdm",
+        "device-management",
+        "macos",
+        "mdm",
+        "windows",
+        "windows-mdm"
+      ],
+      "category": "magic",
+      "hn_points": 179,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "Show HN: Open Source Cloud Costs Monitoring in Docker",
+          "url": "https://github.com/mattray/opencost/blob/docker-ui/demo/README.md",
+          "points": 19
+        },
+        {
+          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
+          "url": "https://news.ycombinator.com/item?id=50548660",
+          "points": 160
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://mattrax.app",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "zeabur-oss/zeabur",
+      "name": "zeabur",
+      "description": "Deploy apps on your own server from Git, Docker Compose or an app template. Runs on Kubernetes.",
+      "url": "https://github.com/zeabur-oss/zeabur",
+      "stars": 778,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 1,
+      "growth30d": 86,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.78,
+      "updated_at": "2026-12-22T02:34:09Z",
+      "language": "Rust",
+      "topics": [
+        "databases",
+        "deployment",
+        "docker-compose",
+        "git-deploy",
+        "homelab",
+        "kubernetes",
+        "paas",
+        "self-hosted",
+        "self-hosting",
+        "zeabur"
+      ],
+      "category": "magic",
+      "hn_points": 152,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Zeabur: A new PaaS platform deploy service with one click",
+          "url": "https://zeabur.com/",
+          "points": 10
+        },
+        {
+          "title": "Zeabur",
+          "url": "https://zeabur.com",
+          "points": 5
+        },
+        {
+          "title": "Zeabur is closing. Where should you go?",
+          "url": "https://neatread.net/zeabur-is-closing-where-should-you-go",
+          "points": 4
+        },
+        {
+          "title": "Zeabur is shutting down: what happens next",
+          "url": "https://zeabur.com/blogs/zeabur-is-shutting-down",
+          "points": 3
+        },
+        {
+          "title": "Show HN: Run your RSS3 Node on Zeabur with one click",
+          "url": "https://zeabur.com/blogs/run-your-rss3-node-with-one-click",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://oss.zeabur.com/zeabur",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "1homsi/thehumanbox",
+      "name": "thehumanbox",
+      "description": "Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in Rust and WebAssembly, runs entirely on your device.",
+      "url": "https://github.com/1homsi/thehumanbox",
+      "stars": 206,
+      "growth24h": null,
+      "growth7d": 10,
+      "growth1d": 1,
+      "growth30d": 64,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 5.1,
+      "updated_at": "2026-12-22T02:44:42Z",
+      "language": "Rust",
+      "topics": [
+        "agent-based-simulation",
+        "alife",
+        "artificial-life",
+        "browser-game",
+        "civilization",
+        "electron",
+        "emergent-behavior",
+        "game",
+        "open-source-game",
+        "procedural-generation",
+        "react",
+        "rust",
+        "rust-gamedev",
+        "sandbox",
+        "sandbox-game",
+        "simulation",
+        "wasm",
+        "webassembly",
+        "worldbuilding"
+      ],
+      "category": "fun",
+      "hn_points": 53,
+      "hn_count": 14,
+      "hn_stories": [
+        {
+          "title": "Proof of Concept to Test Humanoid Robots",
+          "url": "https://thehumanoid.ai/humanoid-and-siemens-completed-a-proof-of-concept-to-test-humanoidrobots-in-industrial-logistics/",
+          "points": 18
+        },
+        {
+          "title": "Robots in Half Marathon at China",
+          "url": "https://twitter.com/TheHumanoidHub/status/1913395610138579143",
+          "points": 10
+        },
+        {
+          "title": "KinetIQ Ascend: Toward 100% Reliable Manipulation and Superhuman Speed",
+          "url": "https://thehumanoid.ai/technology/kinetiq-ascend/",
+          "points": 5
+        },
+        {
+          "title": "The Math Gender Gap Explained",
+          "url": "http://blog.newsweek.com/blogs/thehumancondition/archive/2009/06/01/sharon-begley-the-math-gender-gap-explained.aspx",
+          "points": 4
+        },
+        {
+          "title": "The things I miss from the world",
+          "url": "https://thehumansource.com/",
+          "points": 4
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://thehumanbox.com",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "mzyui/proxy-list",
+      "name": "proxy-list",
+      "description": "Free HTTP, SOCKS4 & SOCKS5 proxy lists — 560k+ proxies aggregated from 11 sources, refreshed every 3 hours. Download as txt, JSON or CSV.",
+      "url": "https://github.com/mzyui/proxy-list",
+      "stars": 205,
+      "growth24h": null,
+      "growth7d": 22,
+      "growth1d": 2,
+      "growth30d": 22,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 12.02,
+      "updated_at": "2026-12-22T02:42:34Z",
+      "language": "Rust",
+      "topics": [
+        "free-proxy",
+        "http-proxy",
+        "proxy",
+        "proxy-list",
+        "proxy-server",
+        "rust",
+        "socks4",
+        "socks5",
+        "socks5-proxy",
+        "web-scraping"
+      ],
+      "category": "magic",
+      "hn_points": 22,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Proxly: A tiny/simple javascript lib to proxy list of objects/functions",
+          "url": "https://github.com/pshihn/proxly",
+          "points": 5
+        },
+        {
+          "title": "Free Proxy List 2026",
+          "url": "https://momoproxy.com/free-proxy-list",
+          "points": 3
+        },
+        {
+          "title": "Show HN: Check proxy lists with Node.js",
+          "url": "https://github.com/256cats/check-proxy",
+          "points": 3
+        },
+        {
+          "title": "Ask HN: How would you build a proxy list with current tech",
+          "url": "https://news.ycombinator.com/item?id=16375522",
+          "points": 2
+        },
+        {
+          "title": "Free Proxy List with Daily Testing and Geo Access Info",
+          "url": "https://proxysniper.com/",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://mzyui.github.io/proxy-list/",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "iplocate/free-proxy-list",
+      "name": "free-proxy-list",
+      "description": "⚡️ Free Verified HTTP, SOCKS5, & SOCKS4 Proxy List ⏰ Updated every 30 minutes",
+      "url": "https://github.com/iplocate/free-proxy-list",
+      "stars": 446,
+      "growth24h": 4,
+      "growth7d": 7,
+      "growth1d": 0,
+      "growth30d": 41,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.59,
+      "updated_at": "2026-12-22T02:43:11Z",
+      "language": null,
+      "topics": [
+        "anonymity",
+        "anonymous",
+        "free-proxy",
+        "free-proxy-list",
+        "http",
+        "http-proxy",
+        "https-proxy",
+        "proxies",
+        "proxies-list",
+        "proxy",
+        "proxy-list",
+        "proxy-scraper",
+        "proxy-server",
+        "scraping",
+        "socks",
+        "socks-proxy",
+        "socks4-proxy",
+        "socks5",
+        "socks5-proxy"
+      ],
+      "category": "magic",
+      "hn_points": 18,
+      "hn_count": 8,
+      "hn_stories": [
+        {
+          "title": "Free Proxy List 2026",
+          "url": "https://momoproxy.com/free-proxy-list",
+          "points": 3
+        },
+        {
+          "title": "Free Proxy List with Daily Testing and Geo Access Info",
+          "url": "https://proxysniper.com/",
+          "points": 2
+        },
+        {
+          "title": "Free proxy list",
+          "url": "http://skyul.com/proxy_list",
+          "points": 2
+        },
+        {
+          "title": "GitHub – proxifly/free-proxy-list: Free HTTP, SOCKS4, & SOCKS5 Proxy List",
+          "url": "https://github.com/proxifly/free-proxy-list",
+          "points": 1
+        },
+        {
+          "title": "Show HN: Hola Free Proxy List",
+          "url": "https://github.com/Snawoot/hola-proxy-list",
+          "points": 1
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.iplocate.io",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "bjankord/style-guide-boilerplate",
+      "name": "style-guide-boilerplate",
+      "description": "A tool for crafting living style guides. ",
+      "url": "https://github.com/bjankord/style-guide-boilerplate",
+      "stars": 1934,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 2,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-22T02:43:40Z",
+      "language": "JavaScript",
+      "topics": [
+        "boilerplate",
+        "css",
+        "html",
+        "javascript",
+        "style-guide"
+      ],
+      "category": "magic",
+      "hn_points": 6,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "Bjankord/Style-Guide-Boilerplate",
+          "url": "https://github.com/bjankord/Style-Guide-Boilerplate",
+          "points": 1
+        },
+        {
+          "title": "Style guide boilerplate",
+          "url": "http://bjankord.github.io/Style-Guide-Boilerplate/",
+          "points": 5
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "http://bjankord.github.io/style-guide-boilerplate/",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "screentinker/screentinker",
+      "name": "screentinker",
+      "description": "Open-source digital signage management software. Control content on TVs, displays, and kiosks from anywhere.",
+      "url": "https://github.com/screentinker/screentinker",
+      "stars": 331,
+      "growth24h": null,
+      "growth7d": 9,
+      "growth1d": 4,
+      "growth30d": 58,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.8,
+      "updated_at": "2026-12-22T01:56:13Z",
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "cms",
+        "digital-signage",
+        "fire-tv",
+        "kiosk",
+        "nodejs",
+        "open-source",
+        "raspberry-pi",
+        "self-hosted",
+        "signage",
+        "sqlite"
+      ],
+      "category": "magic",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "ScreenTinker – open-source remote digital signage for your own TVs",
+          "url": "https://github.com/screentinker/screentinker",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://screentinker.com",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "paulneja/Waiti-Linux",
+      "name": "Waiti-Linux",
+      "description": "Real Linux 7.2.4 running natively on the ESP32-S3's Xtensa cores (not emulated), with working WiFi and the chip's hardware RSA accelerator exposed to the Linux Crypto API and fork(). One flashable image; 16MB flash / 8MB PSRAM; NOMMU; STA-only.",
+      "url": "https://github.com/paulneja/Waiti-Linux",
+      "stars": 273,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 1,
+      "growth30d": 50,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.25,
+      "updated_at": "2026-12-22T02:43:39Z",
+      "language": "C",
+      "topics": [
+        "buildroot",
+        "crypto",
+        "esp32",
+        "esp32-s3",
+        "linux",
+        "nommu",
+        "xtensa"
+      ],
+      "category": "magic",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://waitilinux.org/",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "apache/echarts",
+      "name": "echarts",
+      "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+      "url": "https://github.com/apache/echarts",
+      "stars": 68008,
+      "growth24h": null,
+      "growth7d": 67,
+      "growth1d": 10,
+      "growth30d": 295,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.1,
+      "updated_at": "2026-12-15T19:12:25Z",
+      "language": "TypeScript",
+      "topics": [
+        "apache",
+        "canvas",
+        "charting-library",
+        "charts",
+        "data-visualization",
+        "data-viz",
+        "echarts",
+        "svg",
+        "visualization"
+      ],
+      "category": "magic",
+      "hn_points": 2210,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Apache ECharts",
+          "url": "https://echarts.apache.org/en/index.html",
+          "points": 1658
+        },
+        {
+          "title": "Apache ECharts 6",
+          "url": "https://echarts.apache.org/handbook/en/basics/release-note/v6-feature/",
+          "points": 282
+        },
+        {
+          "title": "A love letter to Apache Echarts",
+          "url": "https://alicegg.tech//2024/02/14/echarts.html",
+          "points": 166
+        },
+        {
+          "title": "Apache ECharts + Leaflet + shadcn for data viz",
+          "url": "https://docs.evidence.dev/components/all-components/",
+          "points": 84
+        },
+        {
+          "title": "TicklEcharts: Tcl Wrapper for Apache ECharts",
+          "url": "https://github.com/nico-robert/ticklecharts",
+          "points": 4
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "精选目录 + GitHub Search",
+      "directory_sources": [
+        "awesome-curated",
+        "awesome-tools"
+      ],
+      "homepage": "https://echarts.apache.org",
+      "discovery_lanes": [
+        "directory"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "opengeos/RustGIS",
+      "name": "RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "url": "https://github.com/opengeos/RustGIS",
+      "stars": 3389,
+      "growth24h": null,
+      "growth7d": 45,
+      "growth1d": 6,
+      "growth30d": 357,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.35,
+      "updated_at": "2026-12-22T02:46:58Z",
+      "language": "Rust",
+      "topics": [
+        "geospatial",
+        "gis",
+        "remote-sensing",
+        "rust",
+        "rust-lang"
+      ],
+      "category": "magic",
+      "hn_points": 1252,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "RustGIS",
+          "url": "https://rustgis.app/",
+          "points": 2
+        },
+        {
+          "title": "RustGIS – GIS in pure Rust for mapping, analyzing and sharing geospatial data",
+          "url": "https://rustgis.app/",
+          "points": 2
+        },
+        {
+          "title": "RustGIS – Cross-Platform GIS in Rust with an ArcGIS Pro-Style Ribbon UI",
+          "url": "https://web.rustgis.app/",
+          "points": 1
+        },
+        {
+          "title": "Restgis: A free tool/API to get geographic data for any location (GeoJSON/SVG)",
+          "url": "https://restgis.com/",
+          "points": 11
+        },
+        {
+          "title": "More use of Rust is inevitable in open source software",
+          "url": "https://utcc.utoronto.ca/~cks/space/blog/programming/RustIsInevitable",
+          "points": 30
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://rustgis.app",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "vipshop/cache-dit",
+      "name": "cache-dit",
+      "description": "A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs.",
+      "url": "https://github.com/vipshop/cache-dit",
+      "stars": 1321,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 1,
+      "growth30d": 15,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.23,
+      "updated_at": "2026-12-22T02:45:45Z",
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "flux2-klein",
+        "flux3",
+        "flux3-klein",
+        "minimax-h3",
+        "minimax-h3-image",
+        "qwen-image-2-1",
+        "svdquant"
+      ],
+      "category": "magic",
+      "hn_points": 486,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Dropping cache didn’t drop cache",
+          "url": "https://blog.twitter.com/engineering/en_us/topics/open-source/2021/dropping-cache-didnt-drop-cache.html",
+          "points": 175
+        },
+        {
+          "title": "Cache-to-Cache: Direct Semantic Communication Between LLMs (2025)",
+          "url": "https://arxiv.org/abs/2510.03215",
+          "points": 109
+        },
+        {
+          "title": "Vmtouch – Portable file system cache diagnostics and control",
+          "url": "https://github.com/hoytech/vmtouch",
+          "points": 82
+        },
+        {
+          "title": "Vmtouch – Portable file system cache diagnostics and control",
+          "url": "https://hoytech.com/vmtouch/#newsubmissionatHN",
+          "points": 38
+        },
+        {
+          "title": "HTTP/2 Server Push and ASP.NET MVC – Cache Digest",
+          "url": "http://tpeczek.blogspot.com/2017/01/http2-server-push-and-aspnet-mvc-cache.html",
+          "points": 31
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://cache-dit.readthedocs.io",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "boykopovar/AnyPS5",
+      "name": "AnyPS5",
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "stars": 63991,
+      "growth24h": null,
+      "growth7d": 133,
+      "growth1d": 15,
+      "growth30d": 3894,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.21,
+      "updated_at": "2026-12-22T02:45:12Z",
+      "language": "C++",
+      "topics": [
+        "anyps5",
+        "dynamic-library",
+        "game-porting",
+        "ps5",
+        "ps5-tools",
+        "spir-v",
+        "vulkan"
+      ],
+      "category": "fun",
+      "hn_points": 379,
+      "hn_count": 3,
+      "hn_stories": [
+        {
+          "title": "AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)",
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "points": 375
+        },
+        {
+          "title": "ANYPS5 Runs PS5 Games Natively on PC – No Emulation Required",
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "points": 3
+        },
+        {
+          "title": "AnyPS5: Convert PS5 executables to run natively on Linux and Windows",
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "points": 1
+        }
+      ],
+      "license": "GPL-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://anyps5.gg",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "rustdesk/rustdesk",
+      "name": "rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "stars": 136797,
+      "growth24h": 789,
+      "growth7d": 1196,
+      "growth1d": 153,
+      "growth30d": 6255,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.88,
+      "updated_at": "2026-12-22T02:46:35Z",
+      "language": "Rust",
+      "topics": [
+        "android",
+        "anydesk",
+        "dart",
+        "flatpak",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "linux",
+        "macos",
+        "p2p",
+        "rdp",
+        "remote-control",
+        "remote-desktop",
+        "rust",
+        "rust-lang",
+        "teamviewer",
+        "vnc",
+        "wayland",
+        "windows"
+      ],
+      "category": "magic",
+      "hn_points": 330,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Rustdesk / rustdesk An open source remote desktop client software",
+          "url": "https://github.com/rustdesk/rustdesk",
+          "points": 1
+        },
+        {
+          "title": "As HN: RustDesk Installs Chinese Root Certificates",
+          "url": "https://news.ycombinator.com/item?id=39256493",
+          "points": 68
+        },
+        {
+          "title": "Making portable Flutter desktop exe with Rust",
+          "url": "https://news.ycombinator.com/item?id=32921427",
+          "points": 3
+        },
+        {
+          "title": "Show HN: Borehole – acquisition tech due diligence from a repo's Git history",
+          "url": "https://borehole.dev/",
+          "points": 2
+        },
+        {
+          "title": "Show HN: Borehole – acquisition tech due diligence from a repo's Git history",
+          "url": "https://borehole.dev/",
+          "points": 1
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://rustdesk.com",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "microsoft/vscode-react-native",
+      "name": "vscode-react-native",
+      "description": "VSCode extension for React Native - supports debugging and editor integration",
+      "url": "https://github.com/microsoft/vscode-react-native",
+      "stars": 2739,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 6,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.07,
+      "updated_at": "2026-12-22T02:41:45Z",
+      "language": "TypeScript",
+      "topics": [
+        "debugger",
+        "expo",
+        "extension",
+        "react-native",
+        "vscode"
+      ],
+      "category": "magic",
+      "hn_points": 127,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "React Native for Visual Studio Code",
+          "url": "https://github.com/Microsoft/vscode-react-native",
+          "points": 123
+        },
+        {
+          "title": "Microsoft Visual Studio Code Extension for React Native",
+          "url": "https://github.com/Microsoft/vscode-react-native",
+          "points": 4
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "ChenlizheMe/Infernux",
+      "name": "Infernux",
+      "description": "Building a Neural Network-Native Engine (3N). Python authoring, C++ runtime, Vulkan/WebGPU. Windows, Linux, Android and Web.",
+      "url": "https://github.com/ChenlizheMe/Infernux",
+      "stars": 2792,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 0,
+      "growth30d": 191,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.14,
+      "updated_at": "2026-12-22T02:40:52Z",
+      "language": "Python",
+      "topics": [
+        "editor",
+        "game-engine",
+        "physics",
+        "python",
+        "rendergraph",
+        "vulkan"
+      ],
+      "category": "fun",
+      "hn_points": 22,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Solium Infernum (digital boardgame) FAQ",
+          "url": "https://steamcommunity.com/app/1893810/discussions/1/4340977379967978482/",
+          "points": 2
+        },
+        {
+          "title": "Interview on building a simulation engine for Solium Infernum (4X strategy game)",
+          "url": "https://www.gamedatapodcast.com/p/solium-infernum-william-dyce-peter-mcintosh-league-of-geeks",
+          "points": 2
+        },
+        {
+          "title": "Show HN: minfern – Type inference for JavaScript without transpilation",
+          "url": "https://github.com/sinelaw/minfern",
+          "points": 2
+        },
+        {
+          "title": "Show HN: 16-year-old built a NASA-grade AI ensemble detecting real exoplanets",
+          "url": "https://github.com/InfernusReal/Council-Of-Lords",
+          "points": 2
+        },
+        {
+          "title": "Show HN: RubyGems Wall of Fame",
+          "url": "http://labs.infertux.com/rubygems-wof/",
+          "points": 3
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.infernux-engine.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "xy-tuoren/MSnip",
+      "name": "MSnip",
+      "description": "MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, screenshot and selected-text translation, and in-place translation. | 麦截是一款约 3 MB 的 Swift 原生 Mac 截图与翻译工具，支持标注、贴图、自动滚动长截图、录屏、离线 OCR、截图翻译、划词翻译及译文原位替换。",
+      "url": "https://github.com/xy-tuoren/MSnip",
+      "stars": 664,
+      "growth24h": null,
+      "growth7d": 417,
+      "growth1d": 14,
+      "growth30d": 664,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 168.83,
+      "updated_at": "2026-12-22T02:45:11Z",
+      "language": "Swift",
+      "topics": [
+        "cleanshot-alternative",
+        "latex",
+        "liquid-glass",
+        "macos",
+        "menubar-app",
+        "ocr",
+        "screen-capture",
+        "screen-recorder",
+        "screenshot",
+        "scrolling-capture",
+        "scrolling-screenshot",
+        "snipaste-alternative",
+        "swift",
+        "translation"
+      ],
+      "category": "practical",
+      "hn_points": 7774,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Stanford president resigns over manipulated research, will retract 3 papers",
+          "url": "https://stanforddaily.com/2023/07/19/stanford-president-resigns-over-manipulated-research-will-retract-at-least-3-papers/",
+          "points": 1507
+        },
+        {
+          "title": "New study: Google manipulates users into constant tracking",
+          "url": "https://www.forbrukerradet.no/side/google-manipulates-users-into-constant-tracking",
+          "points": 953
+        },
+        {
+          "title": "After 3072 hours of manipulating BGP, a Nyancat was drawn on this RIPE interface",
+          "url": "https://stat.ripe.net/widget/routing-history#w.resource=as15562&w.starttime=2017-01-15T00%3A00%3A00&w.endtime=2017-06-23T00%3A00%3A00&show=Maxmized",
+          "points": 776
+        },
+        {
+          "title": "Florida scientist fired for refusing to manipulate Covid-19 data",
+          "url": "https://www.floridatoday.com/story/news/2020/05/19/florida-scientist-refused-manipulate-covid-19-data-and-fired/5219137002/",
+          "points": 736
+        },
+        {
+          "title": "Companies Manipulate Glassdoor by Inflating Rankings and Pressuring Employees",
+          "url": "https://www.wsj.com/articles/companies-manipulate-glassdoor-by-inflating-rankings-and-pressuring-employees-11548171977",
+          "points": 707
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://msnip.online",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "nowledge-co/hawdb",
+      "name": "hawdb",
+      "description": "the open-source Context/Knowledge Layer Database",
+      "url": "https://github.com/nowledge-co/hawdb",
+      "stars": 243,
+      "growth24h": null,
+      "growth7d": 16,
+      "growth1d": 15,
+      "growth30d": 29,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 7.05,
+      "updated_at": "2026-12-22T02:46:57Z",
+      "language": "Rust",
+      "topics": [
+        "embodied-ai",
+        "embodied-context",
+        "graph",
+        "graph-algorithms",
+        "graph-database",
+        "memory-database"
+      ],
+      "category": "AI",
+      "hn_points": 6589,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "A Competitive Programmer's Handbook",
+          "url": "https://cses.fi/book.html",
+          "points": 1117
+        },
+        {
+          "title": "HandBrake 1.0.0 Released",
+          "url": "https://handbrake.fr/news.php?article=37",
+          "points": 780
+        },
+        {
+          "title": "Tech Interview Handbook",
+          "url": "https://yangshun.github.io/tech-interview-handbook/",
+          "points": 760
+        },
+        {
+          "title": "The Startup CTO's Handbook",
+          "url": "https://github.com/ZachGoldberg/Startup-CTO-Handbook/blob/main/StartupCTOHandbook.md",
+          "points": 649
+        },
+        {
+          "title": "Fintech Engineering Handbook",
+          "url": "https://w.pitula.me/fintech-engineering-handbook/",
+          "points": 636
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://hawdb.ai",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "T-Crypt/berth",
+      "name": "berth",
+      "description": "Berth is a lightweight GPU resource manager written in Go. It controls which applications get access to your GPU, when they get it, and how that access is handed off.",
+      "url": "https://github.com/T-Crypt/berth",
+      "stars": 318,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 1,
+      "growth30d": 18,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.27,
+      "updated_at": "2026-12-22T01:53:32Z",
+      "language": "Go",
+      "topics": [
+        "comfyui",
+        "golang",
+        "gpu",
+        "inference",
+        "llama-cpp",
+        "llama-swap",
+        "llm",
+        "local-ai",
+        "nvidia",
+        "ollama",
+        "self-hosted",
+        "vllm",
+        "vram"
+      ],
+      "category": "AI",
+      "hn_points": 511,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Under Seattle, a Big Object Blocks Bertha. What Is It?",
+          "url": "http://www.nytimes.com/2013/12/20/us/under-seattle-a-big-object-blocks-bertha-what-is-it.html",
+          "points": 135
+        },
+        {
+          "title": "That’s me in the picture: Kevin Berthia on the Golden Gate bridge",
+          "url": "http://www.theguardian.com/artanddesign/2014/oct/17/kevin-berthia-golden-gate-bridge?CMP=fb_gu",
+          "points": 110
+        },
+        {
+          "title": "Reanimating Bertha, a Mechanical Behemoth Slumbering Under Seattle",
+          "url": "http://www.nytimes.com/2014/08/02/us/reanimating-bertha-the-mechanical-behemoth-stuck-under-seattle.html",
+          "points": 68
+        },
+        {
+          "title": "Berthd",
+          "url": "https://berthd.app/",
+          "points": 63
+        },
+        {
+          "title": "Bertha back on the move after 2 years of delays",
+          "url": "http://www.seattletimes.com/seattle-news/transportation/bertha-restarts-after-two-years-of-delays/",
+          "points": 57
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://t-crypt.github.io/berth/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "mushroomfire/mdapy",
+      "name": "mdapy",
+      "description": "All-in-one Python toolkit for atomistic simulation: structures, potentials and MLIPs, its own plane-wave DFT, molecular dynamics on CPUs and GPUs, material properties, analysis and visualization.",
+      "url": "https://github.com/mushroomfire/mdapy",
+      "stars": 136,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 2,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-22T02:45:22Z",
+      "language": "Cuda",
+      "topics": [
+        "high-performance-computing",
+        "machine-learning-potentials",
+        "material-science",
+        "molecular-dynamics",
+        "ray-tracing-engine",
+        "structure-analysis"
+      ],
+      "category": "AI",
+      "hn_points": 118,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Mapy.cz – Lesser Known but Awesome Maps",
+          "url": "https://mapy.cz/zakladni?&amp;_escaped_fragment_=",
+          "points": 76
+        },
+        {
+          "title": "Mapy.com",
+          "url": "https://mapy.cz/zakladni?&_escaped_fragment_=",
+          "points": 13
+        },
+        {
+          "title": "MapYourGrid",
+          "url": "https://MapYourGrid.org/",
+          "points": 9
+        },
+        {
+          "title": "Show HN: MapYourGrid",
+          "url": "https://MapYourGrid.org/",
+          "points": 4
+        },
+        {
+          "title": "Show HN: Digestrack – Forget Calories and MapYour Food's Journey in Real-Time",
+          "url": "https://www.digestrackapp.com",
+          "points": 3
+        }
+      ],
+      "license": "MPL-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://mushroomfire.github.io/mdapy/",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "hydra-db/selfgraph",
+      "name": "selfgraph",
+      "description": "Build and query versioned knowledge graphs for AI agents, with any graph database.",
+      "url": "https://github.com/hydra-db/selfgraph",
+      "stars": 388,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 1,
+      "growth30d": 163,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.57,
+      "updated_at": "2026-12-22T02:46:59Z",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "graphs",
+        "knowledge-graph",
+        "knowledge-graphs",
+        "knowledge-management",
+        "ontology"
+      ],
+      "category": "AI",
+      "hn_points": 75,
+      "hn_count": 6,
+      "hn_stories": [
+        {
+          "title": "Seaography: A GraphQL framework and code generator for SeaORM",
+          "url": "https://www.sea-ql.org/Seaography/",
+          "points": 1
+        },
+        {
+          "title": "Serigraph",
+          "url": "https://www.archerindia.com/blog/post/what-is-a-serigraph",
+          "points": 1
+        },
+        {
+          "title": "Anthropic tried to persuade Pope that AI could be conscious being",
+          "url": "https://www.telegraph.co.uk/business/2026/10/02/anthropic-lobbied-pope-to-argue-ai-conscious-being/",
+          "points": 62
+        },
+        {
+          "title": "Dementia jab offers major hope for cure",
+          "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/",
+          "points": 6
+        },
+        {
+          "title": "HMRC 'covered up' hack of 8.5M taxpayers' details",
+          "url": "https://www.telegraph.co.uk/money/tax/news/hmrc-covered-up-hack-8-million-taxpayers-details/",
+          "points": 3
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://github.com/hydra-db/selfgraph",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Mistgate/mistgate",
+      "name": "mistgate",
+      "description": "Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.",
+      "url": "https://github.com/Mistgate/mistgate",
+      "stars": 356,
+      "growth24h": null,
+      "growth7d": 7,
+      "growth1d": 1,
+      "growth30d": 41,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.01,
+      "updated_at": "2026-12-22T02:43:58Z",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "amneziawg",
+        "anti-censorship",
+        "censorship-circumvention",
+        "cloudflare-warp",
+        "golang",
+        "hysteria2",
+        "mcp-server",
+        "mihomo",
+        "react",
+        "reality",
+        "self-hosted",
+        "sqlite",
+        "trusttunnel",
+        "vless",
+        "vpn",
+        "vpn-panel",
+        "vpn-server",
+        "wireguard",
+        "xray"
+      ],
+      "category": "AI",
+      "hn_points": 68,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: MintGate – Turn any content into exclusive rewards using your token",
+          "url": "https://mintgate.app/",
+          "points": 4
+        },
+        {
+          "title": "It’s a Mistake to Mistake Content for Content",
+          "url": "https://lareviewofbooks.org/essay/its-a-mistake-to-mistake-content-for-content",
+          "points": 1
+        },
+        {
+          "title": "Mistakes About Mistakes",
+          "url": "http://blog.timberry.com/2007/11/mistakes-about.html",
+          "points": 1
+        },
+        {
+          "title": "Ask HN: By what percentage has AI changed your output as a software engineer?",
+          "url": "https://news.ycombinator.com/item?id=46409375",
+          "points": 33
+        },
+        {
+          "title": "Ask HN: I am in my late 20s looking to change careers. Any advice?",
+          "url": "https://news.ycombinator.com/item?id=34058487",
+          "points": 17
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://mistgate.app/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "MoizIbnYousaf/ai-agent-skills",
+      "name": "ai-agent-skills",
+      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills",
+      "url": "https://github.com/MoizIbnYousaf/ai-agent-skills",
+      "stars": 1174,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 16,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.09,
+      "updated_at": "2026-12-22T02:43:14Z",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "productivity"
+      ],
+      "category": "AI",
+      "hn_points": 61,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Skills Hub, a desktop app for managing AI agent skills",
+          "url": "https://github.com/qufei1993/skills-hub",
+          "points": 10
+        },
+        {
+          "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
+          "url": "https://clawvet.vercel.app/",
+          "points": 8
+        },
+        {
+          "title": "AI agent skills pass every scanner. 87% still degrade agent safety",
+          "url": "https://faberlens.ai/blog/skill-safety-problem",
+          "points": 8
+        },
+        {
+          "title": "Show HN: Distributing AI agent skills via NPM",
+          "url": "https://github.com/RaoHai/agent-skill-npm-boilerplate",
+          "points": 6
+        },
+        {
+          "title": "Agent Skills Hub – Security first directory for AI agent skills and MCP",
+          "url": "https://agentskillshub.dev/",
+          "points": 6
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.npmjs.com/package/ai-agent-skills",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "heidsoft/itsm",
+      "name": "itsm",
+      "description": "开源 AI-Native ITSM 平台（Apache-2.0）：覆盖 ITIL 事件/问题/变更/CMDB/SLA，支持 BPMN 工作流与多租户，Go + Next.js 构建，可私有化部署。社区驱动 · 欢迎 Star 与贡献。",
+      "url": "https://github.com/heidsoft/itsm",
+      "stars": 100,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 13,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-22T02:31:27Z",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "ai",
+        "bpmn",
+        "cmdb",
+        "devops",
+        "docker",
+        "enterprise",
+        "go",
+        "incident-management",
+        "itil",
+        "itsm",
+        "nextjs",
+        "open-source",
+        "postgresql",
+        "react",
+        "self-hosted",
+        "sla",
+        "typescript",
+        "workflow"
+      ],
+      "category": "AI",
+      "hn_points": 27,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Complex Adaptive Systems: A Primer for ITSM",
+          "url": "https://medium.com/@JonHall_/complex-adaptive-systems-and-itsm-c92b0f953f0a",
+          "points": 7
+        },
+        {
+          "title": "Apple Will Need to Leave Its M&A Comfort Zone to Succeed in AI",
+          "url": "https://www.bloomberg.com/news/newsletters/2025-06-22/will-apple-buy-an-ai-company-apple-takes-a-close-look-at-acquiring-perplexity-mc7m98q9",
+          "points": 3
+        },
+        {
+          "title": "Show HN: A Responsibility-Driven Replacement for ITIL/ITSM(OpenSource,Cap-Based)",
+          "url": "https://github.com/Xtothepowerofinfinity/Philosophie_der_Verantwortung",
+          "points": 3
+        },
+        {
+          "title": "AI Ticket and Article Summarization Package for Otobo ITSM",
+          "url": "https://github.com/imAbdelhadi/AISummaryPackage",
+          "points": 2
+        },
+        {
+          "title": "ITSM Ticketing Tool",
+          "url": "https://www.simplydesk.com/",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://cloudmesh.top",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "diceframe/diceframe",
+      "name": "diceframe",
+      "description": "A self-hostable AI tabletop RPG platform with multiple rule systems (COC/DND/free tavern etc.), supporting WebUI, multiplayer, lorebook, dice checks, state tracking, and chat bot. |一个可自部署的 AI跑团引擎（TRPG），多种游戏规则 COC/DND/自由酒馆等，支持 WebUI、多人游戏、世界书、骰子检定、状态追踪和群聊 Bot。",
+      "url": "https://github.com/diceframe/diceframe",
+      "stars": 203,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 0,
+      "growth30d": 32,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 3.05,
+      "updated_at": "2026-12-22T02:28:10Z",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-dungeon-master",
+        "ai-gm",
+        "call-of-cthulhu",
+        "dice",
+        "dice-roller",
+        "dnd",
+        "dnd5e",
+        "game-master",
+        "role-playing-game",
+        "rpg",
+        "self-hosted",
+        "text-adventure",
+        "trpg",
+        "ttrpg"
+      ],
+      "category": "AI",
+      "hn_points": 24,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "What should I do Before I give up programming?",
+          "url": "https://news.ycombinator.com/item?id=34380913",
+          "points": 24
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://diceframe.com",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "hashgraph-online/hol-guard",
+      "name": "hol-guard",
+      "description": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
+      "url": "https://github.com/hashgraph-online/hol-guard",
+      "stars": 1168,
+      "growth24h": null,
+      "growth7d": 18,
+      "growth1d": 5,
+      "growth30d": 57,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.57,
+      "updated_at": "2026-12-22T02:44:03Z",
+      "language": "Rust",
+      "topics": [
+        "agent-security",
+        "ai-agent-security",
+        "ai-agents",
+        "ai-antivirus",
+        "ai-security",
+        "claude-code",
+        "cursor",
+        "devsecops",
+        "gemini-cli",
+        "mcp",
+        "mcp-security",
+        "openclaw",
+        "opencode",
+        "prompt-injection",
+        "runtime-security",
+        "secrets-detection",
+        "security",
+        "security-scanner",
+        "supply-chain-security",
+        "vulnify"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Show HN: Open Line Protocol – a minimal wire for AI agents (MIT)",
+          "url": "https://github.com/terryncew/openline-core",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://hol.org/guard",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "TannerMidd/pi-pocket",
+      "name": "pi-pocket",
+      "description": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
+      "url": "https://github.com/TannerMidd/pi-pocket",
+      "stars": 1005,
+      "growth24h": null,
+      "growth7d": 20,
+      "growth1d": 7,
+      "growth30d": 138,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.03,
+      "updated_at": "2026-12-22T02:23:43Z",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "coding-agent",
+        "mobile",
+        "multiplayer",
+        "omarchy",
+        "pi",
+        "pi-durable",
+        "pwa",
+        "self-hosted"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Pi Pocket: Mobile-First Web App for Pi Durable Agents",
+          "url": "https://github.com/TannerMidd/pi-pocket",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://tannermidd.github.io/pi-pocket/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "NVIDIA/TensorRT-Model-Connect",
+      "name": "TensorRT-Model-Connect",
+      "description": "From PyTorch model to end-to-end TensorRT inference experience in two commands—AI-native, cross-platform, and built for the best possible user experience.",
+      "url": "https://github.com/NVIDIA/TensorRT-Model-Connect",
+      "stars": 316,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 0,
+      "growth30d": 18,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.96,
+      "updated_at": "2026-12-22T02:43:28Z",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-native",
+        "cpp",
+        "huggingface",
+        "inference",
+        "pytorch"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Nvidia turns Hugging Face checkpoints into C++ inference",
+          "url": "https://forgeeks.net/nvidia-tensorrt-model-connect-preview/",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://nvidia.github.io/TensorRT-Model-Connect/",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Sma1lboy/rove",
+      "name": "rove",
+      "description": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
+      "url": "https://github.com/Sma1lboy/rove",
+      "stars": 204,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 16,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.99,
+      "updated_at": "2026-12-22T02:45:13Z",
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "ai-coding-assistant",
+        "anthropic",
+        "bun",
+        "claude-code",
+        "cli",
+        "coding-agent",
+        "desktop",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "gui",
+        "multiplexer",
+        "openai",
+        "parallel-agents",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "category": "AI",
+      "hn_points": 1,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Show HN: Rove – parallel coding agents that can fan out subtasks and report back",
+          "url": "https://github.com/Sma1lboy/rove",
+          "points": 1
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://rove.run",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "name": "MacOverseas",
+      "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "stars": 1291,
+      "growth24h": null,
+      "growth7d": 1292,
+      "growth1d": 110,
+      "growth30d": 1292,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 129200.0,
+      "updated_at": "2026-12-22T02:42:46Z",
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon",
+        "cat-app",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "icloud-private-relay",
+        "liquid-glass",
+        "llm",
+        "mac",
+        "macos",
+        "macos-app",
+        "qwen",
+        "siri",
+        "swift",
+        "unlock"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://yushu-ing.github.io/MacOverseas/",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "artokun/comfyui-mcp",
+      "name": "comfyui-mcp",
+      "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.",
+      "url": "https://github.com/artokun/comfyui-mcp",
+      "stars": 1025,
+      "growth24h": null,
+      "growth7d": 15,
+      "growth1d": 1,
+      "growth30d": 81,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.49,
+      "updated_at": "2026-12-22T02:27:43Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "claude-code",
+        "claude-plugin",
+        "comfyui",
+        "comfyui-extension",
+        "comfyui-mcp",
+        "comfyui-mcp-server",
+        "flux",
+        "image-generation",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "offline",
+        "ollama",
+        "self-hosted",
+        "stable-diffusion",
+        "video-generation",
+        "wan"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://comfyui-mcp.artokun.io/docs",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "fahniazz/shorts-studio-skills",
+      "name": "shorts-studio-skills",
+      "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+      "url": "https://github.com/fahniazz/shorts-studio-skills",
+      "stars": 1017,
+      "growth24h": null,
+      "growth7d": 229,
+      "growth1d": 32,
+      "growth30d": 1012,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 29.06,
+      "updated_at": "2026-12-22T02:35:20Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "gemini-cli",
+        "remotion",
+        "threejs",
+        "youtube-shorts"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.youtube.com/@UntoldAnimationYT",
+      "discovery_lanes": [
+        "fresh"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "adamgell/cmtraceopen",
+      "name": "cmtraceopen",
+      "description": "Free, open-source CMTrace replacement for Windows log files: ConfigMgr/SCCM, Intune IME, and Autopilot ESP diagnostics, DSRegCmd triage, .evtx viewing, real-time tailing, and Windows error-code lookup. Windows, macOS, Linux.",
+      "url": "https://github.com/adamgell/cmtraceopen",
+      "stars": 336,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 7,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-22T02:46:54Z",
+      "language": "Rust",
+      "topics": [
+        "cmtrace",
+        "configmgr",
+        "dsregcmd",
+        "endpoint-management",
+        "enrollment-status-page",
+        "entra-id",
+        "event-log-viewer",
+        "evtx",
+        "intune",
+        "log-viewer",
+        "mdm",
+        "mecm",
+        "microsoft-intune",
+        "rust",
+        "sccm",
+        "sysadmin",
+        "tauri",
+        "troubleshooting",
+        "windows",
+        "windows-autopilot"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://cmtraceopen.com",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "permitzip/mutinybim",
+      "name": "mutinybim",
+      "description": "Open-source building model engine. One shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together.",
+      "url": "https://github.com/permitzip/mutinybim",
+      "stars": 194,
+      "growth24h": null,
+      "growth7d": 16,
+      "growth1d": 0,
+      "growth30d": 80,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 8.99,
+      "updated_at": "2026-12-22T02:46:49Z",
+      "language": "TypeScript",
+      "topics": [
+        "aec",
+        "architecture",
+        "bim",
+        "engineering",
+        "ifc",
+        "mcp",
+        "mep",
+        "typescript"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://mutinybim.com",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "1Panel-dev/1Panel",
+      "name": "1Panel",
+      "description": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
+      "url": "https://github.com/1Panel-dev/1Panel",
+      "stars": 37684,
+      "growth24h": null,
+      "growth7d": 38,
+      "growth1d": 8,
+      "growth30d": 246,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.1,
+      "updated_at": "2026-12-22T02:38:02Z",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "deepseek-harness",
+        "docker",
+        "docker-ui",
+        "hermes",
+        "hermes-agent",
+        "linux",
+        "lnmp",
+        "ollama",
+        "openclaw",
+        "openresty",
+        "qwenpaw",
+        "webmin"
+      ],
+      "category": "AI",
+      "hn_points": 4745,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Deploying Websites with AI: Cursor and 1Panel MCP Server Full Automation [video]",
+          "url": "https://www.youtube.com/watch?v=tf4Irvlo5M8",
+          "points": 1
+        },
+        {
+          "title": "Cisco Seamless Cloud Panel on July 1",
+          "url": "http://www.infra20.com/post.cfm/cisco-live-july-1-panel-on-the-seamless-cloud",
+          "points": 1
+        },
+        {
+          "title": "3 Flat-Screen Makers Plead Guilty to Trying to Keep Prices High",
+          "url": "http://www.nytimes.com/2008/11/13/technology/13panel.html?_r=1&partner=rss&emc=rss&oref=slogin",
+          "points": 28
+        },
+        {
+          "title": "Tell HN: C Experts Panel – Ask us anything about C",
+          "url": "https://news.ycombinator.com/item?id=22865357",
+          "points": 829
+        },
+        {
+          "title": "We're going to need a lot of solar panels",
+          "url": "https://caseyhandmer.wordpress.com/2022/07/22/were-going-to-need-a-lot-of-solar-panels/",
+          "points": 823
+        }
+      ],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://1panel.cn",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "apache/airflow",
+      "name": "airflow",
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "url": "https://github.com/apache/airflow",
+      "stars": 48017,
+      "growth24h": null,
+      "growth7d": 76,
+      "growth1d": 17,
+      "growth30d": 469,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.16,
+      "updated_at": "2026-12-22T00:59:29Z",
+      "language": "Python",
+      "topics": [
+        "airflow",
+        "apache",
+        "apache-airflow",
+        "automation",
+        "dag",
+        "data-engineering",
+        "data-integration",
+        "data-orchestrator",
+        "data-pipelines",
+        "data-science",
+        "elt",
+        "etl",
+        "machine-learning",
+        "mlops",
+        "orchestration",
+        "python",
+        "scheduler",
+        "workflow",
+        "workflow-engine",
+        "workflow-orchestration"
+      ],
+      "category": "AI",
+      "hn_points": 1134,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Introduction to Apache Airflow",
+          "url": "https://bhavaniravi.com/blog/apache-airflow-introduction",
+          "points": 346
+        },
+        {
+          "title": "Lessons learned from running Apache Airflow at scale",
+          "url": "https://shopify.engineering/lessons-learned-apache-airflow-scale",
+          "points": 285
+        },
+        {
+          "title": "LLM Workflows then Agents: Getting Started with Apache Airflow",
+          "url": "https://github.com/astronomer/airflow-ai-sdk",
+          "points": 131
+        },
+        {
+          "title": "AWS Managed Workflows for Apache Airflow",
+          "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-managed-workflows-for-apache-airflow-mwaa/",
+          "points": 118
+        },
+        {
+          "title": "Data Engineering Patterns with Apache Airflow [video]",
+          "url": "https://www.youtube.com/watch?v=23_1WlxGGM4",
+          "points": 98
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "精选目录 + GitHub Search",
+      "directory_sources": [
+        "awesome-curated",
+        "awesome-selfhosted"
+      ],
+      "homepage": "https://airflow.apache.org/",
+      "discovery_lanes": [
+        "directory"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "trycua/cua",
+      "name": "cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "url": "https://github.com/trycua/cua",
+      "stars": 36717,
+      "growth24h": null,
+      "growth7d": 774,
+      "growth1d": 99,
+      "growth30d": 4037,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.15,
+      "updated_at": "2026-12-22T02:46:18Z",
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "apple",
+        "computer-use",
+        "computer-use-agent",
+        "containerization",
+        "cua",
+        "desktop-automation",
+        "hacktoberfest",
+        "lume",
+        "macos",
+        "manus",
+        "operator",
+        "swift",
+        "virtualization",
+        "virtualization-framework",
+        "windows",
+        "windows-sandbox"
+      ],
+      "category": "AI",
+      "hn_points": 1132,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Drive any macOS app in the background without stealing the cursor",
+          "url": "https://github.com/trycua/cua",
+          "points": 192
+        },
+        {
+          "title": "Launch HN: Cua (YC X25) – Open-Source Docker Container for Computer-Use Agents",
+          "url": "https://github.com/trycua/cua",
+          "points": 172
+        },
+        {
+          "title": "Show HN: Lumier – Run macOS VMs in a Docker",
+          "url": "https://github.com/trycua/cua/tree/main/libs/lumier",
+          "points": 159
+        },
+        {
+          "title": "Show HN: Lume 0.2 – Build and Run macOS VMs with unattended setup",
+          "url": "https://cua.ai/docs/lume/guide/getting-started/introduction",
+          "points": 154
+        },
+        {
+          "title": "Show HN: Cua-Bench – a benchmark for AI agents in GUI environments",
+          "url": "https://github.com/trycua/cua",
+          "points": 40
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://cua.ai",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "labring/FastGPT",
+      "name": "FastGPT",
+      "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
+      "url": "https://github.com/labring/FastGPT",
+      "stars": 30219,
+      "growth24h": null,
+      "growth7d": 26,
+      "growth1d": 4,
+      "growth30d": 190,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.09,
+      "updated_at": "2026-12-22T02:44:39Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "claude",
+        "deepseek",
+        "llm",
+        "mcp",
+        "nextjs",
+        "openai",
+        "qwen",
+        "rag",
+        "workflow"
+      ],
+      "category": "AI",
+      "hn_points": 359,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "FastGPT: A fast, full search, AI answering engine",
+          "url": "https://labs.kagi.com/fastgpt",
+          "points": 128
+        },
+        {
+          "title": "Fast GPT-2 inference written in Fortran",
+          "url": "https://github.com/certik/fastGPT",
+          "points": 83
+        },
+        {
+          "title": "FastGPT",
+          "url": "https://kagi.com/fastgpt",
+          "points": 82
+        },
+        {
+          "title": "FastGPT: Faster than PyTorch in 300 lines of Fortran",
+          "url": "https://ondrejcertik.com/blog/2023/03/fastgpt-faster-than-pytorch-in-300-lines-of-fortran/",
+          "points": 51
+        },
+        {
+          "title": "Kagi FastGPT and Universal Summarizer Inside Emacs",
+          "url": "https://codeberg.org/bram85/kagi.el",
+          "points": 5
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://fastgpt.cn",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "name": "vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 99299,
+      "growth24h": null,
+      "growth7d": 408,
+      "growth1d": 69,
+      "growth30d": 2065,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.41,
+      "updated_at": "2026-12-22T02:46:20Z",
+      "language": "Python",
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "category": "AI",
+      "hn_points": 356,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: We made glhf.chat – run almost any open-source LLM, including 405B",
+          "url": "https://glhf.chat/landing/home",
+          "points": 161
+        },
+        {
+          "title": "Show HN: Mutable.ai Codebase chat that uses a Wiki for RAG",
+          "url": "https://wiki.mutable.ai/Dao-AILab/flash-attention",
+          "points": 48
+        },
+        {
+          "title": "Ask HN: Are you training and running custom LLMs and how are you doing it?",
+          "url": "https://news.ycombinator.com/item?id=37121384",
+          "points": 15
+        },
+        {
+          "title": "vLLM v0.28.0",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
+          "points": 108
+        },
+        {
+          "title": "PyTorch-native TPU back end for vLLM",
+          "url": "https://github.com/vllm-project/vllm-torchtpu",
+          "points": 6
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://vllm.ai",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "web-casa/divemakeup",
+      "name": "divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "stars": 1288,
+      "growth24h": null,
+      "growth7d": 1289,
+      "growth1d": 96,
+      "growth30d": 1289,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 128900.0,
+      "updated_at": "2026-12-22T02:36:46Z",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "category": "AI",
+      "hn_points": 302,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "url": "https://github.com/web-casa/divemakeup",
+          "points": 302
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://dive.makeup",
+      "discovery_lanes": [
+        "fresh"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "HKUDS/nanobot",
+      "name": "nanobot",
+      "description": "Your lightweight open-source personal agent.",
+      "url": "https://github.com/HKUDS/nanobot",
+      "stars": 50919,
+      "growth24h": null,
+      "growth7d": 175,
+      "growth1d": 18,
+      "growth30d": 801,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.34,
+      "updated_at": "2026-12-22T02:44:16Z",
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "ai-agent",
+        "ai-agents",
+        "chatbot",
+        "chatops",
+        "discord-bot",
+        "llm-agents",
+        "llms",
+        "local-llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "openai-compatible",
+        "openclaw",
+        "personal-ai-assistant",
+        "python",
+        "self-hosted",
+        "telegram-bot-ai-assistant",
+        "webui",
+        "workflow-automation"
+      ],
+      "category": "AI",
+      "hn_points": 260,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "Nanobot: Ultra-Lightweight Alternative to OpenClaw",
+          "url": "https://github.com/HKUDS/nanobot",
+          "points": 257
+        },
+        {
+          "title": "Nanobot: Ultra-Lightweight Personal AI Assistant",
+          "url": "https://github.com/HKUDS/nanobot",
+          "points": 3
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://nanobot.wiki",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "NVIDIA/TensorRT-LLM",
+      "name": "TensorRT-LLM",
+      "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "stars": 15330,
+      "growth24h": null,
+      "growth7d": 56,
+      "growth1d": 9,
+      "growth30d": 232,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.37,
+      "updated_at": "2026-12-22T02:43:07Z",
+      "language": "Python",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-serving",
+        "moe",
+        "pytorch",
+        "rubin"
+      ],
+      "category": "AI",
+      "hn_points": 87,
+      "hn_count": 18,
+      "hn_stories": [
+        {
+          "title": "NVIDIA introduces TensorRT-LLM for accelerating LLM inference on H100/A100 GPUs",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-supercharges-large-language-model-inference-on-nvidia-h100-gpus/",
+          "points": 69
+        },
+        {
+          "title": "Optimizing Inference on LLMs with NVIDIA TensorRT-LLM",
+          "url": "https://developer.nvidia.com/blog/optimizing-inference-on-llms-with-tensorrt-llm-now-publicly-available/",
+          "points": 3
+        },
+        {
+          "title": "Nvidia Releases TensorRT-LLM",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/blob/release/0.5.0/docs/source/performance.md",
+          "points": 2
+        },
+        {
+          "title": "5x Faster Time to First Token with Nvidia TensorRT-LLM KV Cache Early Reuse",
+          "url": "https://developer.nvidia.com/blog/5x-faster-time-to-first-token-with-nvidia-tensorrt-llm-kv-cache-early-reuse/",
+          "points": 2
+        },
+        {
+          "title": "Automating Inference Optimizations with NVIDIA TensorRT LLM AutoDeploy",
+          "url": "https://developer.nvidia.com/blog/automating-inference-optimizations-with-nvidia-tensorrt-llm-autodeploy/",
+          "points": 1
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://nvidia.github.io/TensorRT-LLM",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "rustmailer/bichon",
+      "name": "bichon",
+      "description": "Bichon – A lightweight, high-performance Rust email archiver with WebUI",
+      "url": "https://github.com/rustmailer/bichon",
+      "stars": 2168,
+      "growth24h": null,
+      "growth7d": 16,
+      "growth1d": 1,
+      "growth30d": 69,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.74,
+      "updated_at": "2026-12-22T01:56:07Z",
+      "language": "Rust",
+      "topics": [
+        "backup",
+        "compression",
+        "email",
+        "email-archiver",
+        "email-archiving",
+        "imap",
+        "mail",
+        "mailarchiva",
+        "mailstore",
+        "oauth2",
+        "openapi",
+        "rust",
+        "search",
+        "self-hosted",
+        "selfhosted",
+        "tantivy",
+        "webui"
+      ],
+      "category": "practical",
+      "hn_points": 62,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Bichon: A lightweight, high-performance Rust email archiver with WebUI",
+          "url": "https://github.com/rustmailer/bichon",
+          "points": 62
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://bichon.rustmailer.com",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "uxlfoundation/oneDNN",
+      "name": "oneDNN",
+      "description": "Open-source library of optimized deep learning operations (matmul, convolution, attention) for CPUs (x64, AArch64, RISC-V) and Intel GPUs. Used by PyTorch, TensorFlow, OpenVINO, and ONNX Runtime.",
+      "url": "https://github.com/uxlfoundation/oneDNN",
+      "stars": 4112,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 2,
+      "growth30d": 22,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.05,
+      "updated_at": "2026-12-22T02:41:36Z",
+      "language": "C++",
+      "topics": [
+        "aarch64",
+        "ace",
+        "amx",
+        "arm",
+        "avx10",
+        "convolution",
+        "cpp",
+        "deep-learning",
+        "inference",
+        "intel-gpu",
+        "llm",
+        "matmul",
+        "mxfp8",
+        "oneapi",
+        "onednn",
+        "performance",
+        "risc-v",
+        "sycl",
+        "x64",
+        "x86-64"
+      ],
+      "category": "AI",
+      "hn_points": 35,
+      "hn_count": 14,
+      "hn_stories": [
+        {
+          "title": "Fujitsu contributes ARMv8/SVE support to Intel's oneDNN library",
+          "url": "https://blog.fltech.dev/entry/2020/11/19/fugaku-onednn-deep-dive-en",
+          "points": 3
+        },
+        {
+          "title": "Intel OneDNN 3.15 Promotes RISC-V from Experimental to Production",
+          "url": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
+          "points": 2
+        },
+        {
+          "title": "TensorFlow 2.9 enables oneDNN by default",
+          "url": "https://blog.tensorflow.org/2022/05/whats-new-in-tensorflow-29.html",
+          "points": 2
+        },
+        {
+          "title": "Optimizing XLA CPU with OneDNN [video]",
+          "url": "https://www.youtube.com/watch?v=5b5jBnNpWXQ",
+          "points": 1
+        },
+        {
+          "title": "Show HN: Fast,Compiled deep-learning based modules for inferencing on CPUs",
+          "url": "https://ramanlabs.in/static/products.html",
+          "points": 6
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "http://uxlfoundation.github.io/oneDNN/",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "sgl-project/sglang",
+      "name": "sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 40090,
+      "growth24h": null,
+      "growth7d": 225,
+      "growth1d": 32,
+      "growth30d": 1228,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.56,
+      "updated_at": "2026-12-22T02:46:51Z",
+      "language": "Python",
+      "topics": [
+        "attention",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "diffusion",
+        "glm",
+        "gpt-oss",
+        "inference",
+        "llama",
+        "llm",
+        "minimax",
+        "moe",
+        "qwen",
+        "qwen-image",
+        "reinforcement-learning",
+        "transformer",
+        "vlm",
+        "wan"
+      ],
+      "category": "AI",
+      "hn_points": 8,
+      "hn_count": 5,
+      "hn_stories": [
+        {
+          "title": "Mini-sglang: A compact implementation of SGLang",
+          "url": "https://github.com/sgl-project/mini-sglang",
+          "points": 2
+        },
+        {
+          "title": "Mini-SGLang: A lightweight yet high-performance inference framework for LLM",
+          "url": "https://github.com/sgl-project/mini-sglang",
+          "points": 2
+        },
+        {
+          "title": "SGLang – High-performance serving framework for LLM's and multimodal models",
+          "url": "https://github.com/sgl-project/sglang",
+          "points": 1
+        },
+        {
+          "title": "Mini SGLang",
+          "url": "https://github.com/sgl-project/mini-sglang",
+          "points": 1
+        },
+        {
+          "title": "SGLang-Omni",
+          "url": "https://sgl-project.github.io/sglang-omni/",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://sglang.io",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "name": "anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 12627,
+      "growth24h": null,
+      "growth7d": 2466,
+      "growth1d": 616,
+      "growth30d": 2696,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 24.27,
+      "updated_at": "2026-12-22T02:46:16Z",
+      "language": "Rust",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "category": "AI",
+      "hn_points": 4,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Anarlog: Open-Source Granola AI Alternative",
+          "url": "https://github.com/fastrepl/anarlog",
+          "points": 4
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://anarlog.so",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "volcengine/OpenViking",
+      "name": "OpenViking",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "url": "https://github.com/volcengine/OpenViking",
+      "stars": 43941,
+      "growth24h": null,
+      "growth7d": 245,
+      "growth1d": 32,
+      "growth30d": 1454,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.56,
+      "updated_at": "2026-12-22T02:44:37Z",
+      "language": "Python",
+      "topics": [
+        "agent-context",
+        "agent-memory",
+        "agent-plugins",
+        "agentic-rag",
+        "context-database",
+        "dsh-plugin",
+        "knowledge-base",
+        "magpie-plugin",
+        "memory",
+        "memory-management",
+        "self-evolving",
+        "vector-database"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Show HN: We Build Shareable Context Layer for Agent Teams",
+          "url": "https://github.com/volcengine/OpenViking",
+          "points": 2
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://openviking.ai",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "datamodel-code-generator/datamodel-code-generator",
+      "name": "datamodel-code-generator",
+      "description": "Generate Pydantic v2 models, dataclasses, TypedDict, and msgspec.Struct from OpenAPI, JSON Schema, GraphQL, Avro, Protobuf, and raw JSON/YAML/CSV, plus FastAPI servers and Python clients from OpenAPI.",
+      "url": "https://github.com/datamodel-code-generator/datamodel-code-generator",
+      "stars": 4082,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 0,
+      "growth30d": 22,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.1,
+      "updated_at": "2026-12-22T02:42:07Z",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "code-generator",
+        "csv",
+        "dataclass",
+        "datamodel",
+        "fastapi",
+        "generator",
+        "graphql",
+        "json-schema",
+        "msgspec",
+        "openapi",
+        "openapi-codegen",
+        "pydantic",
+        "python",
+        "swagger",
+        "swagger-codegen",
+        "typeddict",
+        "yaml"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Datamodel-code-generator: Pydantic model/dataclass from OpenAPI, JSON, YAML",
+          "url": "https://github.com/koxudaxi/datamodel-code-generator",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://datamodel-code-generator.koxudaxi.dev/",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "everyinfra/everyinfra-agent-plugins",
+      "name": "everyinfra-agent-plugins",
+      "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 1,151 data APIs across 139 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
+      "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
+      "stars": 2065,
+      "growth24h": null,
+      "growth7d": 297,
+      "growth1d": 44,
+      "growth30d": 1354,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 16.8,
+      "updated_at": "2026-12-22T02:39:35Z",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "amazon-scraper",
+        "claude-code",
+        "cursor",
+        "douyin",
+        "everyinfra",
+        "instagram-api",
+        "linkedin-scraper",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "reddit-api",
+        "scraper-api",
+        "serp-api",
+        "tiktok-api",
+        "twitter-api",
+        "web-scraping",
+        "xiaohongshu",
+        "youtube-api"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=listing_2026q4&utm_content=everyinfra-agent-plugins",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "bex-co/beancount-io",
+      "name": "beancount-io",
+      "description": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
+      "url": "https://github.com/bex-co/beancount-io",
+      "stars": 1628,
+      "growth24h": null,
+      "growth7d": 194,
+      "growth1d": 190,
+      "growth30d": 936,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 13.53,
+      "updated_at": "2026-12-22T02:38:27Z",
+      "language": "TypeScript",
+      "topics": [
+        "accounting",
+        "android",
+        "beancount",
+        "bookkeeping",
+        "double-entry",
+        "expo",
+        "finance",
+        "fintech",
+        "graphql",
+        "ios",
+        "ledger",
+        "mobile-app",
+        "money-manager",
+        "personal-finance",
+        "plaintext-accounting",
+        "react-native",
+        "typescript"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://beancount.io",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    }
+  ]
+}

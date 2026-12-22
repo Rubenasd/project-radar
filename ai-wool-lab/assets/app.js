@@ -51,7 +51,7 @@ function renderSubnav(){
 }
 function setSection(next){
  if(!navConfig[next])return;
- section=next;sub="all";renderSubnav();
+ section=next;sub="all";if(next==="ai"){kind="全部";view="list";document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view==="list"));}renderSubnav();
  $("#breadcrumb").textContent=navConfig[section].title;
  $("#heroTitle").textContent=heroCopy[section][0];$("#heroDesc").textContent=heroCopy[section][1];
  $("#aiPanel").hidden=section!=="ai";$("#genericPanel").hidden=section==="ai";

@@ -72,7 +72,7 @@ def main():
   # Public-page availability is not proof of quota, price, eligibility or deadline.
   if x.get("status")!="已核实": x["status"]="待核实"
   x["deadline_bj"]=None
- DATA.write_text(json.dumps(items,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ DATA.write_text(json.dumps(items,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  counts={}
  for x in items: counts[x["snapshot_status"]]=counts.get(x["snapshot_status"],0)+1
  print("Checked",len(items),"entries; snapshot states:",counts)

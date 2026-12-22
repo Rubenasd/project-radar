@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26",
+    "source": "Google AI Developers",
+    "date": "",
+    "review_required": true
+  },
+  {
+    "title": "On-device structured decisions in Google AI Edge Gallery",
+    "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Bu",
+    "source": "Google AI Developers",
+    "date": "",
+    "review_required": true
+  },
+  {
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "source": "Cloudflare Blog",
+    "date": "Wed, 16 Dec 2026 14:00:00 GMT",
+    "review_required": true
+  },
+  {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+    "source": "Cloudflare Blog",
+    "date": "Thu, 10 Dec 2026 14:02:57 GMT",
+    "review_required": true
+  },
+  {
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "source": "Cloudflare Blog",
+    "date": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "review_required": true
+  },
+  {
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "source": "Cloudflare Blog",
+    "date": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "review_required": true
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "summary": "",
+    "source": "Hugging Face Blog",
+    "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "review_required": true
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "summary": "",
+    "source": "Hugging Face Blog",
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "review_required": true
+  },
+  {
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "url": "https://huggingface.co/blog/token-pooling",
+    "summary": "",
+    "source": "Hugging Face Blog",
+    "date": "Wed, 11 Nov 2026 00:00:00 GMT",
+    "review_required": true
+  },
+  {
+    "title": "tokenizers v1: encode, decode and scaling, measured",
+    "url": "https://huggingface.co/blog/tokenizers-v1",
+    "summary": "",
+    "source": "Hugging Face Blog",
+    "date": "Mon, 21 Sep 2026 00:00:00 GMT",
+    "review_required": true
+  }
+]

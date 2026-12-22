@@ -1,19 +1,10 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f6f8"><title>每日领羊毛 · 各家 AI 免费额度都在这儿</title><meta name="description" content="每日领羊毛：整理各家 AI 每日、每月免费额度，新人福利与限时羊毛。"><link rel="stylesheet" href="assets/style.css"></head>
-<body>
-<header class="hero wrap">
- <div class="hero-head"><div><h1>每日领羊毛 <small>各家 AI 每天、每月免费送的额度，都在这儿。</small></h1></div><div class="hero-actions"><button id="shareBtn" class="share">↗ 分享</button><div class="sheep-tip">清爽了一点～还有 <b id="remainingTop">0</b> 块</div></div></div>
- <div class="overview"><div class="worth"><label>现在还能领</label><strong id="worth">约 ¥0</strong><p id="remainText">正在统计可领福利…</p><a href="#woolList">另有 <b id="paidCount">0</b> 条付费福利 ›</a></div><div class="today"><label>今天我已领到（<b id="signCount">0</b> 份）</label><strong id="todayValue">¥0</strong></div><div class="refresh"><label>每日羊毛刷新</label><strong id="countdown">--:--:--</strong></div><div class="sheep-art" aria-hidden="true">🐑<span>✦　✦　✦</span></div></div>
- <div class="streak"><div class="calendar" id="calendar"></div><b id="streakText">连续来了 0 天</b><span>每天领满 3 张 +1 算力 · 连续来 7 天 +5 算力</span><button id="dailySign" class="dark-btn">每日签到</button></div>
-</header>
-<main class="wrap">
- <div class="tabs"><button class="tab active" data-view="list">🎁 羊毛列表</button><button class="tab" data-view="mine">▣ 我的羊毛裤 <i id="mineCount">0</i></button></div>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f5f7"><title>AI 羊毛列表 · 每日免费额度</title><meta name="description" content="筛选各家 AI 每日、每月、新人及限时免费额度，记录已领取福利。"><link rel="stylesheet" href="assets/style.css"></head>
+<body><main class="wrap wool-app">
+ <nav class="tabs" aria-label="羊毛页面"><button class="tab active" data-view="list">🎁 羊毛列表</button><button class="tab" data-view="mine">▣ 我的羊毛裤 <i id="mineCount">0</i></button></nav>
  <section class="vendors"><b>想用哪家</b><div id="vendorChips"></div></section>
  <section class="filters"><div id="typeFilters"></div><div class="filter-right"><button class="scope active" data-scope="全部">全部 <b id="allCount">0</b></button><button class="scope" data-scope="国内">国内 <b id="cnCount">0</b></button><button class="scope" data-scope="海外">海外 <b id="overseasCount">0</b></button><label class="api-toggle"><input id="apiOnly" type="checkbox"> 只看能接 API 的</label></div></section>
- <section id="woolList"><div class="list-head"><b id="listTitle">全部羊毛</b><span id="resultCount"></span><input id="search" type="search" placeholder="搜索平台 / 模型 / 额度"></div><div id="cards" class="cards"></div><div id="empty" hidden>这里还没有羊毛，换个筛选条件试试。</div></section>
- <section id="submitSection" class="submit-strip"><div><b>发现我们没收的羊毛？</b><span>提交通过 +100 算力，并在卡片上署名</span></div><button id="openSubmit" class="dark-btn">提交羊毛</button></section>
- <footer><span>每日羊毛 · 免费额度信息仅供参考，领取前请核对官方规则。</span><a href="https://github.com/Rubenasd/project-radar/tree/main/ai-wool-lab">项目说明 ↗</a></footer>
+ <section id="woolList"><div class="list-head"><b id="listTitle">全部羊毛</b><span id="resultCount"></span><input id="search" type="search" placeholder="搜索平台 / 模型 / 额度 / 规则"></div><div id="cards" class="cards"></div><div id="empty" hidden>没有符合条件的羊毛，试试其他筛选条件。</div></section>
 </main>
-<dialog id="submitDialog"><form id="submitForm"><button type="button" class="x" data-close>×</button><h2>提交一条新羊毛</h2><p>请提供官方福利入口，提交内容会先进入本地待审核列表。</p><label>平台名称<input name="name" required maxlength="60" placeholder="例如：某 AI 平台"></label><label>官方领取链接<input name="url" type="url" required placeholder="https://..."></label><label>免费额度与规则<textarea name="description" required maxlength="500" placeholder="额度、重置周期、领取条件、地区限制…"></textarea></label><label>你的署名（选填）<input name="author" maxlength="30" placeholder="怎么称呼你"></label><button class="yellow-btn" type="submit">提交审核</button></form></dialog>
 <dialog id="detailDialog"><button class="x" data-close>×</button><div id="detailBody"></div></dialog>
 <script src="assets/app.js" defer></script></body></html>

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio",
+    "provider": "Google",
+    "category": "免费 API",
+    "icon": "G",
+    "status": "需核实",
+    "description": "Gemini API 开发者入口；免费层的模型、地区、速率和配额以官方定价页为准。",
+    "quota": "官方免费层可能随模型和地区调整。",
+    "limits": "需遵守速率限制及数据使用政策。",
+    "url": "https://aistudio.google.com/",
+    "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "Gemini",
+      "API"
+    ]
+  },
+  {
+    "id": "groq",
+    "name": "GroqCloud",
+    "provider": "Groq",
+    "category": "免费 API",
+    "icon": "G",
+    "status": "需核实",
+    "description": "高速模型推理 API；免费开发者层的模型和速率限制请查看官方文档。",
+    "quota": "以官方 Rate Limits 页面为准。",
+    "limits": "速率和可用模型可能变化。",
+    "url": "https://console.groq.com/",
+    "source": "https://console.groq.com/docs/rate-limits",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "LLM",
+      "推理"
+    ]
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "provider": "OpenRouter",
+    "category": "免费 API",
+    "icon": "O",
+    "status": "需核实",
+    "description": "聚合多家模型的统一 API，可筛选免费模型，具体可用性以模型目录为准。",
+    "quota": "部分模型标记为免费，政策可能变化。",
+    "limits": "免费模型可能有每日请求限制。",
+    "url": "https://openrouter.ai/models?max_price=0",
+    "source": "https://openrouter.ai/docs",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "模型聚合",
+      "API"
+    ]
+  },
+  {
+    "id": "cloudflare-ai",
+    "name": "Cloudflare Workers AI",
+    "provider": "Cloudflare",
+    "category": "云算力",
+    "icon": "☁",
+    "status": "需核实",
+    "description": "在 Cloudflare 网络运行 AI 模型；免费额度及计费单位请查看官方定价。",
+    "quota": "以官方定价和账户面板为准。",
+    "limits": "受账户计划、模型和每日用量限制。",
+    "url": "https://developers.cloudflare.com/workers-ai/",
+    "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "推理",
+      "云算力"
+    ]
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "provider": "Hugging Face",
+    "category": "免费模型",
+    "icon": "🤗",
+    "status": "需核实",
+    "description": "开源模型、Spaces 和推理服务社区；需区分模型下载与托管推理。",
+    "quota": "不同服务有各自免费层或资源限制。",
+    "limits": "部分推理服务可能排队、休眠或收费。",
+    "url": "https://huggingface.co/",
+    "source": "https://huggingface.co/docs",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "开源模型",
+      "Spaces"
+    ]
+  },
+  {
+    "id": "nvidia-build",
+    "name": "NVIDIA Build",
+    "provider": "NVIDIA",
+    "category": "开发者福利",
+    "icon": "N",
+    "status": "需核实",
+    "description": "NVIDIA 开发者模型 API 与活动入口；免费额度以活动和账户资格为准。",
+    "quota": "以当前开发者计划和活动页面为准。",
+    "limits": "活动资格、地区和有效期可能有限制。",
+    "url": "https://build.nvidia.com/",
+    "source": "https://build.nvidia.com/",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "NIM",
+      "开发者"
+    ]
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "provider": "Cohere",
+    "category": "免费 API",
+    "icon": "C",
+    "status": "需核实",
+    "description": "语言模型、Embedding 和 Rerank API；试用计划与生产用途限制以官方说明为准。",
+    "quota": "以官方 Trial Key 与计费说明为准。",
+    "limits": "试用密钥可能限制商业用途和速率。",
+    "url": "https://dashboard.cohere.com/",
+    "source": "https://docs.cohere.com/",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "Embedding",
+      "Rerank"
+    ]
+  },
+  {
+    "id": "github-models",
+    "name": "GitHub Models",
+    "provider": "GitHub",
+    "category": "免费模型",
+    "icon": "⌘",
+    "status": "需核实",
+    "description": "在 GitHub 开发者工作流中试用多种模型；免费使用范围以官方说明为准。",
+    "quota": "以 GitHub Models 文档和账户页面为准。",
+    "limits": "预览功能及额度可能调整。",
+    "url": "https://github.com/marketplace/models",
+    "source": "https://docs.github.com/en/github-models",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "GitHub",
+      "模型"
+    ]
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "provider": "Ollama",
+    "category": "免费模型",
+    "icon": "◉",
+    "status": "可申请",
+    "description": "本地运行开源大模型的工具；软件本身免费，模型运行需要自己的硬件资源。",
+    "quota": "本地运行软件免费，模型许可需单独确认。",
+    "limits": "算力和显存由本地设备承担。",
+    "url": "https://ollama.com/",
+    "source": "https://github.com/ollama/ollama",
+    "verified_at": "软件免费；模型许可需单独查看",
+    "tags": [
+      "本地模型",
+      "开源"
+    ]
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "provider": "Replicate",
+    "category": "免费 API",
+    "icon": "R",
+    "status": "需核实",
+    "description": "运行和部署开源模型的平台；新用户试用额度需以账户页面为准。",
+    "quota": "不保证持续免费，查看当前账户计费信息。",
+    "limits": "不同模型按运行时间或硬件计费。",
+    "url": "https://replicate.com/",
+    "source": "https://replicate.com/docs",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "模型托管",
+      "推理"
+    ]
+  },
+  {
+    "id": "cloudflare-workers",
+    "name": "Cloudflare Workers",
+    "provider": "Cloudflare",
+    "category": "云算力",
+    "icon": "☁",
+    "status": "需核实",
+    "description": "边缘计算平台，适合部署轻量 API 和 AI 应用外围服务。",
+    "quota": "免费计划请求量和资源限制以官方定价为准。",
+    "limits": "CPU 时间、请求数和存储均有限制。",
+    "url": "https://workers.cloudflare.com/",
+    "source": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "Serverless",
+      "边缘计算"
+    ]
+  },
+  {
+    "id": "together",
+    "name": "Together AI",
+    "provider": "Together AI",
+    "category": "免费 API",
+    "icon": "T",
+    "status": "需核实",
+    "description": "开源模型推理与微调平台；试用额度、活动和账户资格以官方页面为准。",
+    "quota": "可能提供限时试用，不保证常驻免费。",
+    "limits": "查看当前计费、试用条款及有效期。",
+    "url": "https://www.together.ai/",
+    "source": "https://docs.together.ai/",
+    "verified_at": "尚未人工核实",
+    "tags": [
+      "开源模型",
+      "推理"
+    ]
+  }
+]

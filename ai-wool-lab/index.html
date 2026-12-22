@@ -1,10 +1,93 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f5f7"><title>AI 羊毛列表 · 每日免费额度</title><meta name="description" content="筛选各家 AI 每日、每月、新人及限时免费额度，记录已领取福利。"><link rel="stylesheet" href="assets/style.css"></head>
-<body><main class="wrap wool-app">
- <nav class="tabs" aria-label="羊毛页面"><button class="tab active" data-view="list">🎁 羊毛列表</button><button class="tab" data-view="mine">▣ 我的羊毛裤 <i id="mineCount">0</i></button></nav>
- <section class="vendors"><b>想用哪家</b><div id="vendorChips"></div></section>
- <section class="filters"><div id="typeFilters"></div><div class="filter-right"><button class="scope active" data-scope="全部">全部 <b id="allCount">0</b></button><button class="scope" data-scope="国内">国内 <b id="cnCount">0</b></button><button class="scope" data-scope="海外">海外 <b id="overseasCount">0</b></button><label class="api-toggle"><input id="apiOnly" type="checkbox"> 只看能接 API 的</label></div></section>
- <section id="woolList"><div class="list-head"><b id="listTitle">全部羊毛</b><span id="resultCount"></span><input id="search" type="search" placeholder="搜索平台 / 模型 / 额度 / 规则"></div><div id="cards" class="cards"></div><div id="empty" hidden>没有符合条件的羊毛，试试其他筛选条件。</div></section>
-</main>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14221d">
+<title>福利雷达｜AI、游戏、软件与 GitHub 好资源</title>
+<meta name="description" content="福利雷达：发现 AI 免费额度、游戏喜加一、软件限免折扣，以及 GitHub 工具、Prompt、Skill 和 MCP。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app-shell" id="appShell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="./" aria-label="福利雷达首页">
+      <span class="brand-mark">福</span>
+      <span class="brand-copy"><strong>福利雷达</strong><small>FREEBIE RADAR</small></span>
+    </a>
+    <div class="side-caption">资源导航</div>
+    <nav class="main-nav" aria-label="主要分类">
+      <button class="nav-item active" data-section="ai"><span class="nav-icon">✳</span><span>AI 福利</span><b id="navAiCount">—</b></button>
+      <button class="nav-item" data-section="games"><span class="nav-icon">▣</span><span>游戏</span><b>NEW</b></button>
+      <button class="nav-item" data-section="software"><span class="nav-icon">▤</span><span>软件</span><b>NEW</b></button>
+      <button class="nav-item" data-section="github"><span class="nav-icon">⌘</span><span>GitHub</span><b id="navGithubCount">—</b></button>
+    </nav>
+    <div class="side-divider"></div>
+    <div class="side-caption" id="subCaption">AI 福利分类</div>
+    <nav class="sub-nav" id="sidebarSubnav"></nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-note"><span class="note-dot"></span><span>重视来源与核实状态<br><small>不把“网页可访问”当作福利已核实</small></span></div>
+      <a class="github-link" href="https://github.com/Rubenasd/project-radar" target="_blank" rel="noopener">项目开源地址 <span>↗</span></a>
+    </div>
+  </aside>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <main class="main-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="mobile-menu" id="mobileMenu" aria-label="打开导航">☰</button>
+        <div class="breadcrumb"><span>福利雷达</span><i>/</i><strong id="breadcrumb">AI 福利</strong></div>
+      </div>
+      <div class="topbar-right">
+        <label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="搜索福利、项目、关键词…" autocomplete="off"></label>
+        <span class="update-indicator"><i></i><span id="lastSync">数据加载中</span></span>
+      </div>
+    </header>
+    <div class="page-content">
+      <section class="welcome">
+        <div class="welcome-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> DISCOVER · CLAIM · SAVE</div>
+          <h1 id="heroTitle">值得薅的羊毛，都在这里。</h1>
+          <p id="heroDesc">AI 免费额度、游戏喜加一、软件限免折扣，还有 GitHub 上值得收藏的开源好东西。</p>
+        </div>
+        <div class="welcome-side">
+          <div class="welcome-date" id="todayDate">TODAY</div>
+          <div class="welcome-hint">每天发现一点好资源 <span>✦</span></div>
+        </div>
+      </section>
+      <section class="stats-row" aria-label="资源总览">
+        <div class="stat-card"><span class="stat-icon ai-icon">✳</span><div><small>AI 福利</small><strong id="statAi">—</strong></div><em>条目</em></div>
+        <div class="stat-card"><span class="stat-icon game-icon">▣</span><div><small>游戏福利</small><strong>采集中</strong></div><em>即将开放</em></div>
+        <div class="stat-card"><span class="stat-icon soft-icon">▤</span><div><small>软件福利</small><strong>采集中</strong></div><em>即将开放</em></div>
+        <div class="stat-card"><span class="stat-icon git-icon">⌘</span><div><small>GitHub 项目</small><strong id="statGithub">—</strong></div><em>个项目</em></div>
+      </section>
+
+      <section id="aiPanel" class="content-panel">
+        <div class="section-title-row">
+          <div><div class="section-kicker">AI FREEBIES</div><h2>AI 福利列表</h2><p>把免费额度、限时权益和领取规则放在一起，先看清状态再去领取。</p></div>
+          <span class="live-tag"><i></i> 原有 AI 数据</span>
+        </div>
+        <nav class="tabs" aria-label="羊毛页面"><button class="tab active" data-view="list">🎁 羊毛列表</button><button class="tab" data-view="mine">▣ 我的羊毛裤 <i id="mineCount">0</i></button></nav>
+        <section class="vendors"><b>平台</b><div id="vendorChips"></div></section>
+        <section class="filters"><div id="typeFilters"></div><div class="filter-right"><button class="scope active" data-scope="全部">全部 <b id="allCount">0</b></button><button class="scope" data-scope="国内">国内 <b id="cnCount">0</b></button><button class="scope" data-scope="海外">海外 <b id="overseasCount">0</b></button><label class="api-toggle"><input id="apiOnly" type="checkbox"> 只看能接 API</label></div></section>
+        <section id="woolList"><div class="list-head"><b id="listTitle">全部羊毛</b><span id="resultCount"></span></div><div id="cards" class="cards"></div><div id="empty" class="empty-panel" hidden>没有符合条件的羊毛，试试其他筛选条件。</div></section>
+      </section>
+
+      <section id="genericPanel" class="content-panel" hidden>
+        <div class="section-title-row">
+          <div><div class="section-kicker" id="genericKicker">FREEBIE RADAR</div><h2 id="contentTitle">游戏福利</h2><p id="contentDesc"></p></div>
+          <span class="live-tag muted" id="genericBadge">数据源入口</span>
+        </div>
+        <div class="generic-toolbar"><div id="genericMetric" class="generic-metric"></div><label class="sort-wrap" id="sortWrap" hidden>排序 <select id="genericSort"><option value="stars">Star 数</option><option value="updated">最近更新</option></select></label></div>
+        <div class="notice" id="genericNotice"><span>i</span><p></p></div>
+        <div class="source-grid" id="sourceGrid" hidden></div>
+        <div class="repo-grid" id="repoCards" hidden></div>
+        <div class="empty-panel generic-empty" id="genericEmpty" hidden></div>
+      </section>
+      <footer class="page-footer"><span>福利雷达 · 让好资源更容易被发现</span><span>数据以来源页面和官方规则为准</span></footer>
+    </div>
+  </main>
+</div>
 <dialog id="detailDialog"><button class="x" data-close>×</button><div id="detailBody"></div></dialog>
-<script src="assets/app.js" defer></script></body></html>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

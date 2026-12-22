@@ -99,7 +99,7 @@ function renderAI(){
  $("#cards").innerHTML=rows.map(x=>{
   const claimed=claimActive(x.id),reset=claimed?nextReset(x.kind):"";
   return '<article class="card '+(claimed?"claimed-card":"")+'" data-id="'+esc(x.id)+'">'+
-   '<div class="card-top"><div class="logo">'+esc(x.icon||"✦")+'</div><div class="card-title-wrap"><div class="card-name">'+esc(x.name)+'</div><div class="sub">'+(x.models_count>0?esc(x.models_count)+" 个模型可用":"模型目录待核实")+" · "+esc(x.verified_at||"待核实")+" 核实</div></div><span class="period '+(x.kind==="每天领"?"daily":"")+'">'+esc(x.kind)+'</span></div>'+
+   '<div class="card-top"><div class="logo">'+esc(x.icon||"✦")+'</div><div class="card-title-wrap"><div class="card-name">'+esc(x.name)+'</div><div class="sub">'+(x.models_count>0?esc(x.models_count)+" 个模型可用":"模型目录待核实")+" · "+esc(x.verified_at||"待核实")+' 核实</div></div><span class="period '+(x.kind==="每天领"?"daily":"")+'">'+esc(x.kind)+'</span></div>'+
    '<div class="amount">'+(x.value_cny?'<span class="approx">约 ¥</span>'+esc(x.value_cny):esc(x.quota||"免费额度"))+'<small> '+esc(x.unit||"")+'</small></div>'+
    '<div class="desc">'+esc(x.description)+'</div><div class="models">能用：'+esc(x.models||"以官方页面为准")+'</div>'+
    '<div class="tags"><span class="tag">'+esc(x.region||"地区待核实")+'</span><span class="tag '+(x.api?"green":"")+'">'+(x.api?"能接 API":"仅软件内使用")+'</span><span class="tag">'+(x.card_required===null?"绑卡待核实":x.card_required?"需绑卡":"不用绑卡")+'</span><span class="tag">'+esc(x.requirement||"")+'</span></div>'+

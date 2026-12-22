@@ -1,17 +1,29 @@
-# AI 羊毛研究所
+# 每日领羊毛
 
-本目录是 Project Radar 仓库内的独立 AI 免费资源导航子站，不覆盖原有项目雷达与资源日报。
+这是一个独立子站，按参考页面的核心交互整理 AI 每日/月度免费额度：顶部羊毛总览、每日签到与倒计时、厂商筛选、周期筛选、国内/海外筛选、API 筛选、额度卡片、领取记账、个人羊毛裤和羊毛提交入口。
 
-## 页面
-GitHub Pages 发布后访问：`https://rubenasd.github.io/project-radar/ai-wool-lab/`
+## 页面地址
 
-## 更新机制
-仓库现有 GitHub Actions 工作流会每日运行 `scripts/collect.py`，并运行本目录的 `ai-wool-lab/scripts/collect.py`。后者仅采集 Google AI Developers、Cloudflare、Hugging Face 公开 RSS 中可能相关的文章，写入 `data/discoveries.json` 作为待审核线索，不会自动认证免费额度。
+GitHub Pages 发布成功后：
+`https://rubenasd.github.io/project-radar/ai-wool-lab/`
 
-## 编辑资源
-编辑 `data/resources.json`。请核对官方入口、免费层、地区资格、速率限制、商业用途与有效期后，再把状态改成“可申请”。初始条目多数标记为“需核实”。
+## 当前功能说明
+
+- **额度卡片**：显示平台、每日/每月周期、额度、可用模型、地区、API 能力、绑卡/领取条件、核实日期和官方领取链接。
+- **筛选搜索**：按厂商、每天领/每月领/新人送/限时羊毛/付费福利、国内/海外和 API 能力筛选。
+- **我的羊毛裤**：在卡片上“记为已领”后，记录到当前浏览器；可在“我的羊毛裤”查看并撤销。
+- **签到与刷新**：签到日期、连续签到天数、每日刷新倒计时在本机记录。
+- **提交羊毛**：提交内容暂存在当前浏览器的待审核记录中。它不会自动发布到公共列表，需要维护者核验后更新数据文件。
+- **自动采集**：GitHub Actions 每日采集公开 RSS 资讯线索；线索不是免费额度认证，不能自动当作已确认福利。
+
+## 数据维护
+
+编辑 `data/resources.json`。每条记录包含 `kind`、`quota`、`value_cny`、`unit`、`models`、`region`、`api`、`card_required`、`requirement`、`claim_url`、`source_url` 和 `verified_at`。
+
+当前示例额度来自参考页面展示的信息，状态仍需逐项复核。请在正式确认后更新核实日期和规则；免费额度、地区资格、速率、绑卡要求和有效期均可能变化。不要将未经核实的估值写成保证可领取的现金价值。
 
 ## 本地预览
-在仓库根目录运行 `python -m http.server 8000`，打开 `http://localhost:8000/ai-wool-lab/`。
 
-不要将 API Key、密码或个人 Token 提交到仓库。
+在仓库根目录运行 `python -m http.server 8000`，访问 `http://localhost:8000/ai-wool-lab/`。
+
+个人记录使用浏览器 localStorage，不跨设备同步；当前版本没有登录账号或服务端用户数据库。不要提交 API Key、密码或个人 Token。

@@ -45,11 +45,17 @@ jobs:
         run: python scripts/collect.py
       - name: Collect AI free-resource discovery leads
         run: python ai-wool-lab/scripts/collect.py
+      - name: Install browser for public evidence snapshots
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Verify official URLs and capture timestamped snapshots
+        run: python ai-wool-lab/scripts/verify_offers.py
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ ai-wool-lab/data/
+          git add data/ ai-wool-lab/data/ ai-wool-lab/evidence/
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh radar and AI wool data"
             git push origin HEAD:main

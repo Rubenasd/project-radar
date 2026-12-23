@@ -144,8 +144,11 @@ def parse_explicit_deadline(text, item):
     else:
         y, month, day, hour, minute, zone_text = match.groups()
     try:
-        hour = int(hour) if hour is not None else 23
-        minute = int(minute) if minute is not None else 59
+        # A date without an explicit hour/minute is not an exact deadline.
+        if hour is None or minute is None:
+            return None
+        hour = int(hour)
+        minute = int(minute)
         zone = zone_text.upper()
         if zone in ("UTC", "GMT", "Z"):
             tz = UTC

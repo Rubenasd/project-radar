@@ -1,0 +1,54 @@
+name: Collect live Steam and AI offers
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "ai-wool-lab/scripts/collect_live_offers.py"
+      - "ai-wool-lab/scripts/verify_offers.py"
+      - "requirements.txt"
+      - ".github/workflows/collect-live-offers.yml"
+permissions:
+  contents: write
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+jobs:
+  collect-live-offers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check collector syntax
+        run: python -m py_compile ai-wool-lab/scripts/collect_live_offers.py ai-wool-lab/scripts/verify_offers.py
+      - name: Install browser for reference import and proof screenshots
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Collect Steam giveaways, Steam discounts, and Mozhenzhen reference leads
+        run: python ai-wool-lab/scripts/collect_live_offers.py
+      - name: Verify AI quotas against official sources and capture proof screenshots
+        run: python ai-wool-lab/scripts/verify_offers.py
+      - name: Commit updated live offer data and evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai-wool-lab/data/game_offers.json ai-wool-lab/data/resources.json ai-wool-lab/evidence/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh Steam and AI live offer data"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -467,7 +467,7 @@ def parse_mozhenzhen_page():
                   /(每天领|每月领|新人送|限时羊毛|付费福利)/.test(t) &&
                   /(能用[:：]|额度|积分|Token|词元|API)/i.test(t);
               };
-              const external = h => /^https?:/i.test(h||'') && !String(h).toLowerCase().includes('mozhenzhen.com');
+const external = h => /^https?:/i.test(h||'') && !String(h).toLowerCase().includes('mozhenzhen.com');
               const out = [], seen = new Set();
               const anchors = [...document.querySelectorAll('a[href]')].filter(a=>external(a.href));
               for (const a of anchors) {
@@ -507,7 +507,7 @@ def parse_mozhenzhen_page():
                 continue
             reference = normalize_reference(record)
             key = normalized_key(reference.get("name")) or hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
-            if key in seen or not reference.get("official_url"):
+            if key in seen or not (reference.get("official_url") or reference.get("claim_url")):
                 continue
             seen.add(key)
             records.append(reference)
@@ -520,7 +520,7 @@ def normalize_reference(record):
     text = record.get("text") or ""
     lines = [clean_text(x) for x in re.split(r"[\r\n]+", text) if clean_text(x)]
     headings = [clean_text(x) for x in record.get("headings", []) if clean_text(x)]
-    ignored = re.compile(r"^(已领|去领取|立即领取|领取|已收藏|收藏|详情|官方页核实|官方核实|核实|分享|隐藏|更多|设置)$", re.I)
+    ignored = re.compile(r"^(已领.*|已领取.*|去领取.*|立即领取.*|领取.*|已收藏.*|收藏.*|详情.*|官方页核实.*|官方核实.*|核实.*|分享.*|隐藏.*|更多.*|设置.*)$", re.I)
     title = next((h for h in headings if not ignored.search(h)), "")
     if not title:
         title = next((line for line in lines if not ignored.search(line) and not re.search(r"^(每天领|每月领|新人送|限时羊毛|付费福利)$", line)), "")
@@ -564,7 +564,6 @@ def normalize_reference(record):
         "deadline_text": deadline_text,
         "region": region,
         "api": api,
-        "reference_text": clean_text(text)[:3500],
     }
 
 def normalized_key(value):

@@ -156,6 +156,43 @@ def steam_discount_rows():
     print(f"[STEAM] Discount search: parsed {len(found)} rows (reported total {total})")
     return list(found.values())[:100]
 
+def steamdb_discount_fallback():
+    """Fallback index for when Steam Store's internal search JSON changes shape."""
+    try:
+        html = get_text("https://steamdb.info/sales/", timeout=35)
+    except Exception as exc:
+        print("[WARN] SteamDB sales fallback failed:", str(exc)[:180])
+        return []
+    soup = BeautifulSoup(html, "html.parser")
+    found = {}
+    for anchor in soup.select('a[href*="/app/"]'):
+        href = anchor.get("href") or ""
+        match = re.search(r"/app/(\d+)", href)
+        if not match:
+            continue
+        appid = int(match.group(1))
+        row = anchor.find_parent("tr") or anchor.parent
+        text = clean_text(row.get_text(" ", strip=True) if row else anchor.get_text(" ", strip=True))
+        pct = re.search(r"-\s*(\d{1,3})\s*%", text)
+        if not pct:
+            continue
+        name = clean_text(anchor.get_text(" ", strip=True))
+        if not name:
+            continue
+        discount = int(pct.group(1))
+        tail = text[pct.end():]
+        price_match = re.search(r"(?:¥|￥|\$|€|£)\s*[\d,.]+", tail)
+        price = price_match.group(0) if price_match else None
+        found[appid] = {
+            "appid": appid, "name": name, "discount_percent": discount,
+            "original_price": None, "current_price": price,
+            "image_url": "", "product_url": f"https://store.steampowered.com/app/{appid}/",
+            "deadline_utc": None,
+            "is_historical_low": bool(re.search(r"all[- ]time low|historical low|2[- ]year low", text, re.I)),
+        }
+    print(f"[STEAM] SteamDB discount fallback parsed {len(found)} rows")
+    return list(found.values())[:100]
+
 def enrich_discount(row):
     data = app_details(row["appid"])
     if data:
@@ -198,7 +235,7 @@ def enrich_discount(row):
         "checked_at": iso(now_utc()),
         "price_region": "JP",
         "currency": "JPY",
-        "is_historical_low": False,
+        "is_historical_low": bool(row.get("is_historical_low", False)),
     })
     return row
 
@@ -379,10 +416,14 @@ def parse_mozhenzhen_page():
         for record in raw:
             text = clean_text(record.get("text"))
             verify_url = record.get("verification_url") or ""
-            if not text or not verify_url or verify_url in seen:
+            if not text or not verify_url:
                 continue
-            seen.add(verify_url)
-            records.append(normalize_reference(record))
+            reference = normalize_reference(record)
+            card_key = normalized_key(reference.get("name")) or hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+            if card_key in seen:
+                continue
+            seen.add(card_key)
+            records.append(reference)
     except Exception as exc:
         print("[WARN] Mozhenzhen reference import failed:", str(exc)[:240])
     print(f"[MOZHENZHEN] Parsed {len(records)} public reference cards")
@@ -538,6 +579,8 @@ def main():
     offers = [x for x in existing if not str(x.get("id", "")).startswith("steam-")]
     try:
         discounts = steam_discount_rows()
+        if not discounts:
+            discounts = steamdb_discount_fallback()
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             enriched = list(pool.map(enrich_discount, discounts))
         offers.extend(enriched)

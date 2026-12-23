@@ -136,3 +136,7 @@ dialog{border:0;border-radius:16px;padding:23px;width:min(480px,calc(100% - 28px
 .offer-highlights span{display:inline-flex;align-items:center;border-radius:5px;background:#f2f7ec;color:#64804d;padding:4px 6px;font-size:8px;line-height:1.35}
 
 .offer-countdown{display:inline-block;margin-left:4px;padding:3px 6px;border-radius:5px;background:#fff4e6;color:#ac7446;font-size:9px;font-weight:800;white-space:nowrap}
+
+/* Honor the HTML hidden attribute for every dynamic section and card container.
+   Component display:grid rules must never override section switching. */
+[hidden]{display:none!important}

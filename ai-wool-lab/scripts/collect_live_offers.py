@@ -437,7 +437,7 @@ def normalize_reference(record):
     title = re.sub(r"\s*\d+\s*个模型可用.*$", "", title)
     title = re.sub(r"\s*[·•]\s*\d{1,2}/\d{1,2}.*$", "", title).strip()
     kind = next((k for k in ("每天领", "每月领", "新人送", "限时羊毛", "付费福利") if k in text), "限时羊毛")
-    quota = next((line for line in lines if re.search(r"\d[\d,.]*\s*(积分|词元|tokens?|token|次/天|次／天|小时/天|小时|请求|credits?|theos|美元|美金)", line, re.I)), "")
+    quota = next((line for line in lines if re.search(r"(?:[$¥]\s*)?\d[\d,.]*\s*(积分|魔粒|点数|词元|tokens?|token|次/天|次／天|小时/天|小时|请求|credits?|theos|美元|美金|额度)", line, re.I)), "")
     models_line = next((line for line in lines if line.startswith("能用：") or line.startswith("能用:")), "")
     description = ""
     if quota and quota in lines:

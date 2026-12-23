@@ -8,8 +8,7 @@ on:
     paths:
       - "scripts/**"
       - "requirements.txt"
-      - "ai-wool-lab/scripts/**"
-      - ".github/workflows/collect-and-deploy.yml"
+      - "ai-wool-lab/scripts/collect.py"
 permissions:
   contents: write
   pages: write

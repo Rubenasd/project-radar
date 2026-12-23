@@ -19,7 +19,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: "pages"
+  group: "pages-fast"
   cancel-in-progress: true
 jobs:
   deploy:

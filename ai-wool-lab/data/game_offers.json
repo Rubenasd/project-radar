@@ -1,23 +1,37 @@
 [
   {
     "id": "epic-dungeon-clawler-202612",
-    "name": "Dungeon Clawler",
+    "name": "抓抓地牢（Dungeon Clawler）",
     "store": "Epic Games Store",
     "category": "giveaway",
     "offer_type": "Epic 喜加一",
     "status": "active",
     "current_price": "免费",
-    "original_price": "US$14.99（美区参考价，地区价格可能不同）",
+    "original_price": "JP¥1,460（Epic 日本区官方标价）",
     "discount_percent": 100,
     "deadline_utc": "2026-12-23T16:00:00Z",
     "deadline_bj": "2026-12-24 00:00（北京时间）",
-    "platform": ["Windows", "macOS"],
+    "platform": [
+      "Windows",
+      "macOS"
+    ],
     "developer": "Stray Fawn Studio",
     "publisher": "Stray Fawn Publishing",
-    "genres": ["卡组构筑", "Roguelite", "地牢探索", "单人"],
-    "summary": "把抓娃娃机变成战斗系统的肉鸽卡组构筑游戏。进入地牢后，操控抓爪从机器里夹取武器、护盾和道具，再利用道具组合与强化效果打败敌人。",
-    "description": "你要一路深入地牢，找回被地牢领主夺走的幸运爪。每次战斗都要操作抓爪获取装备；在关卡之间收集新物品、升级或改造道具，尝试组合出强力流派。游戏还有不同能力的角色、可解锁难度、随机地点和弹珠机等内容。适合喜欢构筑、随机要素和轻策略战斗的玩家。",
-    "highlights": ["完整基础游戏，非试玩版", "抓娃娃机式装备获取与战斗", "道具组合、升级和随机流派", "支持简体中文文本", "单人游玩，支持云存档与手柄"],
+    "genres": [
+      "卡组构筑",
+      "Roguelite",
+      "地牢探索",
+      "单人"
+    ],
+    "summary": "一款把抓娃娃机变成战斗系统的 Roguelike 卡组构筑游戏。每场战斗都要操控抓爪，从机器里夹出武器、护盾和道具，再用物品组合打败敌人。",
+    "description": "玩家深入地牢寻找被地牢领主夺走的幸运爪。战斗时要操作机械抓爪，从充满物品的机器中抓取武器与装备；探索途中不断收集新物品、花金币升级或改造装备，构筑自己的流派。游戏还有不同能力的角色、多个难度、随机地点和弹珠机等内容。",
+    "highlights": [
+      "100% 免费领取完整基础游戏，非试玩版",
+      "抓娃娃机式装备获取与战斗",
+      "物品组合、升级与随机流派",
+      "支持简体中文文本",
+      "单人游玩，支持云存档与手柄"
+    ],
     "how_to_claim": "登录 Epic 账号，打开商品页点击“获取（Get）”，确认订单金额为 0 后完成领取。无需在截止前下载或安装。",
     "claim_note": "这是限时免费领取活动；请在截止时间前完成 0 元订单，是否成功入库以 Epic 账号订单和游戏库显示为准。",
     "image_url": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-14l26.gif",
@@ -25,8 +39,11 @@
     "product_url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
     "source_url": "https://store.epicgames.com/free-games",
     "evidence_source_url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
-    "evidence_note": "Epic 商品页显示基础游戏 -100% 免费及活动结束时间；Epic 商品介绍提供开发商、平台、类型与玩法说明。",
+    "evidence_note": "2026-12-23 检查 Epic 日本区商品页：基础游戏 -100%，显示 JP¥1,460 原价、免费领取，截止 2026/12/23 UTC 16:00；商品页列出 Windows、macOS、简体中文。",
     "checked_date": "2026-12-23",
-    "source_type": "官方商店商品页与活动页"
+    "source_type": "官方商店商品页与活动页",
+    "deadline_jst": "2026-12-24 01:00（日本时间）",
+    "original_price_note": "日本区 Epic 商品页标价 JP¥1,460；其他地区价格可能不同。",
+    "checked_at": "2026-12-23T10:15:00+09:00"
   }
 ]

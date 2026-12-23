@@ -75,11 +75,15 @@ def numeric_quota_evidence(item, text):
     for number in numbers:
         normalized = number.replace(",", "")
         try:
-            number_re = re.escape(normalized)
             if "." not in normalized:
-                number_re = r"(?<![\d.])" + re.escape(normalized) + r"(?![\d.])"
+                digits = re.escape(normalized)
+                if len(normalized) > 3:
+                    digits = re.escape(normalized[:-3]) + r",?" + re.escape(normalized[-3:])
+                number_re = r"(?<![\d.])" + digits + r"(?![\d.])"
             else:
-                number_re = r"(?<![\d.])" + re.escape(normalized.rstrip("0").rstrip(".")) + r"(?![\d.])"
+                whole, fraction = normalized.split(".", 1)
+                fraction = fraction.rstrip("0") or "0"
+                number_re = r"(?<![\d.])" + re.escape(whole) + r"\." + re.escape(fraction) + r"0*(?![\d.])"
         except Exception:
             continue
         match = re.search(number_re, low)

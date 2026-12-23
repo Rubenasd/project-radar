@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 const STORAGE="welfare-radar-ai-v4";
-let all=[],projects=[],projectMeta={},section="ai",sub="all",kind="全部",vendor="全部",scope="全部",apiOnly=false,search="",view="list",sort="stars";
+let all=[],projects=[],projectMeta={},gameOffers=[],section="ai",sub="all",kind="全部",vendor="全部",scope="全部",apiOnly=false,search="",view="list",sort="stars";
 let state=loadState();
 const esc=s=>String(s??"").replace(/[&<>\"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function loadState(){try{return JSON.parse(localStorage.getItem(STORAGE))||{claimed:{},hidden:[]}}catch{return {claimed:{},hidden:[]}}}
@@ -79,6 +79,7 @@ function renderCounts(){
  $("#cnCount").textContent=active.filter(x=>["国内","国内/海外"].includes(x.region)).length;
  $("#overseasCount").textContent=active.filter(x=>["海外","国内/海外"].includes(x.region)).length;
  $("#navAiCount").textContent=active.length;$("#statAi").textContent=active.length;
+ $("#statGames").textContent=gameOffers.filter(o=>offerStatus(o)==="active").length;
  $("#navGithubCount").textContent=projects.length;$("#statGithub").textContent=projects.length;
 }
 function renderVendors(){
@@ -128,6 +129,40 @@ async function shareItem(x){
 function sourceCards(items){
  return items.map(x=>'<article class="source-card"><div class="source-top"><div class="source-icon">'+esc(x.icon)+'</div><div><div class="source-name">'+esc(x.name)+'</div><div class="source-type">'+esc(x.type)+'</div></div></div><p>'+esc(x.desc)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">打开来源页面 ↗</a></article>').join("");
 }
+
+function offerStatus(offer){
+ const now=Date.now();
+ if(offer.start_at_utc&&now<new Date(offer.start_at_utc).getTime())return "upcoming";
+ if(offer.deadline_utc&&now>new Date(offer.deadline_utc).getTime())return "expired";
+ return "active";
+}
+function filteredGameOffers(){
+ let rows=gameOffers.filter(o=>offerStatus(o)!=="expired");
+ if(sub==="epic")rows=rows.filter(o=>/epic/i.test(o.store||""));
+ if(sub==="steam")rows=rows.filter(o=>/steam/i.test(o.store||""));
+ if(sub==="permanent")rows=rows.filter(o=>o.offer_type==="永久免费");
+ if(sub==="trial")rows=rows.filter(o=>o.offer_type==="免费试玩");
+ if(sub==="discount")rows=rows.filter(o=>o.category==="discount");
+ if(sub==="historical")rows=rows.filter(o=>o.is_historical_low===true);
+ if(search)rows=rows.filter(o=>[o.name,o.store,o.summary,o.description,o.developer,(o.genres||[]).join(" "),(o.platform||[]).join(" ")].join(" ").toLowerCase().includes(search));
+ return rows;
+}
+function gameOfferCards(items){
+ return items.map(o=>{
+  const tags=[...(o.genres||[]),...(o.platform||[])].slice(0,7);
+  return '<article class="offer-card">'+
+   '<div class="offer-cover"><img src="'+esc(o.image_url||"")+'" alt="'+esc(o.name)+' 游戏画面" loading="lazy"><span class="offer-cover-tag">'+esc(o.offer_type||"游戏福利")+'</span></div>'+
+   '<div class="offer-body"><div class="offer-meta"><span class="offer-status">'+(offerStatus(o)==="upcoming"?"即将开始":"限时免费 · 可领取")+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
+   '<h3>'+esc(o.name)+'</h3><p class="offer-summary">'+esc(o.summary||o.description)+'</p>'+
+   '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
+   '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价待核实")+'</span><span class="offer-status">-'+Number(o.discount_percent||100)+'%</span></div>'+
+   '<p class="offer-deadline">领取截止：'+esc(o.deadline_bj||"官方未公布")+'</p>'+
+   '<p class="offer-platform">开发商：'+esc(o.developer||"未标注")+' · 平台：'+esc((o.platform||[]).join(" / ")||"以商店页面为准")+'</p>'+
+   '<p class="offer-how"><b>怎么玩：</b>'+esc(o.description||"打开商店查看详情")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"前往商店查看领取规则")+'</p>'+
+   '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">立即去 Epic 领取 ↗</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">官方详情 / 证据</a></div></div></article>';
+ }).join("");
+}
+
 function currentGameSources(){
  if(sub==="permanent")return GAME_SOURCES.filter(x=>["steam-free","gog-free"].includes(x.id));
  if(sub==="steam")return GAME_SOURCES.filter(x=>["steamdb-free","steam-free"].includes(x.id));
@@ -153,7 +188,7 @@ function renderProjects(){
  if(search)list=list.filter(p=>[p.name,p.full_name,p.description,p.language,(p.topics||[]).join(" ")].join(" ").toLowerCase().includes(search));
  list.sort((a,b)=>sort==="updated"?new Date(b.updated_at||0)-new Date(a.updated_at||0):Number(b.stars||0)-Number(a.stars||0));
  $("#genericMetric").textContent=(sub==="prompt"||sub==="skill"||sub==="mcp"?"匹配到 ":"项目库共 ")+list.length+" 个项目";
- $("#sortWrap").hidden=false;$("#repoCards").hidden=false;$("#sourceGrid").hidden=true;
+ $("#sortWrap").hidden=false;$("#repoCards").hidden=false;$("#offerGrid").hidden=true;$("#sourceLabel").hidden=true;$("#sourceGrid").hidden=true;
  $("#repoCards").innerHTML=list.map(p=>{
   const topics=(p.topics||[]).slice(0,4);
   const category=({AI:"AI 工具",productivity:"效率工具",developer:"开发工具",other:"实用软件",magic:"实用工具"})[p.category]||"开源项目";
@@ -166,18 +201,24 @@ function renderProjects(){
  }else $("#genericEmpty").hidden=true;
 }
 function renderGeneric(){
+ $("#offerGrid").hidden=true;$("#sourceLabel").hidden=true;
  const cfg=navConfig[section],item=cfg.items.find(x=>x[0]===sub)||cfg.items[0];
  $("#contentTitle").textContent=item[1];$("#genericKicker").textContent=section==="games"?"GAME FREEBIES":section==="software"?"SOFTWARE FREEBIES":"GITHUB DISCOVERY";
  $("#contentDesc").textContent=section==="games"?"永久免费、限时入库、免费试玩和价格优惠分开整理。":section==="software"?"免费授权、限时试用和付费折扣分开标注，避免混淆。":"直接浏览已发现的 GitHub 项目，或进入 Prompt、Skill、MCP 专项入口。";
- $("#genericBadge").textContent=section==="github"?"GitHub 项目发现":"数据源入口";
- $("#genericNotice").querySelector("p").textContent=section==="games"?"游戏活动采集尚未接入：这里先提供官方商店和活动索引入口。Steam 免费周末不等于永久入库，折扣也不等于免费。":section==="software"?"软件活动采集尚未接入：这里先提供常用来源入口。免费试用、限时授权、永久免费和折扣会严格分开，不显示未经核实的活动。":"项目来自仓库现有 GitHub 发现数据。Star 和更新信息是发现线索，不代表项目质量、安全性或许可证已审核。Prompt、Skill、MCP 暂无收录时可直接查看 GitHub 搜索结果。";
+ $("#genericBadge").textContent=section==="github"?"GitHub 项目发现":section==="games"?"具体活动卡片":"数据源入口";
+ $("#genericNotice").querySelector("p").textContent=section==="games"?"这里直接展示正在进行的游戏免费领取与促销活动，包括游戏介绍、原价、截止时间和官方领取地址。免费试玩、永久入库和限时折扣会分开标注。":section==="software"?"软件活动采集尚未接入：这里先提供常用来源入口。免费试用、限时授权、永久免费和折扣会严格分开，不显示未经核实的活动。":"项目来自仓库现有 GitHub 发现数据。Star 和更新信息是发现线索，不代表项目质量、安全性或许可证已审核。Prompt、Skill、MCP 暂无收录时可直接查看 GitHub 搜索结果。";
  $("#genericEmpty").hidden=true;
  if(section==="games"){
-  $("#sortWrap").hidden=true;$("#repoCards").hidden=true;$("#sourceGrid").hidden=false;
-  const sources=currentGameSources();$("#genericMetric").textContent="已整理 "+sources.length+" 个来源入口 · 活动数据采集接入中";
-  $("#sourceGrid").innerHTML=sourceCards(sources);
+  $("#sortWrap").hidden=true;$("#repoCards").hidden=true;$("#offerGrid").hidden=false;$("#sourceGrid").hidden=false;$("#sourceLabel").hidden=false;
+  const offers=filteredGameOffers();
+  $("#genericMetric").textContent="当前展示 "+offers.length+" 条可核实游戏活动";
+  $("#offerGrid").innerHTML=gameOfferCards(offers);
+  $("#genericEmpty").hidden=offers.length>0;
+  $("#genericEmpty").textContent="这个分类目前没有仍在活动期内、且已核实的具体游戏条目。发现新活动后会在这里展示游戏卡片，不会用来源链接冒充福利。";
+  $("#sourceLabel").textContent="活动来源与更多优惠";
+  const sources=currentGameSources();$("#sourceGrid").innerHTML=sourceCards(sources);
  }else if(section==="software"){
-  $("#sortWrap").hidden=true;$("#repoCards").hidden=true;$("#sourceGrid").hidden=false;
+  $("#sortWrap").hidden=true;$("#repoCards").hidden=true;$("#offerGrid").hidden=true;$("#sourceGrid").hidden=false;
   const sources=currentSoftwareSources();$("#genericMetric").textContent="已整理 "+sources.length+" 个来源入口 · 活动数据采集接入中";
   $("#sourceGrid").innerHTML=sourceCards(sources);
  }else{
@@ -189,10 +230,12 @@ function renderSection(){if(section==="ai"){renderTypes();renderVendors();render
 async function loadData(){
  const results=await Promise.allSettled([
   fetch("data/resources.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("AI data "+r.status);return r.json()}),
-  fetch("../data/projects.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("GitHub data "+r.status);return r.json()})
+  fetch("../data/projects.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("GitHub data "+r.status);return r.json()}),
+  fetch("data/game_offers.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("Game offers "+r.status);return r.json()})
  ]);
  if(results[0].status==="fulfilled")all=Array.isArray(results[0].value)?results[0].value:[];
  if(results[1].status==="fulfilled"){const v=results[1].value;projects=v.projects||[];projectMeta=v}
+ if(results[2].status==="fulfilled")gameOffers=Array.isArray(results[2].value)?results[2].value:[];
  renderCounts();
  const aiDate=all.find(x=>x.fetched_at_bj)?.fetched_at_bj;
  const ghDate=projectMeta.generated_at;
@@ -204,7 +247,7 @@ document.querySelectorAll(".nav-item").forEach(b=>b.onclick=()=>setSection(b.dat
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{view=b.dataset.view;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));renderAI()});
 document.querySelectorAll(".scope").forEach(b=>b.onclick=()=>{scope=b.dataset.scope;document.querySelectorAll(".scope").forEach(x=>x.classList.toggle("active",x===b));renderAI()});
 $("#apiOnly").onchange=e=>{apiOnly=e.target.checked;renderAI()};
-$("#globalSearch").oninput=e=>{search=e.target.value.trim().toLowerCase();if(section==="ai")renderAI();else if(section==="github")renderProjects();};
+$("#globalSearch").oninput=e=>{search=e.target.value.trim().toLowerCase();if(section==="ai")renderAI();else if(section==="github")renderProjects();else renderGeneric();};
 $("#genericSort").onchange=e=>{sort=e.target.value;renderProjects()};
 $("#mobileMenu").onclick=()=>$("#appShell").classList.toggle("sidebar-open");
 $("#sidebarScrim").onclick=()=>$("#appShell").classList.remove("sidebar-open");

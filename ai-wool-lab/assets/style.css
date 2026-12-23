@@ -164,3 +164,29 @@ dialog{border:0;border-radius:16px;padding:23px;width:min(480px,calc(100% - 28px
 @media(max-width:1180px){#repoCards.repo-grid{grid-template-columns:1fr}}
 @media(min-width:1181px){#repoCards.repo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){#repoCards.repo-grid{grid-template-columns:1fr;gap:10px}#repoCards .repo-card{padding:15px;min-height:0}#repoCards .repo-title strong{font-size:13px}}
+
+
+/* Isolated GitHub subcategory counts and expanded repository detail hierarchy. */
+.sub-item{width:100%;justify-content:space-between}
+.sub-item>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sub-count{flex:0 0 auto;min-width:20px;padding:2px 5px;border-radius:5px;background:#ffffff0d;color:#91a49a;font-size:9px;font-style:normal;font-variant-numeric:tabular-nums;text-align:center}
+.sub-item.active .sub-count{background:#d5f77c20;color:#d9f58e}
+#repoCards .repo-section-label{margin:13px 0 4px;color:#718176;font-size:9px;font-weight:800;letter-spacing:.4px}
+#repoCards .repo-description{margin:3px 0 12px;min-height:0;color:#5e7064;font-size:11px;line-height:1.85}
+#repoCards .repo-detail-block{margin-bottom:6px}
+#repoCards .repo-extra{margin:5px 0 13px;border:1px solid #edf1eb;border-radius:9px;background:#fbfcfa}
+#repoCards .repo-extra summary{padding:9px 11px;color:#5c7454;font-size:10px;font-weight:750;cursor:pointer;list-style:none}
+#repoCards .repo-extra summary::-webkit-details-marker{display:none}
+#repoCards .repo-extra summary:after{content:"＋";float:right;color:#91a77a}
+#repoCards .repo-extra[open] summary:after{content:"－"}
+#repoCards .repo-extra-content{display:grid;gap:8px;padding:0 11px 12px}
+#repoCards .repo-extra-content>div{display:grid;grid-template-columns:105px minmax(0,1fr);gap:8px;color:#6c7b70;font-size:9px;line-height:1.65}
+#repoCards .repo-extra-content b{color:#4d6152}
+#repoCards .repo-extra-content a{color:#527b49;text-decoration:none;font-weight:700}
+#repoCards .repo-extra-content a:hover{text-decoration:underline}
+#repoCards .repo-actions{margin-top:auto;padding-top:3px}
+#repoCards .repo-actions a{white-space:nowrap}
+@media(max-width:760px){
+ .sub-count{font-size:8px}
+ #repoCards .repo-extra-content>div{grid-template-columns:84px minmax(0,1fr)}
+}

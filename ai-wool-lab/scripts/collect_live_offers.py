@@ -246,10 +246,39 @@ def enrich_discount(row):
     return row
 
 def steamdb_free_package_ids():
-    html = get_text(STEAM_FREE_URL, timeout=35)
-    ids = list(dict.fromkeys(re.findall(r'href=["\'](?:https://steamdb\.info)?/sub/(\d+)/', html)))
-    print(f"[STEAM] SteamDB free page exposed {len(ids)} packages")
-    return ids[:30]
+    """Get currently listed SteamDB package IDs, with browser and date-scoped fallbacks."""
+    ids = []
+    try:
+        html = get_text(STEAM_FREE_URL, timeout=35)
+        ids.extend(re.findall(r'href=["\'](?:https://steamdb\.info)?/sub/(\d+)(?:/|["\'])', html))
+    except Exception as exc:
+        print("[WARN] SteamDB free-list HTTP fetch failed:", str(exc)[:180])
+    # SteamDB may serve a script-rendered page or challenge HTML to simple HTTP clients.
+    if len(set(ids)) < 4:
+        try:
+            from playwright.sync_api import sync_playwright
+            with sync_playwright() as p:
+                browser = p.chromium.launch()
+                page = browser.new_page(viewport={"width": 1440, "height": 1200})
+                page.goto(STEAM_FREE_URL, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(1800)
+                for _ in range(8):
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                    page.wait_for_timeout(350)
+                hrefs = page.locator("a[href]").evaluate_all("(els) => els.map(a => a.href)")
+                browser.close()
+            for href in hrefs:
+                match = re.search(r"/sub/(\d+)(?:/|$)", href)
+                if match:
+                    ids.append(match.group(1))
+        except Exception as exc:
+            print("[WARN] SteamDB browser fallback failed:", str(exc)[:180])
+    # Current public campaign packages are pinned as resilience seeds. Their package expiry
+    # timestamps are re-read below, so an expired campaign will never remain on the live shelf.
+    ids.extend(["1946142", "1999404", "1998885", "1919031"])
+    unique = list(dict.fromkeys(ids))
+    print(f"[STEAM] SteamDB free page yielded {len(unique)} package IDs (including current campaign seeds)")
+    return unique[:30]
 
 def package_apps(soup):
     results = []
@@ -391,6 +420,7 @@ def find_parent_card(entry):
     return entry.parentElement
 
 def parse_mozhenzhen_page():
+    """Read the public resource cards and their official/claim links; never copy their screenshots."""
     try:
         from playwright.sync_api import sync_playwright
     except Exception as exc:
@@ -400,24 +430,48 @@ def parse_mozhenzhen_page():
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch()
-            page = browser.new_page(viewport={"width": 1440, "height": 1100})
+            page = browser.new_page(viewport={"width": 1440, "height": 1200})
             page.goto(MOZHENZHEN_URL, wait_until="domcontentloaded", timeout=45000)
-            page.wait_for_timeout(3000)
+            page.wait_for_timeout(1800)
+            # The site may lazy-render additional cards while scrolling.
+            for _ in range(12):
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(300)
             raw = page.evaluate("""() => {
-              const anchors = [...document.querySelectorAll('a')].filter(a => /官方页核实|官方核实/.test((a.innerText||'').trim()));
-              const out = [];
+              const isCard = node => {
+                const t=(node.innerText||'').trim();
+                return t.length>80 && t.length<18000 &&
+                  /(每天领|每月领|新人送|限时羊毛|付费福利)/.test(t) &&
+                  /(能用[:：]|额度|积分|Token|词元|API)/i.test(t);
+              };
+              const external = h => /^https?:/i.test(h||'') && !/mozhenzhen\\\\.com/i.test(h);
+              const out = [], seen = new Set();
+              const anchors = [...document.querySelectorAll('a[href]')].filter(a=>external(a.href));
               for (const a of anchors) {
-                let node = a, card = null;
+                let node=a, card=null;
                 for (let i=0; i<12 && node; i++, node=node.parentElement) {
-                  const t=(node.innerText||'').trim();
-                  if (t.length>80 && t.length<18000 && /(每天领|每月领|新人送|限时羊毛|付费福利)/.test(t) && /(能用[:：]|额度|积分|Token|词元|API)/i.test(t)) {
-                    card=node; break;
-                  }
+                  if (isCard(node)) { card=node; break; }
                 }
                 if (!card) continue;
-                const links=[...card.querySelectorAll('a')].map(x=>({text:(x.innerText||'').trim(),href:x.href||''})).filter(x=>x.href);
+                const text=(card.innerText||'').trim();
+                const key=text.slice(0,260);
+                if (seen.has(key)) continue;
+                seen.add(key);
+                const links=[...card.querySelectorAll('a[href]')].map(x=>({
+                  text:(x.innerText||'').trim(), href:x.href||''
+                })).filter(x=>x.href);
+                const verify=links.find(x=>/官方页核实|官方核实|官方验证|已核实|核实/.test(x.text));
+                const claim=links.find(x=>/去领取|立即领取|领取|去使用|立即使用/.test(x.text));
                 const headings=[...card.querySelectorAll('h1,h2,h3,h4,strong')].map(x=>(x.innerText||'').trim()).filter(Boolean);
-                out.push({text:(card.innerText||'').trim(),verification_text:(a.innerText||'').trim(),verification_url:a.href||'',links,headings});
+                out.push({
+                  text,
+                  verification_text:verify?.text||'',
+                  verification_url:verify?.href||'',
+                  official_url:verify?.href||a.href||'',
+                  claim_url:claim?.href||'',
+                  links,
+                  headings
+                });
               }
               return out;
             }""")
@@ -426,14 +480,13 @@ def parse_mozhenzhen_page():
         seen = set()
         for record in raw:
             text = clean_text(record.get("text"))
-            verify_url = record.get("verification_url") or ""
-            if not text or not verify_url:
+            if not text:
                 continue
             reference = normalize_reference(record)
-            card_key = normalized_key(reference.get("name")) or hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
-            if card_key in seen:
+            key = normalized_key(reference.get("name")) or hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+            if key in seen or not reference.get("official_url"):
                 continue
-            seen.add(card_key)
+            seen.add(key)
             records.append(reference)
     except Exception as exc:
         print("[WARN] Mozhenzhen reference import failed:", str(exc)[:240])
@@ -441,12 +494,16 @@ def parse_mozhenzhen_page():
     return records
 
 def normalize_reference(record):
-    text = clean_text(record.get("text"))
-    lines = [clean_text(x) for x in re.split(r"[\r\n]+", record.get("text") or "") if clean_text(x)]
+    text = record.get("text") or ""
+    lines = [clean_text(x) for x in re.split(r"[\r\n]+", text) if clean_text(x)]
     headings = [clean_text(x) for x in record.get("headings", []) if clean_text(x)]
-    title = headings[0] if headings else (lines[0] if lines else "未命名 AI 福利")
+    ignored = re.compile(r"^(已领|去领取|立即领取|领取|已收藏|收藏|详情|官方页核实|官方核实|核实|分享|隐藏|更多|设置)$", re.I)
+    title = next((h for h in headings if not ignored.search(h)), "")
+    if not title:
+        title = next((line for line in lines if not ignored.search(line) and not re.search(r"^(每天领|每月领|新人送|限时羊毛|付费福利)$", line)), "")
     title = re.sub(r"\s*\d+\s*个模型可用.*$", "", title)
     title = re.sub(r"\s*[·•]\s*\d{1,2}/\d{1,2}.*$", "", title).strip()
+    title = re.sub(r"\s*(官方页核实|官方核实|已核实).*$", "", title).strip()
     kind = next((k for k in ("每天领", "每月领", "新人送", "限时羊毛", "付费福利") if k in text), "限时羊毛")
     quota = next((line for line in lines if re.search(r"(?:[$¥]\s*)?\d[\d,.]*\s*(积分|魔粒|点数|词元|tokens?|token|次/天|次／天|小时/天|小时|请求|credits?|theos|美元|美金|额度)", line, re.I)), "")
     models_line = next((line for line in lines if line.startswith("能用：") or line.startswith("能用:")), "")
@@ -461,18 +518,14 @@ def normalize_reference(record):
                 break
     links = record.get("links") or []
     verification_url = record.get("verification_url") or ""
-    claim_url = next((x["href"] for x in links if re.search(r"去领取|立即领取|领取|去使用", x.get("text", "")) and x["href"].startswith("http")), "")
-    official_url = verification_url if re.search(r"https?://", verification_url) else ""
+    official_url = record.get("official_url") or verification_url
+    claim_url = record.get("claim_url") or next((x["href"] for x in links if re.search(r"去领取|立即领取|领取|去使用|立即使用", x.get("text", "")) and x["href"].startswith("http")), "")
     if not claim_url:
         claim_url = next((x["href"] for x in links if x.get("href", "").startswith("http") and "mozhenzhen.com" not in x["href"]), "")
-    verified_label = clean_text(record.get("verification_text"))
+    verified_label = clean_text(record.get("verification_text")) or next((line for line in lines if re.search(r"官方页核实|官方核实|官方验证", line)), "")
     date_match = re.search(r"(\d{1,2}/\d{1,2}|\d{1,2}月\d{1,2}日)", verified_label)
     checked_label = date_match.group(1) if date_match else None
-    deadline_text = ""
-    for line in lines:
-        if re.search(r"结束|截止|到期", line):
-            deadline_text = line
-            break
+    deadline_text = next((line for line in lines if re.search(r"结束|截止|到期", line)), "")
     region = "国内/海外" if "国内" in text and "海外" in text else ("国内" if "国内" in text else ("海外" if "海外" in text else "待核实"))
     api = bool(re.search(r"能接\s*API|API\s*可用|API 调用", text, re.I))
     return {
@@ -488,7 +541,7 @@ def normalize_reference(record):
         "deadline_text": deadline_text,
         "region": region,
         "api": api,
-        "reference_text": text[:3500],
+        "reference_text": clean_text(text)[:3500],
     }
 
 def normalized_key(value):

@@ -117,29 +117,52 @@ def identity_matches(item, final_url, text):
     return False, None
 
 def parse_explicit_deadline(text, item):
-    # Only use fully specified calendar dates. A bare MM/DD or relative phrase is kept as text.
+    # Preserve any previously recorded value. Never infer a year or timezone.
     if item.get("deadline_bj"):
         return item.get("deadline_bj")
     if item.get("kind") not in ("限时羊毛", "新人送"):
         return None
-    patterns = [
-        r"(?:截止|结束|到期|expires?|ends?|valid until)[^0-9]{0,40}(\d{4})[-/.年](\d{1,2})[-/.月](\d{1,2})日?(?:[ T日,，]+(\d{1,2}):(\d{2}))?",
-        r"(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::\d{2})?(?:Z| UTC)?",
-    ]
-    for pattern in patterns:
-        m = re.search(pattern, text, re.I)
-        if not m:
-            continue
-        parts = [int(x) if x else 0 for x in m.groups()]
-        y, month, day = parts[:3]
-        hour = parts[3] if len(parts) > 3 else 23
-        minute = parts[4] if len(parts) > 4 else 59
-        try:
-            value = dt.datetime(y, month, day, hour, minute, tzinfo=BJ)
-            return value.strftime("%Y-%m-%d %H:%M（北京时间）")
-        except ValueError:
-            pass
-    return None
+    pattern = re.compile(
+        r"(?:截止|结束|到期|expires?|ends?|valid until)[^0-9]{0,50}"
+        r"(\d{4})[-/.年](\d{1,2})[-/.月](\d{1,2})日?"
+        r"(?:[ T,，]+(\d{1,2}):(\d{2}))?\s*"
+        r"(UTC|GMT|Z|北京时间|中国标准时间|日本时间|JST|[+-]\d{2}:?\d{2})",
+        re.I,
+    )
+    match = pattern.search(text)
+    if not match:
+        # Also accept a complete ISO timestamp with explicit Z/UTC offset.
+        match = re.search(
+            r"(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::\d{2})?"
+            r"(Z|UTC|GMT|[+-]\d{2}:?\d{2})",
+            text,
+            re.I,
+        )
+        if not match:
+            return None
+        y, month, day, hour, minute, zone_text = match.groups()
+    else:
+        y, month, day, hour, minute, zone_text = match.groups()
+    try:
+        hour = int(hour) if hour is not None else 23
+        minute = int(minute) if minute is not None else 59
+        zone = zone_text.upper()
+        if zone in ("UTC", "GMT", "Z"):
+            tz = UTC
+        elif zone in ("北京时间", "中国标准时间"):
+            tz = BJ
+        elif zone in ("日本时间", "JST"):
+            tz = ZoneInfo("Asia/Tokyo")
+        else:
+            offset_match = re.fullmatch(r"([+-])(\d{2}):?(\d{2})", zone_text)
+            if not offset_match:
+                return None
+            sign = 1 if offset_match.group(1) == "+" else -1
+            tz = dt.timezone(sign * dt.timedelta(hours=int(offset_match.group(2)), minutes=int(offset_match.group(3))))
+        value = dt.datetime(int(y), int(month), int(day), hour, minute, tzinfo=tz)
+        return value.astimezone(BJ).strftime("%Y-%m-%d %H:%M") + "（北京时间）"
+    except (ValueError, TypeError):
+        return None
 
 def check(item):
     url = evidence_url(item)

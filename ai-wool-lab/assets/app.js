@@ -83,7 +83,7 @@ function renderCounts(){
  $("#navSoftwareCount").textContent=softwareOffers.filter(o=>offerStatus(o)==="active").length;
  $("#statGames").textContent=gameOffers.filter(o=>offerStatus(o)==="active").length;
  $("#statSoftware").textContent=softwareOffers.filter(o=>offerStatus(o)==="active").length;
- $("#navGithubCount").textContent=projects.length;$("#statGithub").textContent=projects.length;
+ const realGithubCount=projects.filter(isGithubRepo).length;$("#navGithubCount").textContent=realGithubCount;$("#statGithub").textContent=realGithubCount;
 }
 function renderVendors(){
  const counts={};all.filter(x=>!state.hidden.includes(x.id)).forEach(x=>{const n=x.vendor||"其他";counts[n]=(counts[n]||0)+1});
@@ -220,25 +220,41 @@ function currentSoftwareSources(){
  if(sub==="trial")return SOFTWARE_SOURCES.filter(x=>["gotd","shareware","bitsdujour"].includes(x.id));
  return SOFTWARE_SOURCES;
 }
+function isGithubRepo(p){
+ const full=String(p.full_name||"");
+ const url=String(p.url||"");
+ return /^[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+$/.test(full) && /^https?:\\/\\/github\\.com\\/[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+\\/?$/i.test(url);
+}
+function projectText(p){return [p.name,p.full_name,p.description,p.language,(p.topics||[]).join(" "),p.category,p.license].join(" ").toLowerCase()}
+function projectMatchesSub(p){
+ const t=projectText(p), topics=(p.topics||[]).join(" ").toLowerCase();
+ if(sub==="prompt")return /prompt|prompts|prompt-engineering/.test(t);
+ if(sub==="skill")return /(^|[\\s-])skills?([\\s-]|$)|agent-skill|claude-skill|cursor-rule/.test(t);
+ if(sub==="mcp")return /\\bmcp\\b|model-context-protocol/.test(t);
+ if(sub==="software")return /desktop|application|app |software|client|editor|browser|file-manager|productivity|utility|utilities|工具|软件|客户端|桌面|效率/.test(t);
+ if(sub==="tools")return !(/prompt|prompts|agent-skill|\\bmcp\\b|model-context-protocol/.test(t)) && /tool|developer|cli|automation|workflow|productivity|utility|utilities|工具|开发|效率/.test(t);
+ return true;
+}
 function renderProjects(){
- let list=projects.slice();
- if(sub==="software")list=list.filter(p=>["productivity","magic","other"].includes(p.category));
- if(sub==="prompt")list=list.filter(p=>/(prompt)/i.test([p.name,p.full_name,p.description,(p.topics||[]).join(" ")].join(" ")));
- if(sub==="skill")list=list.filter(p=>/(skill|agent-skill)/i.test([p.name,p.full_name,p.description,(p.topics||[]).join(" ")].join(" ")));
- if(sub==="mcp")list=list.filter(p=>/(mcp|model-context-protocol)/i.test([p.name,p.full_name,p.description,(p.topics||[]).join(" ")].join(" ")));
- if(search)list=list.filter(p=>[p.name,p.full_name,p.description,p.language,(p.topics||[]).join(" ")].join(" ").toLowerCase().includes(search));
+ // GitHub discovery must only contain real GitHub repositories; external web leads belong elsewhere.
+ let list=projects.filter(isGithubRepo);
+ if(sub!=="all")list=list.filter(projectMatchesSub);
+ if(search)list=list.filter(p=>projectText(p).includes(search));
  list.sort((a,b)=>sort==="updated"?new Date(b.updated_at||0)-new Date(a.updated_at||0):Number(b.stars||0)-Number(a.stars||0));
- $("#genericMetric").textContent=(sub==="prompt"||sub==="skill"||sub==="mcp"?"匹配到 ":"项目库共 ")+list.length+" 个项目";
- $("#sortWrap").hidden=false;$("#repoCards").hidden=false;$("#offerGrid").hidden=true;$("#softwareOfferGrid").hidden=true;$("#sourceLabel").hidden=true;$("#sourceGrid").hidden=true;
+ $("#genericMetric").textContent="已收录 "+list.length+" 个 GitHub 仓库";
+ $("#sortWrap").hidden=false;$("#repoCards").hidden=false;
+ $("#offerGrid").hidden=true;$("#softwareOfferGrid").hidden=true;$("#sourceLabel").hidden=true;$("#sourceGrid").hidden=true;
  $("#repoCards").innerHTML=list.map(p=>{
-  const topics=(p.topics||[]).slice(0,4);
-  const category=({AI:"AI 工具",productivity:"效率工具",developer:"开发工具",other:"实用软件",magic:"实用工具"})[p.category]||"开源项目";
-  return '<article class="repo-card"><div class="repo-head"><div class="repo-mark">⌘</div><div class="repo-title"><strong>'+esc(p.name||p.full_name)+'</strong><small>'+esc(p.full_name)+'</small></div><span class="repo-tag">'+esc(category)+'</span></div><p>'+esc(p.description||"项目暂无简介，打开仓库查看详情。")+'</p><div class="repo-meta"><span>★ <b>'+Number(p.stars||0).toLocaleString("zh-CN")+'</b></span><span>语言 <b>'+esc(p.language||"未标注")+'</b></span><span>7日增长 <b>'+(p.growth7d==null?"待积累":"+"+Number(p.growth7d).toLocaleString("zh-CN"))+'</b></span></div><div class="repo-topics">'+topics.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div><a href="'+esc(p.url||"#")+'" target="_blank" rel="noopener">查看 GitHub 项目 ↗</a></article>';
+  const topics=(p.topics||[]).slice(0,5);
+  const category=({AI:"AI / 人工智能",productivity:"效率工具",developer:"开发工具",other:"实用软件",magic:"开源项目",practical:"实用项目",fun:"趣味项目"})[p.category]||"GitHub 项目";
+  const updated=p.updated_at?new Intl.DateTimeFormat("zh-CN",{year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(p.updated_at)):"未提供";
+  const license=p.license&&p.license!=="NOASSERTION"?p.license:"许可证待确认";
+  return '<article class="repo-card"><div class="repo-head"><div class="repo-mark">⌘</div><div class="repo-title"><strong>'+esc(p.name||p.full_name)+'</strong><small>'+esc(p.full_name)+'</small></div><span class="repo-tag">'+esc(category)+'</span></div><p>'+esc(p.description||"仓库暂未提供简介，打开 GitHub 查看 README 与使用说明。")+'</p><div class="repo-meta"><span>★ <b>'+Number(p.stars||0).toLocaleString("zh-CN")+'</b></span><span>语言 <b>'+esc(p.language||"未标注")+'</b></span><span>许可证 <b>'+esc(license)+'</b></span><span>更新 <b>'+esc(updated)+'</b></span></div><div class="repo-topics">'+topics.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div><div class="repo-actions"><a class="repo-open" href="'+esc(p.url)+'" target="_blank" rel="noopener">查看仓库 ↗</a><a class="repo-readme" href="'+esc(p.url)+'/blob/HEAD/README.md" target="_blank" rel="noopener">阅读 README</a></div></article>';
  }).join("");
  if(list.length===0){
   $("#repoCards").hidden=true;$("#genericEmpty").hidden=false;
   const searchLink=GH_SEARCH[sub];
-  $("#genericEmpty").innerHTML=(searchLink?"项目库暂时没有匹配到已收录的 "+esc(searchLink.name)+" 条目。<br><a href=\""+esc(searchLink.url)+"\" target=\"_blank\" rel=\"noopener\">前往 GitHub 搜索 "+esc(searchLink.name)+" ↗</a>":"当前项目库暂无匹配项目，请试试其他关键词。");
+  $("#genericEmpty").innerHTML=(searchLink?"暂时没有收录到符合条件的 "+esc(searchLink.name)+" 仓库。<br><a href=\""+esc(searchLink.url)+"\" target=\"_blank\" rel=\"noopener\">去 GitHub 搜索 "+esc(searchLink.name)+" ↗</a>":"当前分类暂无匹配仓库。可以换一个分类或关键词。");
  }else $("#genericEmpty").hidden=true;
 }
 function renderGeneric(){

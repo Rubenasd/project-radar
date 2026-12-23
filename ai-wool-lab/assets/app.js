@@ -5,7 +5,7 @@ let state=loadState();
 const esc=s=>String(s??"").replace(/[&<>\"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function loadState(){try{return JSON.parse(localStorage.getItem(STORAGE))||{claimed:{},hidden:[]}}catch{return {claimed:{},hidden:[]}}}
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify(state))}catch(e){}}
-const day=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const day=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const month=()=>day().slice(0,7);
 function claimRecord(id){const v=state.claimed[id];if(!v)return null;if(typeof v==="string")return {date:v,kind:all.find(x=>x.id===id)?.kind||"每天领"};return v}
 function claimActive(id){const r=claimRecord(id);if(!r)return false;if(r.kind==="每天领")return r.date===day();if(r.kind==="每月领")return r.date.slice(0,7)===month();return true}
@@ -17,9 +17,9 @@ const navConfig={
  github:{title:"GitHub",caption:"GitHub 资源分类",items:[["all","全部开源项目"],["tools","好用工具"],["software","实用软件"],["prompt","Prompt 提示词"],["skill","Agent Skill"],["mcp","MCP 服务"]]}
 };
 const heroCopy={
- ai:["值得薅的羊毛，都在这里。","AI 免费额度、限时权益与领取规则集中整理。"],
- games:["游戏福利，一个入口全掌握。","永久免费、喜加一、免费试玩、打折与史低分开呈现。"],
- software:["好软件，也能少花钱。","发现软件限免、折扣、免费授权和开源替代品。"],
+ ai:["AI 免费额度，今天也有新发现。","对比 Token、免费模型、API 额度和新人福利，点开每条都能看到领取规则。"],
+ games:["游戏羊毛，喜加一别错过。","直接看今天能领什么游戏、怎么玩、原价多少，以及还有多久结束。"],
+ software:["给软件薅点优惠。","限时免费授权、折扣和许可证限制都写清楚，再决定要不要领。"],
  github:["把 GitHub 宝藏收进收藏夹。","实用工具、开源软件、Prompt、Skill 与 MCP 项目持续发现。"]
 };
 const GAME_SOURCES=[
@@ -79,6 +79,8 @@ function renderCounts(){
  $("#cnCount").textContent=active.filter(x=>["国内","国内/海外"].includes(x.region)).length;
  $("#overseasCount").textContent=active.filter(x=>["海外","国内/海外"].includes(x.region)).length;
  $("#navAiCount").textContent=active.length;$("#statAi").textContent=active.length;
+ $("#navGameCount").textContent=gameOffers.filter(o=>offerStatus(o)==="active").length;
+ $("#navSoftwareCount").textContent=softwareOffers.filter(o=>offerStatus(o)==="active").length;
  $("#statGames").textContent=gameOffers.filter(o=>offerStatus(o)==="active").length;
  $("#statSoftware").textContent=softwareOffers.filter(o=>offerStatus(o)==="active").length;
  $("#navGithubCount").textContent=projects.length;$("#statGithub").textContent=projects.length;
@@ -135,7 +137,7 @@ function offerStatus(offer){
  const now=Date.now();
  if(offer.start_at_utc&&now<new Date(offer.start_at_utc).getTime())return "upcoming";
  if(offer.deadline_utc&&now>new Date(offer.deadline_utc).getTime())return "expired";
- return "active";
+ return offer.status==="upcoming"?"upcoming":"active";
 }
 function filteredGameOffers(){
  let rows=gameOffers.filter(o=>offerStatus(o)!=="expired");
@@ -151,15 +153,17 @@ function filteredGameOffers(){
 function gameOfferCards(items){
  return items.map(o=>{
   const tags=[...(o.genres||[]),...(o.platform||[])].slice(0,7);
+  const highlights=(o.highlights||[]).slice(0,3);
   return '<article class="offer-card">'+
    '<div class="offer-cover"><img src="'+esc(o.image_url||"")+'" alt="'+esc(o.name)+' 游戏画面" loading="lazy"><span class="offer-cover-tag">'+esc(o.offer_type||"游戏福利")+'</span></div>'+
    '<div class="offer-body"><div class="offer-meta"><span class="offer-status">'+(offerStatus(o)==="upcoming"?"即将开始":"限时免费 · 可领取")+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
    '<h3>'+esc(o.name)+'</h3><p class="offer-summary">'+esc(o.summary||o.description)+'</p>'+
    '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
+   '<div class="offer-highlights">'+highlights.map(t=>"<span>✓ "+esc(t)+"</span>").join("")+'</div>'+
    '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价待核实")+'</span><span class="offer-status">-'+Number(o.discount_percent||100)+'%</span></div>'+
-   '<p class="offer-deadline">领取截止：'+esc(o.deadline_bj||"官方未公布")+'</p>'+
+   '<p class="offer-deadline">领取截止：'+esc(o.deadline_jst||o.deadline_bj||"官方未公布")+'</p>'+
    '<p class="offer-platform">开发商：'+esc(o.developer||"未标注")+' · 平台：'+esc((o.platform||[]).join(" / ")||"以商店页面为准")+'</p>'+
-   '<p class="offer-how"><b>怎么玩：</b>'+esc(o.description||"打开商店查看详情")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"前往商店查看领取规则")+'</p>'+
+   '<p class="offer-how"><b>怎么玩：</b>'+esc(o.description||"打开商店查看详情")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"前往商店查看领取规则")+'<br><b>注意：</b>'+esc(o.claim_note||"领取前确认商店价格为 0。")+'</p>'+
    '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">立即去 Epic 领取 ↗</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">官方详情 / 证据</a></div></div></article>';
  }).join("");
 }
@@ -274,8 +278,9 @@ async function loadData(){
  if(results[3].status==="fulfilled")softwareOffers=Array.isArray(results[3].value)?results[3].value:[];
  renderCounts();
  const aiDate=all.find(x=>x.fetched_at_bj)?.fetched_at_bj;
+ const checked=[...gameOffers,...softwareOffers].map(x=>x.checked_at).filter(Boolean).sort().reverse()[0];
  const ghDate=projectMeta.generated_at;
- $("#lastSync").textContent=aiDate?"AI "+aiDate.slice(0,10):ghDate?"更新 "+ghDate.slice(0,10):"数据状态待更新";
+ $("#lastSync").textContent=checked?"福利 "+new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Tokyo",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).format(new Date(checked))+" JST":aiDate?"AI "+aiDate.slice(0,10):ghDate?"更新 "+ghDate.slice(0,10):"数据状态待更新";
  if(results[0].status!=="fulfilled"){$("#empty").hidden=false;$("#empty").textContent="AI 数据暂时加载失败，请刷新页面重试。"}
  renderSection();
 }
@@ -289,5 +294,5 @@ $("#mobileMenu").onclick=()=>$("#appShell").classList.toggle("sidebar-open");
 $("#sidebarScrim").onclick=()=>$("#appShell").classList.remove("sidebar-open");
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
 document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
-$("#todayDate").textContent=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"long",day:"numeric",weekday:"long"}).format(new Date()).toUpperCase();
+$("#todayDate").textContent=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Tokyo",month:"long",day:"numeric",weekday:"long"}).format(new Date()).toUpperCase();
 renderSubnav();loadData();

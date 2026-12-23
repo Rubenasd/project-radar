@@ -54,7 +54,7 @@ def quota_unit_hints(quota):
         (r"积分|魔粒|点数|points?", ["积分", "魔粒", "点数", "point", "credit"]),
         (r"词元|tokens?", ["token"]),
         (r"theos", ["theos"]),
-        (r"请求|调用|次数|次/天|次／天", ["request", "call", "次", "请求", "调用"]),
+        (r"请求|调用|次数|次|补全|neurons?", ["request", "call", "次", "请求", "调用", "补全", "neuron"]),
         (r"小时|hours?", ["hour", "小时"]),
         (r"美元|美金|usd|\$", ["usd", "dollar", "$", "美元", "美金"]),
         (r"图片|张", ["image", "张", "图片"]),
@@ -175,6 +175,10 @@ def check(item):
         else:
             item["status"] = "待核实"
             item["offer_verification_status"] = "not_verified"
+            if item.get("evidence_screenshot_kind") == "official_quota_evidence" and item.get("evidence_screenshot"):
+                item["historical_evidence_screenshot"] = item.pop("evidence_screenshot")
+                item["historical_evidence_note"] = "该截图曾记录到官方额度证据，但本次核验未能复现；不再作为当前有效证据。"
+                item["evidence_screenshot_kind"] = "historical_not_current"
             item.pop("verified_at", None)
             item.pop("verified_identity_match", None)
             item.pop("verified_quota_number", None)

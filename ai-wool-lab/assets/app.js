@@ -297,7 +297,7 @@ function renderGeneric(){
  $("#contentTitle").textContent=item[1];$("#genericKicker").textContent=section==="games"?"GAME FREEBIES":section==="software"?"SOFTWARE FREEBIES":"GITHUB DISCOVERY";
  $("#contentDesc").textContent=section==="games"?"永久免费、限时入库、免费试玩和价格优惠分开整理。":section==="software"?"免费授权、限时试用和付费折扣分开标注，避免混淆。":"直接浏览已发现的 GitHub 项目，或进入 Prompt、Skill、MCP 专项入口。";
  $("#genericBadge").textContent=section==="github"?"GitHub 项目发现":section==="games"?"游戏福利列表":section==="software"?"软件福利列表":"数据源";
- $("#genericNotice").querySelector("p").textContent=section==="games"?"这里展示游戏本体、玩法简介、平台、原价、当前免费价、领取截止和入库方式；免费试玩与永久入库会分开展示。":section==="software"?"这里展示具体软件与授权福利。卡片会标明软件用途、授权期限、原价参考、领取截止和限制；终身授权不等于终身免费升级。":"项目来自仓库现有 GitHub 发现数据。Star 和更新信息是发现线索，不代表项目质量、安全性或许可证已审核。Prompt、Skill、MCP 暂无收录时可直接查看 GitHub 搜索结果。";
+ $("#genericNotice").querySelector("p").textContent=section==="games"?"这里展示游戏本体、玩法简介、平台、原价、当前免费价、领取截止和入库方式；免费试玩与永久入库会分开展示。":section==="software"?"这里展示具体软件与授权福利。卡片会标明软件用途、授权期限、原价参考、领取截止和限制；终身授权不等于终身免费升级。":"GitHub 仓库按 Prompt、Agent Skill、MCP、实用软件、好用工具进行互斥归类；每个项目只进入一个子分类。卡片展示项目简介、Star、主要语言、许可证、更新时间、Topics 标签和 README 入口。安装方式及功能细节以维护者 README 为准。外部网站候选不会混入 GitHub 仓库列表。";
  $("#genericEmpty").hidden=true;
  if(section==="games"){
   $("#sortWrap").hidden=true;$("#repoCards").hidden=true;$("#offerGrid").hidden=false;$("#softwareOfferGrid").hidden=true;$("#sourceGrid").hidden=false;$("#sourceLabel").hidden=false;

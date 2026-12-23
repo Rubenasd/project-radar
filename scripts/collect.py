@@ -248,7 +248,15 @@ def main():
       ("ai",f"pushed:>{recent} stars:20..3000 fork:false (topic:ai OR topic:llm OR topic:machine-learning)"),
       ("free",f"pushed:>{recent} stars:10..5000 fork:false (topic:opensource OR topic:free OR topic:privacy)"),
       ("selfhosted",f"pushed:>{recent} stars:20..5000 fork:false topic:self-hosted"),
-      ("everyday",f"pushed:>{recent} stars:20..5000 fork:false (topic:productivity OR topic:notes OR topic:automation OR topic:utility)")
+      ("everyday",f"pushed:>{recent} stars:20..5000 fork:false (topic:productivity OR topic:notes OR topic:automation OR topic:utility)"),
+      # Focused queries populate the five isolated GitHub discovery shelves.
+      ("prompts",f"pushed:>{recent} stars:>=5 fork:false (topic:prompt OR topic:prompts OR topic:prompt-engineering)"),
+      ("prompts",f"pushed:>{recent} stars:>=5 fork:false prompt in:name,description,readme"),
+      ("skills",f"pushed:>{recent} stars:>=5 fork:false (topic:agent-skills OR topic:claude-skills OR topic:skills)"),
+      ("skills",f"pushed:>{recent} stars:>=5 fork:false skill in:name,description,readme"),
+      ("mcp",f"pushed:>{recent} stars:>=5 fork:false (topic:mcp OR topic:model-context-protocol)"),
+      ("software",f"pushed:>{recent} stars:>=10 fork:false (topic:desktop-app OR topic:web-app OR topic:mobile-app OR topic:browser-extension OR topic:electron OR topic:tauri)"),
+      ("tools",f"pushed:>{recent} stars:>=10 fork:false (topic:cli OR topic:developer-tools OR topic:utilities OR topic:automation OR topic:network-tools)")
     ]
     found={}
     for lane,q in queries:

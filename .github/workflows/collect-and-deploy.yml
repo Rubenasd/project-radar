@@ -40,11 +40,13 @@ jobs:
         run: python scripts/collect.py
       - name: Collect AI free-resource discovery leads
         run: python ai-wool-lab/scripts/collect.py
-      - name: Install browser for public evidence snapshots
+      - name: Install browser for public evidence snapshots and reference import
         run: |
           pip install playwright
           playwright install --with-deps chromium
-      - name: Verify official URLs and capture timestamped snapshots
+      - name: Collect Steam giveaways, Steam discounts, and AI reference leads
+        run: python ai-wool-lab/scripts/collect_live_offers.py
+      - name: Verify official AI quota evidence and capture proof screenshots
         run: python ai-wool-lab/scripts/verify_offers.py
       - name: Commit updated data
         run: |

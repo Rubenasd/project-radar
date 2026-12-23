@@ -7,13 +7,8 @@ on:
     branches: [main]
     paths:
       - "scripts/**"
-      - "index.html"
-      - "style.css"
-      - "app.js"
-      - ".github/workflows/**"
       - "requirements.txt"
-      - "video-radar/**"
-      - "ai-wool-lab/**"
+      - "ai-wool-lab/scripts/**"
 permissions:
   contents: write
   pages: write

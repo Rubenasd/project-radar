@@ -140,3 +140,27 @@ dialog{border:0;border-radius:16px;padding:23px;width:min(480px,calc(100% - 28px
 /* Honor the HTML hidden attribute for every dynamic section and card container.
    Component display:grid rules must never override section switching. */
 [hidden]{display:none!important}
+
+
+/* GitHub discovery cards: repository-first layout, never reuse software giveaway styling. */
+#repoCards.repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+#repoCards .repo-card{min-height:220px;padding:19px;border-radius:15px;box-shadow:0 5px 20px #17271d08;transition:transform .18s,border-color .18s,box-shadow .18s}
+#repoCards .repo-card:hover{transform:translateY(-3px);border-color:#d3e4ca;box-shadow:0 12px 28px #17271d0d}
+#repoCards .repo-mark{width:38px;height:38px;border-radius:11px;background:#172b22;color:#d6f58e;font-size:18px}
+#repoCards .repo-title strong{font-size:14px;line-height:1.35}
+#repoCards .repo-title small{font-size:10px;color:#87958b}
+#repoCards .repo-tag{font-size:9px;background:#f0f6e9;color:#66854a;padding:5px 8px}
+#repoCards .repo-card p{font-size:11px;line-height:1.8;color:#66766c;margin:14px 0 16px;min-height:40px}
+#repoCards .repo-meta{gap:8px 14px;padding:10px 0;border-top:1px solid #edf1ed;border-bottom:1px solid #edf1ed;margin:0 0 12px;font-size:9px}
+#repoCards .repo-meta span{white-space:nowrap}
+#repoCards .repo-meta b{color:#43584a}
+#repoCards .repo-topics{gap:6px;margin-bottom:14px}
+#repoCards .repo-topics span{font-size:9px;padding:4px 7px;background:#f3f6f2;color:#6d7c70;border-radius:5px}
+#repoCards .repo-actions{display:flex;align-items:center;gap:9px;margin-top:auto}
+#repoCards .repo-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border-radius:7px;font-size:10px;font-weight:750;text-decoration:none}
+#repoCards .repo-open{background:#d9f39b;color:#31452a}
+#repoCards .repo-readme{background:#f2f5f1;color:#66766c}
+#repoCards .repo-actions a:hover{filter:brightness(.97);text-decoration:none}
+@media(max-width:1180px){#repoCards.repo-grid{grid-template-columns:1fr}}
+@media(min-width:1181px){#repoCards.repo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#repoCards.repo-grid{grid-template-columns:1fr;gap:10px}#repoCards .repo-card{padding:15px;min-height:0}#repoCards .repo-title strong{font-size:13px}}

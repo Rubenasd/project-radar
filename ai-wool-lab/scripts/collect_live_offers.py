@@ -180,6 +180,9 @@ def steamdb_discount_fallback():
         if not name:
             continue
         discount = int(pct.group(1))
+        # 100% Free-to-Keep rows belong in the giveaway shelf, not the paid-discount shelf.
+        if discount >= 100 or re.search(r"free to keep|free weekend", text, re.I):
+            continue
         tail = text[pct.end():]
         price_match = re.search(r"(?:¥|￥|\$|€|£)\s*[\d,.]+", tail)
         price = price_match.group(0) if price_match else None

@@ -223,16 +223,16 @@ function currentSoftwareSources(){
 function isGithubRepo(p){
  const full=String(p.full_name||"");
  const url=String(p.url||"");
- return /^[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+$/.test(full) && /^https?:\\/\\/github\\.com\\/[A-Za-z0-9_.-]+\\/[A-Za-z0-9_.-]+\\/?$/i.test(url);
+ return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(full) && /^https?:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/?$/i.test(url);
 }
 function projectText(p){return [p.name,p.full_name,p.description,p.language,(p.topics||[]).join(" "),p.category,p.license].join(" ").toLowerCase()}
 function projectMatchesSub(p){
- const t=projectText(p), topics=(p.topics||[]).join(" ").toLowerCase();
+ const t=projectText(p);
  if(sub==="prompt")return /prompt|prompts|prompt-engineering/.test(t);
- if(sub==="skill")return /(^|[\\s-])skills?([\\s-]|$)|agent-skill|claude-skill|cursor-rule/.test(t);
- if(sub==="mcp")return /\\bmcp\\b|model-context-protocol/.test(t);
+ if(sub==="skill")return /(^|[\s-])skills?([\s-]|$)|agent-skill|claude-skill|cursor-rule/.test(t);
+ if(sub==="mcp")return /\bmcp\b|model-context-protocol/.test(t);
  if(sub==="software")return /desktop|application|app |software|client|editor|browser|file-manager|productivity|utility|utilities|工具|软件|客户端|桌面|效率/.test(t);
- if(sub==="tools")return !(/prompt|prompts|agent-skill|\\bmcp\\b|model-context-protocol/.test(t)) && /tool|developer|cli|automation|workflow|productivity|utility|utilities|工具|开发|效率/.test(t);
+ if(sub==="tools")return !(/prompt|prompts|agent-skill|\bmcp\b|model-context-protocol/.test(t)) && /tool|developer|cli|automation|workflow|productivity|utility|utilities|工具|开发|效率/.test(t);
  return true;
 }
 function renderProjects(){

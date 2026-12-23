@@ -7,7 +7,7 @@
     "offer_type": "限时免费授权",
     "status": "active",
     "current_price": "免费",
-    "original_price": "活动页未单独标注",
+    "original_price": null,
     "discount_percent": 100,
     "deadline_utc": "2026-12-29T07:59:00Z",
     "deadline_bj": "2026-12-29 15:59（北京时间）",

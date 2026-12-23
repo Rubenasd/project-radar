@@ -106,11 +106,18 @@ function renderAI(){
  $("#resultCount").textContent="共 "+rows.length+" 条";
  $("#cards").innerHTML=rows.map(x=>{
   const claimed=claimActive(x.id),reset=claimed?nextReset(x.kind):"";
+  const officialVerified=x.status==="已核实"&&x.offer_verification_status==="official_quota_evidence";
+  const localStatus=officialVerified?"本站官方额度已核实":"本站待核实";
+  const referenceDate=x.reference_verified_at||x.verified_at;
+  const refLabel=referenceDate?" · 参考站标注 "+referenceDate+" 核实":"";
+  const cycle=x.reset_rule||(x.kind==="每天领"?"按官方规则每日重置":x.kind==="每月领"?"按官方规则每月重置":"领取周期以官方说明为准");
+  const deadline=x.deadline_bj?("活动截止："+x.deadline_bj):(x.kind==="限时羊毛"?"活动截止：官方精确时间待核实":"领取周期："+cycle);
   return '<article class="card '+(claimed?"claimed-card":"")+'" data-id="'+esc(x.id)+'">'+
-   '<div class="card-top"><div class="logo">'+esc(x.icon||"✦")+'</div><div class="card-title-wrap"><div class="card-name">'+esc(x.name)+'</div><div class="sub">'+(x.models_count>0?esc(x.models_count)+" 个模型可用":"模型目录待核实")+" · "+esc(x.verified_at||"待核实")+' 核实</div></div><span class="period '+(x.kind==="每天领"?"daily":"")+'">'+esc(x.kind)+'</span></div>'+
+   '<div class="card-top"><div class="logo">'+esc(x.icon||"✦")+'</div><div class="card-title-wrap"><div class="card-name">'+esc(x.name)+'</div><div class="sub">'+(x.models_count>0?esc(x.models_count)+" 个模型可用":"模型目录待核实")+" · "+esc(localStatus)+esc(refLabel)+'</div></div><span class="period '+(x.kind==="每天领"?"daily":"")+'">'+esc(x.kind)+'</span></div>'+
    '<div class="amount">'+(x.value_cny?'<span class="approx">约 ¥</span>'+esc(x.value_cny):esc(x.quota||"免费额度"))+'<small> '+esc(x.unit||"")+'</small></div>'+
    '<div class="desc">'+esc(x.description)+'</div><div class="models">能用：'+esc(x.models||"以官方页面为准")+'</div>'+
-   '<div class="tags"><span class="tag">'+esc(x.region||"地区待核实")+'</span><span class="tag '+(x.api?"green":"")+'">'+(x.api?"能接 API":"仅软件内使用")+'</span><span class="tag">'+(x.card_required===null?"绑卡待核实":x.card_required?"需绑卡":"不用绑卡")+'</span><span class="tag">'+esc(x.requirement||"")+'</span></div>'+
+   '<div class="tags"><span class="tag">'+esc(x.region||"地区待核实")+'</span><span class="tag '+(x.api?"green":"")+'">'+(x.api?"能接 API":"仅软件内使用/未确认")+'</span><span class="tag">'+(x.card_required===null?"绑卡待核实":x.card_required?"需绑卡":"不用绑卡")+'</span><span class="tag">'+esc(x.requirement||"")+'</span></div>'+
+   '<div class="ai-proof-row '+(officialVerified?"verified":"pending")+'"><b>'+(officialVerified?"✓ 额度证据匹配":"! 尚未独立核实额度")+'</b><span>'+esc(deadline)+'</span></div>'+
    (claimed?'<div class="claim-status">✓ 已收进羊毛裤 · '+esc(reset)+'</div>':"")+
    '<div class="card-actions"><a class="claim" href="'+esc(x.claim_url||x.url||"#")+'" target="_blank" rel="noopener">去领取 ↗</a><button class="claimed" data-claim="'+esc(x.id)+'">'+(claimed?"取消已领":"记为已领")+'</button><button class="icon-btn" title="分享" data-share="'+esc(x.id)+'">↗</button><button class="icon-btn" title="隐藏这条福利" data-hide="'+esc(x.id)+'">⊘</button></div>'+
   '</article>';
@@ -124,7 +131,14 @@ function renderAI(){
 }
 function detail(x){
  if(!x)return;
- $("#detailBody").innerHTML='<h2>'+esc(x.name)+'</h2><div class="detail-amount">'+(x.value_cny?"约 ¥"+esc(x.value_cny):esc(x.quota||"免费额度"))+' <small>'+esc(x.unit||"")+'</small></div><p>'+esc(x.description)+'</p><div class="detail-meta"><b>提供方：</b>'+esc(x.vendor)+'<br><b>领取周期：</b>'+esc(x.kind)+'<br><b>额度：</b>'+esc(x.quota||"以官方账户显示为准")+'<br><b>可用模型：</b>'+esc(x.models||"以官方说明为准")+'<br><b>地区：</b>'+esc(x.region)+'<br><b>API：</b>'+(x.api?"支持":"不支持/未确认")+'<br><b>绑卡：</b>'+(x.card_required===null?"待核实":x.card_required?"需要":"不需要")+'<br><b>领取要求：</b>'+esc(x.requirement||"以官方页面为准")+'<br><b>重置规则：</b>'+esc(x.reset_rule||nextReset(x.kind))+'<br><b>核实日期：</b>'+esc(x.verified_at||"尚未核实")+'<br><b>信息状态：</b>'+esc(x.status||"待核实")+'<br><b>最近抓取：</b>'+esc(x.fetched_at_bj||"尚无快照")+'<br><b>官网快照状态：</b>'+esc(x.snapshot_status||"尚未抓取")+'<br><b>HTTP 状态：</b>'+esc(x.http_status||"未知")+'<br><b>明确截止时间（北京时间）：</b>'+esc(x.deadline_bj||"官方未公布/尚未核实")+'<br><b>页面证据：</b>'+(x.evidence_screenshot?'<a target="_blank" rel="noopener" href="'+esc(x.evidence_screenshot)+'">查看抓取截图 ↗</a>':"暂无截图")+'<br><b>官方说明：</b><a target="_blank" rel="noopener" href="'+esc(x.source_url||x.url||"#")+'">查看来源 ↗</a></div><a class="detail-link" href="'+esc(x.claim_url||x.url||"#")+'" target="_blank" rel="noopener">前往官方领取 ↗</a>';
+ const localVerified=x.status==="已核实"&&x.offer_verification_status==="official_quota_evidence";
+ const referenceDate=x.reference_verified_at||"未提供";
+ const deadline=x.deadline_bj|| (x.kind==="限时羊毛"?"官方精确截止时间尚未核实":"该领取周期通常不使用单次活动截止时间");
+ const officialProof=x.evidence_screenshot?'<a target="_blank" rel="noopener" href="'+esc(x.evidence_screenshot)+'">查看官方额度证据截图 ↗</a>':"暂无通过额度匹配的官方证据截图";
+ const availability=x.availability_screenshot?'<a target="_blank" rel="noopener" href="'+esc(x.availability_screenshot)+'">查看页面访问截图（仅证明页面可打开） ↗</a>':(x.evidence_screenshot_kind==="official_quota_evidence"?"已单独保存官方额度证据截图":"暂无页面访问截图");
+ const reference=x.reference_source_url?'<a target="_blank" rel="noopener" href="'+esc(x.reference_source_url)+'">模真真参考条目 ↗</a>':"无";
+ const referenceOfficial=x.reference_official_url?'<a target="_blank" rel="noopener" href="'+esc(x.reference_official_url)+'">参考站提供的官方核实页 ↗</a>':"无";
+ $("#detailBody").innerHTML='<h2>'+esc(x.name)+'</h2><div class="detail-amount">'+(x.value_cny?"约 ¥"+esc(x.value_cny):esc(x.quota||"免费额度"))+' <small>'+esc(x.unit||"")+'</small></div><p>'+esc(x.description)+'</p><div class="detail-meta"><b>提供方：</b>'+esc(x.vendor)+'<br><b>领取周期：</b>'+esc(x.kind)+'<br><b>额度：</b>'+esc(x.quota||"以官方账户显示为准")+'<br><b>可用模型：</b>'+esc(x.models||"以官方说明为准")+'<br><b>地区：</b>'+esc(x.region)+'<br><b>API：</b>'+(x.api?"支持":"不支持/未确认")+'<br><b>绑卡：</b>'+(x.card_required===null?"待核实":x.card_required?"需要":"不需要")+'<br><b>领取要求：</b>'+esc(x.requirement||"以官方页面为准")+'<br><b>重置规则：</b>'+esc(x.reset_rule||nextReset(x.kind))+'<br><b>活动截止时间（北京时间）：</b>'+esc(deadline)+'<br><b>本站额度核实状态：</b>'+esc(localVerified?"已匹配官方额度证据":"待核实；页面可访问不等于额度有效")+'<br><b>本站核实日期：</b>'+esc(localVerified?(x.verified_at||"已核实"):"尚未通过核实")+'<br><b>本站核实依据：</b>'+esc(x.verification_note||"尚无足够的官方额度文本证据")+'<br><b>官方证据摘录：</b>'+esc(x.verified_evidence_excerpt||"尚无")+'<br><b>最近抓取：</b>'+esc(x.fetched_at_bj||"尚无快照")+'<br><b>页面访问状态：</b>'+esc(x.snapshot_status||"尚未抓取")+'<br><b>HTTP 状态：</b>'+esc(x.http_status||"未知")+'<br><b>官方额度证据截图：</b>'+officialProof+'<br><b>页面访问截图：</b>'+availability+'<br><b>第三方参考站：</b>'+reference+'<br><b>参考站标注核实日期：</b>'+esc(referenceDate)+'<br><b>参考站提供的官方页：</b>'+referenceOfficial+'<br><b>参考站截止描述：</b>'+esc(x.reference_deadline_text||"未提供")+'<br><b>官方说明：</b><a target="_blank" rel="noopener" href="'+esc(x.verification_source_url||x.source_url||x.url||"#")+'">查看本站核验页面 ↗</a></div><a class="detail-link" href="'+esc(x.claim_url||x.url||"#")+'" target="_blank" rel="noopener">前往官方领取 ↗</a>';
  $("#detailDialog").showModal();
 }
 async function shareItem(x){
@@ -152,10 +166,11 @@ function offerStatus(offer){
 }
 function filteredGameOffers(){
  let rows=gameOffers.filter(o=>offerStatus(o)!=="expired");
- if(sub==="epic")rows=rows.filter(o=>/epic/i.test(o.store||""));
- if(sub==="steam")rows=rows.filter(o=>/steam/i.test(o.store||""));
- if(sub==="permanent")rows=rows.filter(o=>o.offer_type==="永久免费");
- if(sub==="trial")rows=rows.filter(o=>o.offer_type==="免费试玩");
+ // The Steam tab is strictly Free to Keep. Free Weekends and discounts have their own tabs.
+ if(sub==="epic")rows=rows.filter(o=>/epic/i.test(o.store||"")&&o.category==="giveaway");
+ if(sub==="steam")rows=rows.filter(o=>/steam/i.test(o.store||"")&&o.category==="giveaway");
+ if(sub==="permanent")rows=rows.filter(o=>o.category==="permanent"||o.offer_type==="永久免费");
+ if(sub==="trial")rows=rows.filter(o=>o.category==="trial"||o.offer_type==="免费试玩");
  if(sub==="discount")rows=rows.filter(o=>o.category==="discount");
  if(sub==="historical")rows=rows.filter(o=>o.is_historical_low===true);
  if(search)rows=rows.filter(o=>[o.name,o.store,o.summary,o.description,o.developer,(o.genres||[]).join(" "),(o.platform||[]).join(" ")].join(" ").toLowerCase().includes(search));
@@ -163,23 +178,29 @@ function filteredGameOffers(){
 }
 function gameOfferCards(items){
  return items.map(o=>{
+  const isDiscount=o.category==="discount";
+  const isTrial=o.category==="trial"||o.offer_type==="免费试玩";
   const tags=[...(o.genres||[]),...(o.platform||[])].slice(0,7);
   const highlights=(o.highlights||[]).slice(0,3);
-  const claimLabel=/epic/i.test(o.store||"")?"立即去 Epic 领取 ↗":/steam/i.test(o.store||"")?"前往 Steam 领取 ↗":"立即去领取 ↗";
-  return '<article class="offer-card">'+
+  const statusLabel=isDiscount?(o.is_historical_low?"折扣中 · 史低":"Steam 折扣中"):(isTrial?"限时免费试玩":"限时免费入库");
+  const claimLabel=isDiscount?"前往商店查看折扣 ↗":/epic/i.test(o.store||"")?"立即去 Epic 领取 ↗":/steam/i.test(o.store||"")?"前往 Steam 领取 ↗":"立即去领取 ↗";
+  const current=o.current_price||(isTrial?"免费试玩":"免费");
+  const percent=o.discount_percent==null?(isTrial?"":100):Number(o.discount_percent);
+  const deadline=o.deadline_jst||o.deadline_bj||"官方未公布";
+  const deadlineLabel=isDiscount?"优惠截止：":isTrial?"试玩截止：":"领取截止：";
+  return '<article class="offer-card '+(isDiscount?"discount-card":"")+'">'+
    '<div class="offer-cover"><img src="'+esc(o.image_url||"")+'" alt="'+esc(o.name)+' 游戏画面" loading="lazy"><span class="offer-cover-tag">'+esc(o.offer_type||"游戏福利")+'</span></div>'+
-   '<div class="offer-body"><div class="offer-meta"><span class="offer-status">'+(offerStatus(o)==="upcoming"?"即将开始":"限时免费 · 可领取")+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
+   '<div class="offer-body"><div class="offer-meta"><span class="offer-status">'+statusLabel+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
    '<h3>'+esc(o.name)+'</h3><p class="offer-summary">'+esc(o.summary||o.description)+'</p>'+
    '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
    '<div class="offer-highlights">'+highlights.map(t=>"<span>✓ "+esc(t)+"</span>").join("")+'</div>'+
-   '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价待核实")+'</span><span class="offer-status">-'+Number(o.discount_percent||100)+'%</span></div>'+
-   '<p class="offer-deadline">领取截止：'+esc(o.deadline_jst||o.deadline_bj||"官方未公布")+(o.deadline_utc?' <span class="offer-countdown">'+remainingLabel(o.deadline_utc)+'</span>':"")+'</p>'+
+   '<div class="offer-price-row"><strong class="offer-price-now">'+esc(current)+'</strong>'+(o.original_price?'<span class="offer-price-old">'+esc(o.original_price)+'</span>':"")+(percent!==""?'<span class="offer-status">-'+percent+'%</span>':"")+'</div>'+
+   '<p class="offer-deadline">'+deadlineLabel+esc(deadline)+(o.deadline_utc?' <span class="offer-countdown">'+remainingLabel(o.deadline_utc)+'</span>':"")+'</p>'+
    '<p class="offer-platform">开发商：'+esc(o.developer||"未标注")+' · 平台：'+esc((o.platform||[]).join(" / ")||"以商店页面为准")+'</p>'+
-   '<p class="offer-how"><b>怎么玩：</b>'+esc(o.description||"打开商店查看详情")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"前往商店查看领取规则")+'<br><b>注意：</b>'+esc(o.claim_note||"领取前确认商店价格为 0。")+'</p>'+
-   '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">'+claimLabel+'</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">官方详情 / 证据</a></div></div></article>';
+   '<p class="offer-how"><b>'+(isDiscount?"游戏介绍：":"怎么玩：")+'</b>'+esc(o.description||"打开商店查看详情")+'<br><b>'+(isDiscount?"购买方式：":"领取方式：")+'</b>'+esc(o.how_to_claim||"前往商店查看详情")+'<br><b>注意：</b>'+esc(o.claim_note||"价格、地区和活动期限以商店页面为准。")+'</p>'+
+   '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">'+claimLabel+'</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">'+(isDiscount?"价格来源 / 商品页":"活动详情 / 证据")+'</a></div></div></article>';
  }).join("");
 }
-
 function currentGameSources(){
  if(sub==="permanent")return GAME_SOURCES.filter(x=>["steam-free","gog-free"].includes(x.id));
  if(sub==="steam")return GAME_SOURCES.filter(x=>["steamdb-free","steam-free"].includes(x.id));

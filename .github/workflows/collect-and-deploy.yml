@@ -9,6 +9,7 @@ on:
       - "scripts/**"
       - "requirements.txt"
       - "ai-wool-lab/scripts/**"
+      - ".github/workflows/collect-and-deploy.yml"
 permissions:
   contents: write
   pages: write

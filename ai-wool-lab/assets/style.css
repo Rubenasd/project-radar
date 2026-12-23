@@ -131,3 +131,6 @@ dialog{border:0;border-radius:16px;padding:23px;width:min(480px,calc(100% - 28px
  .software-offer-body{padding:12px}
  .software-offer-body h3{font-size:14px}
 }
+
+.offer-highlights{display:flex;flex-wrap:wrap;gap:5px;margin:-2px 0 9px}
+.offer-highlights span{display:inline-flex;align-items:center;border-radius:5px;background:#f2f7ec;color:#64804d;padding:4px 6px;font-size:8px;line-height:1.35}

@@ -133,6 +133,13 @@ function sourceCards(items){
  return items.map(x=>'<article class="source-card"><div class="source-top"><div class="source-icon">'+esc(x.icon)+'</div><div><div class="source-name">'+esc(x.name)+'</div><div class="source-type">'+esc(x.type)+'</div></div></div><p>'+esc(x.desc)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">打开来源页面 ↗</a></article>').join("");
 }
 
+function remainingLabel(deadline){
+ if(!deadline)return "";
+ const ms=new Date(deadline).getTime()-Date.now();
+ if(ms<=0)return "活动已结束";
+ const mins=Math.floor(ms/60000),days=Math.floor(mins/1440),hours=Math.floor((mins%1440)/60),rest=mins%60;
+ return days?`剩余 ${days} 天 ${hours} 小时`:`剩余 ${hours} 小时 ${rest} 分`;
+}
 function offerStatus(offer){
  const now=Date.now();
  if(offer.start_at_utc&&now<new Date(offer.start_at_utc).getTime())return "upcoming";
@@ -154,6 +161,7 @@ function gameOfferCards(items){
  return items.map(o=>{
   const tags=[...(o.genres||[]),...(o.platform||[])].slice(0,7);
   const highlights=(o.highlights||[]).slice(0,3);
+  const claimLabel=/epic/i.test(o.store||"")?"立即去 Epic 领取 ↗":/steam/i.test(o.store||"")?"前往 Steam 领取 ↗":"立即去领取 ↗";
   return '<article class="offer-card">'+
    '<div class="offer-cover"><img src="'+esc(o.image_url||"")+'" alt="'+esc(o.name)+' 游戏画面" loading="lazy"><span class="offer-cover-tag">'+esc(o.offer_type||"游戏福利")+'</span></div>'+
    '<div class="offer-body"><div class="offer-meta"><span class="offer-status">'+(offerStatus(o)==="upcoming"?"即将开始":"限时免费 · 可领取")+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
@@ -161,10 +169,10 @@ function gameOfferCards(items){
    '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
    '<div class="offer-highlights">'+highlights.map(t=>"<span>✓ "+esc(t)+"</span>").join("")+'</div>'+
    '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价待核实")+'</span><span class="offer-status">-'+Number(o.discount_percent||100)+'%</span></div>'+
-   '<p class="offer-deadline">领取截止：'+esc(o.deadline_jst||o.deadline_bj||"官方未公布")+'</p>'+
+   '<p class="offer-deadline">领取截止：'+esc(o.deadline_jst||o.deadline_bj||"官方未公布")+(o.deadline_utc?' <span class="offer-countdown">'+remainingLabel(o.deadline_utc)+'</span>':"")+'</p>'+
    '<p class="offer-platform">开发商：'+esc(o.developer||"未标注")+' · 平台：'+esc((o.platform||[]).join(" / ")||"以商店页面为准")+'</p>'+
    '<p class="offer-how"><b>怎么玩：</b>'+esc(o.description||"打开商店查看详情")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"前往商店查看领取规则")+'<br><b>注意：</b>'+esc(o.claim_note||"领取前确认商店价格为 0。")+'</p>'+
-   '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">立即去 Epic 领取 ↗</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">官方详情 / 证据</a></div></div></article>';
+   '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">'+claimLabel+'</a><a class="offer-source" href="'+esc(o.evidence_source_url||o.source_url||"#")+'" target="_blank" rel="noopener">官方详情 / 证据</a></div></div></article>';
  }).join("");
 }
 
@@ -198,7 +206,7 @@ function softwareOfferCards(items){
    '<h3>'+esc(o.name)+'</h3><p class="offer-summary">'+esc(o.summary||o.description)+'</p>'+
    '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
    '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价未标注")+'</span>'+(o.discount_percent?'<span class="offer-status">-'+Number(o.discount_percent)+'%</span>':"")+'</div>'+
-   '<p class="offer-deadline">'+(o.deadline_jst?"领取截止："+esc(o.deadline_jst):"活动期限：官方未公布")+'</p>'+
+   '<p class="offer-deadline">'+(o.deadline_jst?"领取截止："+esc(o.deadline_jst):"活动期限：官方未公布")+(o.deadline_utc?' <span class="offer-countdown">'+remainingLabel(o.deadline_utc)+'</span>':"")+'</p>'+
    '<p class="software-license"><b>授权说明：</b>'+esc(o.license_note||o.license_duration||"以活动页面为准")+'</p>'+
    '<p class="offer-how"><b>软件介绍：</b>'+esc(o.description||o.summary||"打开详情查看")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"打开活动页面查看领取步骤")+'</p>'+
    '<div class="offer-actions"><a class="offer-claim" href="'+esc(o.claim_url||o.product_url||"#")+'" target="_blank" rel="noopener">'+(isFree?"去领取授权 ↗":"查看优惠 ↗")+'</a><a class="offer-source" href="'+esc(o.source_url||"#")+'" target="_blank" rel="noopener">活动来源</a></div></div></article>';

@@ -205,7 +205,7 @@ function softwareOfferCards(items){
    '<div class="software-offer-body"><div class="offer-meta"><span class="offer-status">'+(isFree?"限时免费授权":"限时折扣")+'</span><span class="offer-store">'+esc(o.store)+'</span></div>'+
    '<h3>'+esc(o.name)+'</h3><p class="offer-summary">'+esc(o.summary||o.description)+'</p>'+
    '<div class="offer-tags">'+tags.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div>'+
-   '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong><span class="offer-price-old">'+esc(o.original_price||"原价未标注")+'</span>'+(o.discount_percent?'<span class="offer-status">-'+Number(o.discount_percent)+'%</span>':"")+'</div>'+
+   '<div class="offer-price-row"><strong class="offer-price-now">'+esc(o.current_price||"免费")+'</strong>'+(o.original_price?'<span class="offer-price-old">'+esc(o.original_price)+'</span>':"")+(o.discount_percent?'<span class="offer-status">-'+Number(o.discount_percent)+'%</span>':"")+'</div>'+
    '<p class="offer-deadline">'+(o.deadline_jst?"领取截止："+esc(o.deadline_jst):"活动期限：官方未公布")+(o.deadline_utc?' <span class="offer-countdown">'+remainingLabel(o.deadline_utc)+'</span>':"")+'</p>'+
    '<p class="software-license"><b>授权说明：</b>'+esc(o.license_note||o.license_duration||"以活动页面为准")+'</p>'+
    '<p class="offer-how"><b>软件介绍：</b>'+esc(o.description||o.summary||"打开详情查看")+'<br><b>领取方式：</b>'+esc(o.how_to_claim||"打开活动页面查看领取步骤")+'</p>'+

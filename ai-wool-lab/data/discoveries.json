@@ -8,11 +8,11 @@
     "review_required": true
   },
   {
-    "title": "On-device structured decisions in Google AI Edge Gallery",
-    "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
-    "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Bu",
-    "source": "Google AI Developers",
-    "date": "",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "source": "Cloudflare Blog",
+    "date": "Tue, 22 Dec 2026 17:10:18 GMT",
     "review_required": true
   },
   {

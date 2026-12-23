@@ -51,6 +51,19 @@ def get_json(url, params=None, timeout=30):
     response.raise_for_status()
     return response.json()
 
+
+def get_steamdb_browser_html(url):
+    """Render a SteamDB page when its anti-bot or script-rendered HTML defeats requests."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1440, "height": 1200})
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        page.wait_for_timeout(1200)
+        html = page.content()
+        browser.close()
+        return html
+
 def clean_text(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
@@ -309,9 +322,19 @@ def parse_package(package_id):
     try:
         html = get_text(package_url, timeout=30)
     except Exception as exc:
-        print(f"[WARN] SteamDB package {package_id} failed:", str(exc)[:180])
-        return []
+        print(f"[WARN] SteamDB package {package_id} HTTP fetch failed; trying browser:", str(exc)[:180])
+        try:
+            html = get_steamdb_browser_html(package_url)
+        except Exception as browser_exc:
+            print(f"[WARN] SteamDB package {package_id} browser fetch failed:", str(browser_exc)[:180])
+            return []
     soup = BeautifulSoup(html, "html.parser")
+    if not package_apps(soup):
+        try:
+            html = get_steamdb_browser_html(package_url)
+            soup = BeautifulSoup(html, "html.parser")
+        except Exception as exc:
+            print(f"[WARN] SteamDB package {package_id} browser fallback failed:", str(exc)[:180])
     title_node = soup.find("h1")
     title = clean_text(title_node.get_text(" ", strip=True) if title_node else "")
     title = re.sub(r"^Package\s*[»>]\s*", "", title)
@@ -444,7 +467,7 @@ def parse_mozhenzhen_page():
                   /(每天领|每月领|新人送|限时羊毛|付费福利)/.test(t) &&
                   /(能用[:：]|额度|积分|Token|词元|API)/i.test(t);
               };
-              const external = h => /^https?:/i.test(h||'') && !/mozhenzhen\\\\.com/i.test(h);
+              const external = h => /^https?:/i.test(h||'') && !String(h).toLowerCase().includes('mozhenzhen.com');
               const out = [], seen = new Set();
               const anchors = [...document.querySelectorAll('a[href]')].filter(a=>external(a.href));
               for (const a of anchors) {

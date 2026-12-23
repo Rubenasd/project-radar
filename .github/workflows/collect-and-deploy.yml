@@ -35,6 +35,9 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Check Python collector syntax
+        run: |
+          python -m py_compile scripts/collect.py ai-wool-lab/scripts/collect.py ai-wool-lab/scripts/collect_live_offers.py ai-wool-lab/scripts/verify_offers.py
       - name: Collect project data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

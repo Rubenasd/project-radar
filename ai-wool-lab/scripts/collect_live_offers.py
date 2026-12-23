@@ -133,6 +133,9 @@ def steam_discount_rows():
             if not pct_match:
                 continue
             discount = int(pct_match.group(1))
+            # 100% Free-to-Keep belongs only in the giveaway collector, not in paid discounts.
+            if discount >= 100:
+                continue
             old_node = row.select_one(".discount_original_price")
             now_node = row.select_one(".discount_final_price")
             original = clean_text(old_node.get_text(" ", strip=True) if old_node else "")
@@ -304,10 +307,15 @@ def parse_package(package_id):
     else:
         status = "active"
     out = []
+    has_dlc = any(x["app_type"].lower() == "dlc" for x in apps)
     for app in apps:
         app_type = app["app_type"].lower()
         is_dlc = app_type == "dlc"
         if app_type not in ("game", "dlc"):
+            continue
+        # Packages may include a permanently-free base game beside the DLC giveaway.
+        # Keep the DLC row only in that case; do not mislabel the base game as a giveaway.
+        if has_dlc and app_type == "game":
             continue
         if not kind:
             continue

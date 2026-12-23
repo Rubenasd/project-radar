@@ -232,10 +232,10 @@ function isGithubRepo(p){
 function projectText(p){return [p.name,p.full_name,p.description,(p.topics||[]).join(" "),p.category,p.language,p.license].join(" ").toLowerCase()}
 function githubBucket(p){
  const t=projectText(p), topics=(p.topics||[]).map(v=>String(v).toLowerCase());
- // Exclusive priority: Prompt > Skill > MCP > Software > Tools > Other.
+ // Exclusive priority: Prompt > MCP > Skill > Software > Tools > Other.
  if(/prompt|prompts|prompt-engineering|system-prompt|prompt-library/.test(t))return "prompt";
- if(/agent[- ]skills?|claude[- ]skills?|cursor[- ]rules?|\bskills?\b/.test(t))return "skill";
  if(/\bmcp\b|model-context-protocol/.test(t))return "mcp";
+ if(/agent[- ]skills?|claude[- ]skills?|cursor[- ]rules?|\bskills?\b/.test(t))return "skill";
  const softwareTopics=["desktop-app","desktop-application","mobile-app","android-app","ios-app","web-app","browser-extension","chat-application","file-sharing","note-taking","media-player","password-manager","pwa","electron","tauri","cms","crm"];
  const softwareText=/desktop app|desktop application|mobile app|web app|browser extension|web browser|messenger|chat application|file sharing|note.?taking app|media player|password manager|screen recorder|photo editor|video editor|content management system|\bcms\b|\bcrm\b|e-commerce|self-hosted dashboard|personal dashboard|webmail|email client|task manager|time tracker|calendar app|project management|file manager/i;
  if(["productivity","practical"].includes(String(p.category||"").toLowerCase()) || topics.some(x=>softwareTopics.includes(x)) || softwareText.test(t))return "software";

@@ -89,11 +89,12 @@ def numeric_quota_evidence(item, text):
         match = re.search(number_re, low)
         if not match:
             continue
-        left, right = max(0, match.start() - 350), min(len(low), match.end() + 350)
+        left, right = max(0, match.start() - 220), min(len(low), match.end() + 220)
         context = low[left:right]
         hints = quota_unit_hints(quota)
         unit_match = any(h.lower() in context for h in hints) if hints else False
-        free_match = bool(FREE_TERMS.search(context) or FREE_TERMS.search(low))
+        # Free wording must be near the matching amount; a generic "Free" in site navigation is insufficient.
+        free_match = bool(FREE_TERMS.search(context))
         if unit_match and free_match:
             excerpt = text[left:right]
             return {

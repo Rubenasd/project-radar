@@ -190,3 +190,18 @@ dialog{border:0;border-radius:16px;padding:23px;width:min(480px,calc(100% - 28px
  .sub-count{font-size:8px}
  #repoCards .repo-extra-content>div{grid-template-columns:84px minmax(0,1fr)}
 }
+
+
+/* AI verification evidence: clearly separate a page-loading screenshot from a verified quota. */
+.ai-proof-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin:12px 0 2px;padding:8px 10px;border-radius:8px;font-size:10px;line-height:1.55}
+.ai-proof-row.pending{background:#fff8ec;border:1px solid #f3e4c8;color:#966f3f}
+.ai-proof-row.verified{background:#f0f8e8;border:1px solid #dcebcf;color:#4d7739}
+.ai-proof-row b{font-size:10px}
+.ai-proof-row span{color:#758177}
+.offer-card.discount-card .offer-cover{background:linear-gradient(145deg,#4b4778,#9a78a6)}
+.offer-card.discount-card .offer-status{background:#f1edfb;color:#72549a}
+.offer-card.discount-card .offer-claim{background:linear-gradient(110deg,#dfd4ff,#cfc0fa);color:#493d72;box-shadow:0 3px 9px #8f7bd21c}
+.offer-card.discount-card .offer-countdown{background:#f1edfb;color:#72549a}
+#detailBody .detail-meta{line-height:2}
+#detailBody .detail-meta a{color:#4e7e43;font-weight:700;text-decoration:none}
+#detailBody .detail-meta a:hover{text-decoration:underline}

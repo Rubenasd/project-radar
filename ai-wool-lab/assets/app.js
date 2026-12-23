@@ -14,7 +14,7 @@ const navConfig={
  ai:{title:"AI 福利",caption:"AI 福利分类",items:[["all","全部 AI 福利"],["daily","每天领取"],["monthly","每月领取"],["new","新人福利"],["limited","限时福利"],["paid","付费福利"],["mine","我的羊毛裤"]]},
  games:{title:"游戏",caption:"游戏福利分类",items:[["all","全部游戏"],["permanent","永久免费"],["steam","Steam 喜加一"],["epic","Epic 喜加一"],["trial","免费试玩"],["discount","游戏折扣"],["historical","游戏史低"]]},
  software:{title:"软件",caption:"软件福利分类",items:[["all","全部软件"],["giveaway","软件限免"],["discount","软件折扣"],["historical","软件史低"],["permanent","永久免费软件"],["opensource","开源软件"],["trial","免费试用"]]},
- github:{title:"GitHub",caption:"GitHub 资源分类",items:[["all","全部开源项目"],["tools","好用工具"],["software","实用软件"],["prompt","Prompt 提示词"],["skill","Agent Skill"],["mcp","MCP 服务"]]}
+ github:{title:"GitHub",caption:"GitHub 资源分类",items:[["all","全部开源项目"],["tools","好用工具"],["software","实用软件"],["prompt","Prompt 提示词"],["skill","Agent Skill"],["mcp","MCP 服务"],["other","其他待整理"]]}
 };
 const heroCopy={
  ai:["AI 免费额度，今天也有新发现。","对比 Token、免费模型、API 额度和新人福利，点开每条都能看到领取规则。"],
@@ -45,7 +45,11 @@ const GH_SEARCH={
 };
 function renderSubnav(){
  const cfg=navConfig[section];$("#subCaption").textContent=cfg.caption;
- $("#sidebarSubnav").innerHTML=cfg.items.map(x=>'<button class="sub-item '+(sub===x[0]?"active":"")+'" data-sub="'+esc(x[0])+'">'+esc(x[1])+'</button>').join("");
+ const counts=section==="github"?githubBucketCounts():{};
+ $("#sidebarSubnav").innerHTML=cfg.items.map(x=>{
+  const count=section==="github"?(x[0]==="all"?projects.filter(isGithubRepo).length:(counts[x[0]]||0)):null;
+  return '<button class="sub-item '+(sub===x[0]?"active":"")+'" data-sub="'+esc(x[0])+'"><span>'+esc(x[1])+'</span>'+(count!==null?'<em class="sub-count">'+count+'</em>':'')+'</button>';
+ }).join("");
  $("#sidebarSubnav").querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>selectSub(b.dataset.sub));
  document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.section===section));
 }
@@ -225,36 +229,66 @@ function isGithubRepo(p){
  const url=String(p.url||"");
  return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(full) && /^https?:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/?$/i.test(url);
 }
-function projectText(p){return [p.name,p.full_name,p.description,p.language,(p.topics||[]).join(" "),p.category,p.license].join(" ").toLowerCase()}
-function projectMatchesSub(p){
- const t=projectText(p);
- if(sub==="prompt")return /prompt|prompts|prompt-engineering/.test(t);
- if(sub==="skill")return /(^|[\s-])skills?([\s-]|$)|agent-skill|claude-skill|cursor-rule/.test(t);
- if(sub==="mcp")return /\bmcp\b|model-context-protocol/.test(t);
- if(sub==="software")return /desktop|application|app |software|client|editor|browser|file-manager|productivity|utility|utilities|工具|软件|客户端|桌面|效率/.test(t);
- if(sub==="tools")return !(/prompt|prompts|agent-skill|\bmcp\b|model-context-protocol/.test(t)) && /tool|developer|cli|automation|workflow|productivity|utility|utilities|工具|开发|效率/.test(t);
- return true;
+function projectText(p){return [p.name,p.full_name,p.description,(p.topics||[]).join(" "),p.category,p.language,p.license].join(" ").toLowerCase()}
+function githubBucket(p){
+ const t=projectText(p), topics=(p.topics||[]).map(v=>String(v).toLowerCase());
+ // Exclusive priority: Prompt > Skill > MCP > Software > Tools > Other.
+ if(/prompt|prompts|prompt-engineering|system-prompt|prompt-library/.test(t))return "prompt";
+ if(/agent[- ]skills?|claude[- ]skills?|cursor[- ]rules?|\bskills?\b/.test(t))return "skill";
+ if(/\bmcp\b|model-context-protocol/.test(t))return "mcp";
+ const softwareTopics=["desktop-app","desktop-application","mobile-app","android-app","ios-app","web-app","browser-extension","chat-application","file-sharing","note-taking","media-player","password-manager","pwa","electron","tauri"];
+ const softwareText=/desktop app|desktop application|mobile app|web app|browser extension|browser|messenger|chat application|file sharing|note.?taking app|media player|password manager|screen recorder|photo editor|video editor|content management system|\bcms\b|\bcrm\b|e-commerce|self-hosted dashboard|personal dashboard|webmail|email client|task manager|time tracker|calendar app|project management|file manager/i;
+ if(["productivity","practical"].includes(String(p.category||"").toLowerCase()) || topics.some(x=>softwareTopics.includes(x)) || softwareText.test(t))return "software";
+ const toolTopics=["tool","tools","cli","sdk","api","library","framework","automation","workflow","utility","utilities","network-tools","developer-tools","converter","viewer","monitoring"];
+ const toolText=/\b(tools?|toolkit|utilities|utility|cli|sdk|api|library|framework|automation|workflow|converter|viewer|monitor|network|proxy|backup|archive|runtime|bundler|parser|terminal|developer|devtools|security|diagnostic|analytics|visualization|data processing)\b|工具|开发者工具|命令行|转换器|诊断|监控/i;
+ if(topics.some(x=>toolTopics.includes(x)) || toolText.test(t) || ["network","AI"].includes(String(p.category||"")))return "tools";
+ return "other";
 }
+function githubBucketCounts(){
+ const counts={tools:0,software:0,prompt:0,skill:0,mcp:0,other:0};
+ projects.filter(isGithubRepo).forEach(p=>{counts[githubBucket(p)]++});
+ return counts;
+}
+function githubBucketLabel(key){return ({tools:"好用工具",software:"实用软件",prompt:"Prompt 提示词",skill:"Agent Skill",mcp:"MCP 服务",other:"其他待整理"})[key]||"GitHub 项目"}
 function renderProjects(){
- // GitHub discovery must only contain real GitHub repositories; external web leads belong elsewhere.
+ // Only real repositories enter this directory; each repository belongs to exactly one bucket.
  let list=projects.filter(isGithubRepo);
- if(sub!=="all")list=list.filter(projectMatchesSub);
+ if(sub!=="all")list=list.filter(p=>githubBucket(p)===sub);
  if(search)list=list.filter(p=>projectText(p).includes(search));
  list.sort((a,b)=>sort==="updated"?new Date(b.updated_at||0)-new Date(a.updated_at||0):Number(b.stars||0)-Number(a.stars||0));
- $("#genericMetric").textContent="已收录 "+list.length+" 个 GitHub 仓库";
+ const total=projects.filter(isGithubRepo).length;
+ $("#genericMetric").textContent=sub==="all"?"GitHub 仓库 "+list.length+" / "+total+" 个":githubBucketLabel(sub)+" · "+list.length+" 个";
  $("#sortWrap").hidden=false;$("#repoCards").hidden=false;
  $("#offerGrid").hidden=true;$("#softwareOfferGrid").hidden=true;$("#sourceLabel").hidden=true;$("#sourceGrid").hidden=true;
  $("#repoCards").innerHTML=list.map(p=>{
-  const topics=(p.topics||[]).slice(0,5);
-  const category=({AI:"AI / 人工智能",productivity:"效率工具",developer:"开发工具",other:"实用软件",magic:"开源项目",practical:"实用项目",fun:"趣味项目"})[p.category]||"GitHub 项目";
+  const topics=(p.topics||[]).slice(0,8);
+  const bucket=githubBucket(p),bucketLabel=githubBucketLabel(bucket);
   const updated=p.updated_at?new Intl.DateTimeFormat("zh-CN",{year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(p.updated_at)):"未提供";
-  const license=p.license&&p.license!=="NOASSERTION"?p.license:"许可证待确认";
-  return '<article class="repo-card"><div class="repo-head"><div class="repo-mark">⌘</div><div class="repo-title"><strong>'+esc(p.name||p.full_name)+'</strong><small>'+esc(p.full_name)+'</small></div><span class="repo-tag">'+esc(category)+'</span></div><p>'+esc(p.description||"仓库暂未提供简介，打开 GitHub 查看 README 与使用说明。")+'</p><div class="repo-meta"><span>★ <b>'+Number(p.stars||0).toLocaleString("zh-CN")+'</b></span><span>语言 <b>'+esc(p.language||"未标注")+'</b></span><span>许可证 <b>'+esc(license)+'</b></span><span>更新 <b>'+esc(updated)+'</b></span></div><div class="repo-topics">'+topics.map(t=>"<span>"+esc(t)+"</span>").join("")+'</div><div class="repo-actions"><a class="repo-open" href="'+esc(p.url)+'" target="_blank" rel="noopener">查看仓库 ↗</a><a class="repo-readme" href="'+esc(p.url)+'/blob/HEAD/README.md" target="_blank" rel="noopener">阅读 README</a></div></article>';
+  const stars=Number(p.stars||0).toLocaleString("zh-CN");
+  const license=p.license&&p.license!=="NOASSERTION"?p.license:"仓库未标注 / 待确认";
+  const description=p.description||"GitHub 仓库暂未填写项目简介。请打开 README 查看完整功能、截图和使用说明。";
+  const homepage=p.homepage&&/^https?:\/\//i.test(p.homepage)?'<a href="'+esc(p.homepage)+'" target="_blank" rel="noopener">项目主页 ↗</a>':"";
+  const readme=(p.url||"")+"#readme";
+  return '<article class="repo-card" data-bucket="'+bucket+'">'+
+   '<div class="repo-head"><div class="repo-mark">⌘</div><div class="repo-title"><strong>'+esc(p.name||p.full_name)+'</strong><small>'+esc(p.full_name)+'</small></div><span class="repo-tag">'+esc(bucketLabel)+'</span></div>'+
+   '<div class="repo-section-label">项目简介</div><p class="repo-description">'+esc(description)+'</p>'+
+   '<div class="repo-meta"><span>★ Star <b>'+stars+'</b></span><span>主要语言 <b>'+esc(p.language||"未标注")+'</b></span><span>许可证 <b>'+esc(license)+'</b></span><span>最近更新 <b>'+esc(updated)+'</b></span></div>'+
+   '<div class="repo-detail-block"><div class="repo-section-label">技术标签 / 适用方向</div><div class="repo-topics">'+(topics.length?topics.map(t=>"<span>"+esc(t)+"</span>").join(""):"<span>仓库未提供 Topics 标签</span>")+'</div></div>'+
+   '<details class="repo-extra"><summary>更多项目资料与使用说明</summary><div class="repo-extra-content">'+
+    '<div><b>分类归属</b><span>'+esc(bucketLabel)+'（互斥分类，每个仓库只归入一个子分类）</span></div>'+
+    '<div><b>项目主页</b><span>'+(homepage||"仓库未提供 Homepage")+'</span></div>'+
+    '<div><b>安装 / 配置 / 使用</b><span>请查看仓库 README；安装命令、依赖和运行步骤以维护者文档为准。</span></div>'+
+    '<div><b>许可证说明</b><span>'+esc(license)+'。使用、修改和商用权限请以仓库许可证文件为准。</span></div>'+
+    '<div><b>数据来源</b><span>GitHub 公开仓库元数据；Star 与更新时间会变化，不代表安全或质量审核。</span></div>'+
+   '</div></details>'+
+   '<div class="repo-actions"><a class="repo-open" href="'+esc(p.url)+'" target="_blank" rel="noopener">打开 GitHub 仓库 ↗</a><a class="repo-readme" href="'+esc(readme)+'" target="_blank" rel="noopener">README / 安装教程</a></div>'+
+  '</article>';
  }).join("");
  if(list.length===0){
   $("#repoCards").hidden=true;$("#genericEmpty").hidden=false;
   const searchLink=GH_SEARCH[sub];
-  $("#genericEmpty").innerHTML=(searchLink?"暂时没有收录到符合条件的 "+esc(searchLink.name)+" 仓库。<br><a href=\""+esc(searchLink.url)+"\" target=\"_blank\" rel=\"noopener\">去 GitHub 搜索 "+esc(searchLink.name)+" ↗</a>":"当前分类暂无匹配仓库。可以换一个分类或关键词。");
+  const emptyCopy=searchLink?"当前收录库暂时没有已归类的 "+githubBucketLabel(sub)+" 项目。<br><a href=\""+esc(searchLink.url)+"\" target=\"_blank\" rel=\"noopener\">去 GitHub 搜索 "+esc(searchLink.name)+" ↗</a>":"这个分类目前没有已归类的仓库。新项目进入库后会按互斥规则自动分类。";
+  $("#genericEmpty").innerHTML=emptyCopy;
  }else $("#genericEmpty").hidden=true;
 }
 function renderGeneric(){

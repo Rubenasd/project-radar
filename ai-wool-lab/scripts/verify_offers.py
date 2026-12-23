@@ -51,7 +51,7 @@ def quota_unit_hints(quota):
     q = (quota or "").lower()
     hints = []
     pairs = [
-        (r"积分|points?", ["积分", "point", "credit"]),
+        (r"积分|魔粒|点数|points?", ["积分", "魔粒", "点数", "point", "credit"]),
         (r"词元|tokens?", ["token"]),
         (r"theos", ["theos"]),
         (r"请求|调用|次数|次/天|次／天", ["request", "call", "次", "请求", "调用"]),

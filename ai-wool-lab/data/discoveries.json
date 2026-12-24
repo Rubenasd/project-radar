@@ -8,6 +8,14 @@
     "review_required": true
   },
   {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+    "source": "Cloudflare Blog",
+    "date": "Wed, 23 Dec 2026 20:11:04 GMT",
+    "review_required": true
+  },
+  {
     "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
     "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",

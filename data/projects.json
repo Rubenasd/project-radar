@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T01:29:55.323988+00:00",
-  "project_count": 38,
-  "github_project_count": 38,
+  "generated_at": "2026-12-26T01:27:07.693023+00:00",
+  "project_count": 35,
+  "github_project_count": 35,
   "duplicate_guard": "30-day cooldown by canonical repository/site URL",
   "external_candidate_count": 0,
-  "hidden_gem_count": 21,
+  "hidden_gem_count": 24,
   "sources": [
     "GitHub Search API",
     "Hacker News Algolia API（含外部网站/产品发现）",
@@ -38,64 +38,231 @@
   ],
   "projects": [
     {
-      "full_name": "home-screens/home-screens",
-      "name": "home-screens",
-      "description": "A custom, configurable drag-and-drop smart display system ",
-      "url": "https://github.com/home-screens/home-screens",
-      "stars": 127,
+      "full_name": "ArthurReboulSalze/RetroRecomp",
+      "name": "RetroRecomp",
+      "description": "Static recompiler for 33 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "url": "https://github.com/ArthurReboulSalze/RetroRecomp",
+      "stars": 135,
       "growth24h": null,
-      "growth7d": 8,
-      "growth1d": 0,
-      "growth30d": 15,
+      "growth7d": 4,
+      "growth1d": 2,
+      "growth30d": 111,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 6.72,
-      "updated_at": "2026-12-25T00:51:52Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 3.05,
+      "updated_at": "2026-12-26T01:22:55Z",
+      "language": "Python",
       "topics": [
-        "dakboard-alternative",
-        "dashboard",
-        "digital-signage",
-        "digital-signage-api",
-        "displays",
-        "kiosk",
-        "raspberry-pi",
-        "self-hosted",
-        "smart-display"
+        "amiga",
+        "amstrad-cpc",
+        "arcade",
+        "atari",
+        "emulation",
+        "msx",
+        "multiplayer",
+        "n64",
+        "nintendo",
+        "pc-engine",
+        "playstation",
+        "recompilation",
+        "retrogaming",
+        "scummvm",
+        "sega",
+        "snes",
+        "static-recompilation",
+        "x68000",
+        "z80",
+        "zx-spectrum"
       ],
-      "category": "magic",
-      "hn_points": 627,
+      "category": "fun",
+      "hn_points": 838,
       "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Home Screen Advantage",
-          "url": "https://infrequently.org/2024/02/home-screen-advantage/",
-          "points": 330
+          "title": "Quarter-Scale Retrocomputing",
+          "url": "https://bbenchoff.github.io/pages/BeBox.html",
+          "points": 140
         },
         {
-          "title": "Show HN: Nissan's Leaf app doesn't have a home screen widget so I made my own",
-          "url": "https://kevintechnology.com/posts/leaf-widget/",
-          "points": 122
+          "title": "The Retrocomputing Archive",
+          "url": "http://www.retroarchive.org/",
+          "points": 128
         },
         {
-          "title": "iOS 5 finally brings Nitro JavaScript speed to home screen Web apps",
-          "url": "http://arstechnica.com/apple/news/2011/06/ios-5-brings-nitro-speed-to-home-screen-web-apps.ars",
-          "points": 55
+          "title": "The Impractical but Indisputable Rise of Retrocomputing",
+          "url": "https://www.nytimes.com/2021/01/08/style/retrocomputing.html",
+          "points": 125
         },
         {
-          "title": "iOS 17.4 won't remove Home Screen web apps in the EU after all",
-          "url": "https://9to5mac.com/2024/03/01/apple-home-screen-web-apps-ios-17-eu/",
-          "points": 24
+          "title": "TinyLLama – A Tiny x86 Retrocomputer",
+          "url": "https://github.com/eivindbohler/tinyllama",
+          "points": 102
         },
         {
-          "title": "Apple does not activate nitro for web apps saved to home screen",
-          "url": "http://www.theregister.co.uk/2011/03/15/apple_ios_throttles_web_apps_on_home_screen/",
-          "points": 20
+          "title": "Show HN: Retrocomputing with Clash: Haskell for FPGA Hardware Design",
+          "url": "https://unsafeperform.io/retroclash/",
+          "points": 80
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://www.homescreens.dev",
+      "homepage": "https://retro-recomp.com",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "LIghtJUNction/MagicNet",
+      "name": "MagicNet",
+      "description": "Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Supports Magisk, KernelSU and APatch.",
+      "url": "https://github.com/LIghtJUNction/MagicNet",
+      "stars": 258,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 0,
+      "growth30d": 23,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.57,
+      "updated_at": "2026-12-26T01:24:26Z",
+      "language": "Python",
+      "topics": [
+        "android",
+        "android-root",
+        "apatch",
+        "dns",
+        "kernelsu",
+        "magisk",
+        "recipkg",
+        "sing-box",
+        "tailscale",
+        "traffic-routing"
+      ],
+      "category": "magic",
+      "hn_points": 668,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Maginet, a cross-platform strategy game with Rust/WebAssembly",
+          "url": "https://evrim.zone/blog/projects/maginet/development_overview",
+          "points": 8
+        },
+        {
+          "title": "Google owns the domain name magicneko.com",
+          "url": "http://magicneko.com/",
+          "points": 1
+        },
+        {
+          "title": "Game-Changing Website Navigation:Wizard/Innovator MagicSeth Unveils Siteguide.ai",
+          "url": "https://siteguide.ai/",
+          "points": 1
+        },
+        {
+          "title": "Show HN: Electrobillion, a city builder game where you build the power grid",
+          "url": "https://evrimzone.itch.io/electrobillion-alpha",
+          "points": 4
+        },
+        {
+          "title": "Put Things Off for iPhone",
+          "url": "http://putthingsoff.com",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://github.com/KernelSU-Modules-Repo/MagicNet",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "pH7Software/pH7-Social-Dating-CMS",
+      "name": "pH7-Social-Dating-CMS",
+      "description": "Self-hosted, open-source PHP 8.2+ software for building white-label dating sites, matchmaking communities, and social networks. Own your code, hosting, database, and member data.",
+      "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+      "stars": 1079,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 3,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-26T00:56:01Z",
+      "language": "PHP",
+      "topics": [
+        "community-management",
+        "community-platform",
+        "dating",
+        "dating-app",
+        "dating-script",
+        "dating-software",
+        "dating-website",
+        "matchmaking",
+        "membership-platform",
+        "mysql",
+        "open-source",
+        "php",
+        "php-cms",
+        "pwa",
+        "self-hosted",
+        "social-cms",
+        "social-network",
+        "social-networking",
+        "website-builder",
+        "white-label-dating"
+      ],
+      "category": "magic",
+      "hn_points": 64,
+      "hn_count": 6,
+      "hn_stories": [
+        {
+          "title": "pH7Builder: An Open Source Social Dating CMS",
+          "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+          "points": 54
+        },
+        {
+          "title": "Build a Dating Web App in Minutes (Open Source)",
+          "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+          "points": 3
+        },
+        {
+          "title": "Built opensource CMS to build pro DATING web apps",
+          "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+          "points": 3
+        },
+        {
+          "title": "PHP7 Open Source Social Dating Builder",
+          "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+          "points": 2
+        },
+        {
+          "title": "Show HN: The software that lets you build a social community",
+          "url": "https://github.com/pH7Software/pH7-Social-Dating-CMS",
+          "points": 1
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://ph7builder.com",
       "discovery_lanes": [
         "selfhosted"
       ],
@@ -109,76 +276,77 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "meshy-dev/ThreeRT",
-      "name": "ThreeRT",
-      "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.",
-      "url": "https://github.com/meshy-dev/ThreeRT",
-      "stars": 993,
-      "growth24h": 122,
-      "growth7d": 68,
-      "growth1d": 9,
-      "growth30d": 282,
+      "full_name": "Leadaxe/LxBox",
+      "name": "LxBox",
+      "description": "L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, powered by a sing-box fork",
+      "url": "https://github.com/Leadaxe/LxBox",
+      "stars": 892,
+      "growth24h": null,
+      "growth7d": 25,
+      "growth1d": 8,
+      "growth30d": 104,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 7.35,
-      "updated_at": "2026-12-25T01:22:39Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 2.88,
+      "updated_at": "2026-12-26T01:24:26Z",
+      "language": "Dart",
       "topics": [
-        "electron-alternative",
-        "game-engine",
-        "global-illumination",
-        "graphics",
-        "javascript-runtime",
-        "metal",
-        "path-tracing",
-        "ray-tracing",
-        "real-time-rendering",
-        "rendering",
-        "rust",
-        "threejs",
-        "typescript",
-        "voxel",
-        "vulkan",
-        "webgpu",
-        "wgpu"
+        "amneziawg",
+        "android",
+        "censorship-circumvention",
+        "dpi-bypass",
+        "flutter",
+        "hysteria2",
+        "proxy",
+        "reality",
+        "shadowsocks",
+        "sing-box",
+        "tailscale",
+        "trojan",
+        "tuic",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-client",
+        "warp",
+        "wireguard",
+        "xhttp"
       ],
-      "category": "fun",
-      "hn_points": 504,
+      "category": "magic",
+      "hn_points": 30,
       "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Threestudio – Framework for 3D content generation",
-          "url": "https://github.com/threestudio-project/threestudio",
-          "points": 118
-        },
-        {
-          "title": "Threestrap – Basic Cubes",
-          "url": "http://acko.net/files/threestrap/basic_cube.html",
-          "points": 2
-        },
-        {
-          "title": "Ask HN: Review my MVP - Scenic Motorcycle Routes from Three Rides",
-          "url": "https://news.ycombinator.com/item?id=2417078",
-          "points": 36
-        },
-        {
-          "title": "(Bay Area) Tell HN: get nourishing food from a startup",
-          "url": "http://www.manygoodideas.com/2009/08/20/business-with-passion-three-stone-hearth/",
+          "title": "New sharing service for media data - Libox",
+          "url": "http://www.libox.com/",
           "points": 3
         },
         {
-          "title": "Show HN: I built an Open source App to learn tech terms in three words",
-          "url": "https://github.com/rohitg00/threetechwords",
+          "title": "Lobox – A Social Networking Platform",
+          "url": "https://lobox.com",
           "points": 2
+        },
+        {
+          "title": "LIBOX adds iPad app: never mess with syncing media again",
+          "url": "http://blog.libox.com/?p=138",
+          "points": 1
+        },
+        {
+          "title": "Show HN: ReVault – new secure archive format",
+          "url": "https://news.ycombinator.com/item?id=50227527",
+          "points": 10
+        },
+        {
+          "title": "Successful Entrepreneurs Build From Their Heart",
+          "url": "http://zachtratar.com/post/24039124597/successful-entrepreneurs-build-from-their-heart#.T8-LxoxYvto",
+          "points": 5
         }
       ],
-      "license": "MIT",
+      "license": "GPL-3.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://threert.dev",
+      "homepage": "https://leadaxe.github.io/LxBox/",
       "discovery_lanes": [
-        "fresh",
-        "rising",
-        "skills"
+        "rising"
       ],
       "is_hidden_gem": true,
       "is_rising_star": true,
@@ -190,111 +358,41 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "brewkits/Grant",
-      "name": "Grant",
-      "description": "Type-safe, ViewModel-first permissions for Kotlin Multiplatform (Android, iOS & Web/Wasm). No Activity/Fragment needed, process-death safe, iOS Info.plist crash guard, opt-in iOS framework isolation (zero phantom plist keys) & Compose M3 dialogs.",
-      "url": "https://github.com/brewkits/Grant",
-      "stars": 115,
+      "full_name": "viewflow/django-material",
+      "name": "django-material",
+      "description": "Material Design for Django",
+      "url": "https://github.com/viewflow/django-material",
+      "stars": 2531,
       "growth24h": null,
       "growth7d": 0,
       "growth1d": 0,
       "growth30d": 1,
       "growth_source": "GitHub daily star history",
       "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-25T01:29:46Z",
-      "language": "Kotlin",
+      "updated_at": "2026-12-26T01:26:42Z",
+      "language": "Python",
       "topics": [
-        "android",
-        "app-tracking-transparency",
-        "bluetooth",
-        "camera",
-        "clean-architecture",
-        "compose-multiplatform",
-        "compose-multiplatform-permission",
-        "coroutines",
-        "ios",
-        "jetpack-compose",
-        "kmp",
-        "kotlin",
-        "kotlin-multiplatform",
-        "kotlin-multiplatform-permission",
-        "kotlin-wasm",
-        "location",
-        "moko-permissions-alternative",
-        "permissions",
-        "runtime-permissions",
-        "viewmodel"
+        "admin",
+        "crud",
+        "django",
+        "form",
+        "material-design",
+        "materializecss"
       ],
       "category": "magic",
-      "hn_points": 1,
+      "hn_points": 2,
       "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Sean Parker leaves Spotifys board – Cristina Stenbeck joins the streaming giant",
-          "url": "http://www.breakit.se/artikel/8064/sean-parker-leaves-spotifys-board-cristina-stenbeck-joins-the-streaming-giant",
-          "points": 1
+          "title": "Django-material – Material design for django forms and admin",
+          "url": "http://forms.viewflow.io/",
+          "points": 2
         }
       ],
-      "license": "Apache-2.0",
+      "license": "AGPL-3.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://brewkits.dev/libraries/grant",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "prompts"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "Microsoft365DSC/Microsoft365DSC",
-      "name": "Microsoft365DSC",
-      "description": "Manages, configures, extracts and monitors Microsoft 365 tenant configurations",
-      "url": "https://github.com/Microsoft365DSC/Microsoft365DSC",
-      "stars": 2502,
-      "growth24h": null,
-      "growth7d": 9,
-      "growth1d": 1,
-      "growth30d": 31,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.36,
-      "updated_at": "2026-12-25T01:26:45Z",
-      "language": "PowerShell",
-      "topics": [
-        "azuread",
-        "configuration-as-code",
-        "desiredstateconfiguration",
-        "devops",
-        "exchangeonline",
-        "hacktoberfest",
-        "intune",
-        "microsoft",
-        "microsoft365",
-        "monitoring",
-        "office365",
-        "onedrive",
-        "powerplatform",
-        "powershell",
-        "securityandcompliance",
-        "sharepoint",
-        "skypeforbusiness",
-        "teams"
-      ],
-      "category": "magic",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://microsoft365dsc.com/",
+      "homepage": "http://viewflow.io/",
       "discovery_lanes": [
         "active",
         "rising",
@@ -302,7 +400,7 @@
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
-      "quality_score": 93,
+      "quality_score": 95,
       "quality_flags": [],
       "review_status": "needs_human_verification",
       "safe_to_download": false,
@@ -310,48 +408,42 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "jaywcjlove/awesome-swift-macos-apps",
-      "name": "awesome-swift-macos-apps",
-      "description": "A curated collection of open-source macOS applications built with Swift",
-      "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
-      "stars": 1854,
+      "full_name": "phuryn/grok-build-vscode",
+      "name": "grok-build-vscode",
+      "description": "Grok Build, Mistral Vibe, Muse Code, Antigravity, Claude, Codex & more in one place; GUI; AFK Pilot",
+      "url": "https://github.com/phuryn/grok-build-vscode",
+      "stars": 420,
       "growth24h": null,
-      "growth7d": 10,
+      "growth7d": 11,
       "growth1d": 2,
-      "growth30d": 38,
+      "growth30d": 166,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.54,
-      "updated_at": "2026-12-25T01:28:00Z",
-      "language": "Swift",
+      "star_growth_rate7d": 2.69,
+      "updated_at": "2026-12-26T01:24:11Z",
+      "language": "TypeScript",
       "topics": [
-        "awesome",
-        "awesome-list",
-        "desktop-app",
-        "macos",
-        "macos-app",
-        "macos-application",
-        "macos-menubar",
-        "macos-setup",
-        "macos-swift",
-        "macosx",
-        "open-source-project",
-        "swift",
-        "swift-app",
-        "swift-application",
-        "swift-macros",
-        "swiftui"
+        "antigravity",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "grok-build",
+        "grok-build-desktop",
+        "grok-build-gui",
+        "mistral-vibe",
+        "muse-code",
+        "vscode",
+        "vscode-extension"
       ],
       "category": "magic",
       "hn_points": 0,
       "hn_count": 0,
       "hn_stories": [],
-      "license": "CC0-1.0",
+      "license": "NOASSERTION",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://wangchujiang.com/awesome-swift-macos-apps/",
+      "homepage": "https://afkpilot.com",
       "discovery_lanes": [
         "active",
-        "rising",
         "hidden",
         "prompts",
         "skills"
@@ -366,445 +458,54 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "WonderLantern/wonder-lantern-z30",
-      "name": "wonder-lantern-z30",
-      "description": "Source-based Nikon Z30 C 1.20 firmware extensions and patch tools",
-      "url": "https://github.com/WonderLantern/wonder-lantern-z30",
-      "stars": 697,
+      "full_name": "matthart1983/netwatch",
+      "name": "netwatch",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "url": "https://github.com/matthart1983/netwatch",
+      "stars": 4738,
       "growth24h": null,
-      "growth7d": 123,
-      "growth1d": 16,
-      "growth30d": 406,
+      "growth7d": 118,
+      "growth1d": 21,
+      "growth30d": 920,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 21.43,
-      "updated_at": "2026-12-25T01:23:32Z",
-      "language": "Python",
+      "star_growth_rate7d": 2.55,
+      "updated_at": "2026-12-26T01:23:25Z",
+      "language": "Rust",
       "topics": [
-        "camera",
-        "embedded",
-        "expeed",
-        "firmware",
-        "lut",
-        "magic-lantern",
-        "nikon",
-        "nikon-z30",
-        "photo-lut",
-        "reverse-engineering"
+        "cli",
+        "diagnostics",
+        "network-analysis",
+        "network-monitoring",
+        "packet-capture",
+        "ratatui",
+        "rust",
+        "terminal",
+        "tui"
       ],
       "category": "magic",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://github.com/WonderLantern/wonder-lantern-z30/releases",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "brewkits/kmpworkmanager",
-      "name": "kmpworkmanager",
-      "description": "Background task scheduler for Kotlin Multiplatform (Android WorkManager & iOS BGTaskScheduler). One-off, periodic, exact & crash-resilient task chains that survive process death, with KSP codegen, zero-Ktor core & Ktor 3 HTTP workers.",
-      "url": "https://github.com/brewkits/kmpworkmanager",
-      "stars": 221,
-      "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 7,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-25T01:29:48Z",
-      "language": "Kotlin",
-      "topics": [
-        "alarmmanager",
-        "android",
-        "background-fetch",
-        "background-jobs",
-        "background-sync",
-        "background-tasks",
-        "bgtaskscheduler",
-        "compose-multiplatform",
-        "coroutines",
-        "ios",
-        "kmp",
-        "kmp-library",
-        "kotlin",
-        "kotlin-multiplatform",
-        "ksp",
-        "ktor",
-        "periodic-tasks",
-        "task-chaining",
-        "task-scheduler",
-        "workmanager"
-      ],
-      "category": "magic",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://brewkits.dev/libraries/kmpworkmanager",
-      "discovery_lanes": [
-        "active",
-        "hidden"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "Cyletix/CyIME",
-      "name": "CyIME",
-      "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
-      "url": "https://github.com/Cyletix/CyIME",
-      "stars": 3578,
-      "growth24h": null,
-      "growth7d": 229,
-      "growth1d": 39,
-      "growth30d": 1465,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 6.84,
-      "updated_at": "2026-12-25T01:23:55Z",
-      "language": "Kotlin",
-      "topics": [
-        "android-keyboard",
-        "chinese-input-method",
-        "cyime",
-        "ime",
-        "input-method",
-        "jetpack-compose",
-        "kotlin",
-        "pinyin",
-        "rime",
-        "t9"
-      ],
-      "category": "magic",
-      "hn_points": 8769,
-      "hn_count": 20,
+      "hn_points": 6,
+      "hn_count": 3,
       "hn_stories": [
         {
-          "title": "QBittorrent breaks out of sandbox to commit crimes",
-          "url": "https://beige.party/@intransitivelie/117057396732763183",
-          "points": 1355
-        },
-        {
-          "title": "FTX’s collapse was a crime, not an accident",
-          "url": "https://www.coindesk.com/layer2/2022/11/30/ftxs-collapse-was-a-crime-not-an-accident/",
-          "points": 1082
-        },
-        {
-          "title": "‘I witnessed war crimes’ in Gaza – former worker at GHF aid site [video]",
-          "url": "https://www.bbc.com/news/videos/cy8k8045nx9o",
-          "points": 1006
-        },
-        {
-          "title": "It's not a crime if we do it with an app",
-          "url": "https://pluralistic.net/2025/01/25/potatotrac/#carbo-loading",
-          "points": 872
-        },
-        {
-          "title": "The Truth About Aaron Swartz's \"Crime\"",
-          "url": "http://unhandled.com/2013/01/12/the-truth-about-aaron-swartzs-crime/",
-          "points": 837
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://cyletix.github.io/CyIME/",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "wled/WLED",
-      "name": "WLED",
-      "description": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!",
-      "url": "https://github.com/wled/WLED",
-      "stars": 19310,
-      "growth24h": null,
-      "growth7d": 43,
-      "growth1d": 6,
-      "growth30d": 203,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.22,
-      "updated_at": "2026-12-25T01:21:02Z",
-      "language": "C++",
-      "topics": [
-        "esp32",
-        "esp8266",
-        "hacktoberfest",
-        "led",
-        "light"
-      ],
-      "category": "magic",
-      "hn_points": 983,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "WLED Project",
-          "url": "https://kno.wled.ge/",
-          "points": 232
-        },
-        {
-          "title": "WLED Arduino WiFi LED Controller",
-          "url": "https://github.com/Aircoookie/WLED",
-          "points": 94
-        },
-        {
-          "title": "WLEDger: \"Ctrl and F\" for physical objects. Locate your things visually",
-          "url": "https://github.com/tuxedocurly/wledger",
+          "title": "NetWatch v0.11.0 – TUI network diagnostics, now with connection filtering",
+          "url": "https://github.com/matthart1983/netwatch",
           "points": 3
         },
         {
-          "title": "Securing a Bright Future for WLED",
-          "url": "https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/",
+          "title": "NetWatch – terminal network diagnostics release 0.9.0",
+          "url": "https://github.com/matthart1983/netwatch",
+          "points": 2
+        },
+        {
+          "title": "Show HN: NetWatch – A Wireshark-style network analyzer TUI built in Rust",
+          "url": "https://github.com/matthart1983/netwatch",
           "points": 1
-        },
-        {
-          "title": "WLED – open-source ESP32 webserver to control NeoPixel LEDs",
-          "url": "https://kno.wled.ge/",
-          "points": 1
-        }
-      ],
-      "license": "EUPL-1.2",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://kno.wled.ge",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "ant-design/ant-design",
-      "name": "ant-design",
-      "description": "An enterprise-class UI design language and React UI library",
-      "url": "https://github.com/ant-design/ant-design",
-      "stars": 100743,
-      "growth24h": null,
-      "growth7d": 108,
-      "growth1d": 12,
-      "growth30d": 462,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.11,
-      "updated_at": "2026-12-25T01:21:55Z",
-      "language": "TypeScript",
-      "topics": [
-        "ant-design",
-        "antd",
-        "design-systems",
-        "react",
-        "typescript",
-        "ui-kit",
-        "ui-library"
-      ],
-      "category": "magic",
-      "hn_points": 563,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Ant Design 4.0",
-          "url": "https://github.com/ant-design/ant-design/issues/21656",
-          "points": 172
-        },
-        {
-          "title": "The Ant Design Christmas Egg That Went Wrong",
-          "url": "http://blog.shunliang.io/frontend/2018/12/25/the-ant-design-xmas-egg-that-went-wrong.html",
-          "points": 143
-        },
-        {
-          "title": "Using React, Firebase, and Ant Design to Quickly Prototype Web Applications",
-          "url": "https://nrempel.com/guides/react-firebase-ant-design/",
-          "points": 136
-        },
-        {
-          "title": "Ant Design – the second most popular React UI framework",
-          "url": "https://github.com/ant-design/ant-design",
-          "points": 60
-        },
-        {
-          "title": "Announcing Ant Design 3.0",
-          "url": "https://medium.com/ant-design/announcing-ant-design-3-0-70e3e65eca0c",
-          "points": 20
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://ant.design",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "DEEIX-AI/cpui",
-      "name": "cpui",
-      "description": "Native desktop apps in Rust, rendered on the CPU.",
-      "url": "https://github.com/DEEIX-AI/cpui",
-      "stars": 2811,
-      "growth24h": null,
-      "growth7d": 416,
-      "growth1d": 63,
-      "growth30d": 2811,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 17.37,
-      "updated_at": "2026-12-25T01:19:40Z",
-      "language": "Rust",
-      "topics": [
-        "cpui",
-        "framework",
-        "gui",
-        "icons",
-        "immediate-mode",
-        "rust",
-        "ui"
-      ],
-      "category": "magic",
-      "hn_points": 421,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Use `nproc` and not grep /proc/cpuinfo",
-          "url": "https://www.flamingspork.com/blog/2020/11/25/why-you-should-use-nproc-and-not-grep-proc-cpuinfo/",
-          "points": 105
-        },
-        {
-          "title": "Fun with Timers and Cpuid",
-          "url": "https://cpufun.substack.com/p/fun-with-timers-and-cpuid",
-          "points": 70
-        },
-        {
-          "title": "Why you can’t trust CPUID",
-          "url": "https://chipsandcheese.com/2022/10/27/why-you-cant-trust-cpuid/",
-          "points": 64
-        },
-        {
-          "title": "Mystery Cpuid Bit",
-          "url": "http://www.os2museum.com/wp/mystery-cpuid-bit/",
-          "points": 39
-        },
-        {
-          "title": "x86, X64 Instruction Latency, Memory Latency and Cpuid Dumps",
-          "url": "http://instlatx64.atw.hu/",
-          "points": 38
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://cpui.io",
-      "discovery_lanes": [
-        "fresh"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "sonorahq/sonora",
-      "name": "sonora",
-      "description": "A native, familiar music streaming client",
-      "url": "https://github.com/sonorahq/sonora",
-      "stars": 4144,
-      "growth24h": null,
-      "growth7d": 215,
-      "growth1d": 36,
-      "growth30d": 1139,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 5.47,
-      "updated_at": "2026-12-25T01:28:10Z",
-      "language": "Rust",
-      "topics": [
-        "applemusic",
-        "deezer",
-        "gpui",
-        "music-player",
-        "navidrome-client",
-        "rust",
-        "spotify",
-        "streaming",
-        "subsonic-client",
-        "youtube"
-      ],
-      "category": "magic",
-      "hn_points": 309,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "A weed is swallowing the Sonoran Desert",
-          "url": "https://www.hcn.org/articles/south-non-native-species-a-weed-is-swallowing-the-sonoran-desert",
-          "points": 143
-        },
-        {
-          "title": "The Psychedelic Toad of the Sonoran Desert",
-          "url": "https://en.wikipedia.org/wiki/Bufo_Alvarius:_the_Psychedelic_Toad_of_the_Sonoran_Desert",
-          "points": 99
-        },
-        {
-          "title": "Sonora: Python implementation of gRPC-Web built on top of WSGI/ASGI",
-          "url": "https://github.com/public/sonora",
-          "points": 53
-        },
-        {
-          "title": "Sonora app 'Sherlocked' by iTunes 11",
-          "url": "http://blog.indragie.com/post/sherlocked",
-          "points": 4
-        },
-        {
-          "title": "Sonoran Hot Dog",
-          "url": "https://en.wikipedia.org/wiki/Sonoran_hot_dog",
-          "points": 2
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://sonorahq.org/",
+      "homepage": "https://www.netwatchlabs.com",
       "discovery_lanes": [
         "active",
         "rising"
@@ -819,1063 +520,47 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "FastLED/FastLED",
-      "name": "FastLED",
-      "description": "The FastLED library for colored LED animation on Arduino.  Please direct questions/requests for help to the FastLED Reddit community: http://fastled.io/r   We'd like to use github \"issues\" just for tracking library bugs / enhancements. ",
-      "url": "https://github.com/FastLED/FastLED",
-      "stars": 7554,
+      "full_name": "0xfurai/peekaping",
+      "name": "peekaping",
+      "description": "Best Uptime Kuma Alternative",
+      "url": "https://github.com/0xfurai/peekaping",
+      "stars": 1249,
       "growth24h": null,
-      "growth7d": 8,
-      "growth1d": 1,
-      "growth30d": 22,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.11,
-      "updated_at": "2026-12-25T01:24:49Z",
-      "language": "C++",
-      "topics": [
-        "addressable-leds",
-        "apa102",
-        "arduino",
-        "embedded",
-        "esp32",
-        "led",
-        "teensy",
-        "ws2812"
-      ],
-      "category": "magic",
-      "hn_points": 30,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Daniel Garcia, developer of FastLED, has died",
-          "url": "https://www.reddit.com/r/FastLED/comments/czd31f/dan_garcia_passed_away/",
-          "points": 7
-        },
-        {
-          "title": "FastLED: an animation library for Arduino",
-          "url": "http://fastled.io/",
-          "points": 2
-        },
-        {
-          "title": "The Fastned Freedom Plan",
-          "url": "https://medium.com/@Fastned_EU/the-fastned-freedom-plan-3c4d96467704",
-          "points": 1
-        },
-        {
-          "title": "Fastned and EVBox join forces to install 400 kW EV fast chargers in Europe",
-          "url": "https://fastnedcharging.com/hq/fastned-and-evbox-join-forces-to-install-one-of-the-first-400-kw-ev-fast-chargers-in-europe/",
-          "points": 3
-        },
-        {
-          "title": "Fastned grows revenues 171% in Q3 2019",
-          "url": "https://fastnedcharging.com/en/blog/post/fastned-grows-revenues-171-in-q3-2019",
-          "points": 1
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://fastled.io",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "prompts"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "naomiaro/waveform-playlist",
-      "name": "waveform-playlist",
-      "description": "Multitrack Web Audio editor and player with canvas waveform preview. Set cues, fades and shift multiple tracks in time. Record audio tracks or provide audio annotations. Export your mix to AudioBuffer or WAV! Add effects from Tone.js. Project inspired by Audacity.",
-      "url": "https://github.com/naomiaro/waveform-playlist",
-      "stars": 1708,
-      "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 14,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-25T01:29:17Z",
-      "language": "TypeScript",
-      "topics": [
-        "annotations",
-        "audio",
-        "audio-player",
-        "audio-visualizer",
-        "audiorecorder",
-        "audioworklet",
-        "daw",
-        "hacktoberfest",
-        "harmony",
-        "music",
-        "playback",
-        "playlist",
-        "tonejs",
-        "waveform",
-        "webaudio"
-      ],
-      "category": "magic",
-      "hn_points": 26,
-      "hn_count": 7,
-      "hn_stories": [
-        {
-          "title": "Show HN: I vibe-coded a complete React rewrite of my audio waveform editor",
-          "url": "https://naomiaro.github.io/waveform-playlist/",
-          "points": 5
-        },
-        {
-          "title": "Web Audio API Playlist",
-          "url": "https://github.com/naomiaro/waveform-playlist",
-          "points": 2
-        },
-        {
-          "title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
-          "url": "https://soundetch.org",
-          "points": 2
-        },
-        {
-          "title": "Show HN: Waveform Playlist v5 – Multi-track Web Audio editor (React and Tone.js)",
-          "url": "https://naomiaro.github.io/waveform-playlist/",
-          "points": 10
-        },
-        {
-          "title": "Waveform Playlist with Tone.js Effects and Custom Webaudio Graphs",
-          "url": "https://naomiaro.github.io/waveform-playlist/effects.html",
-          "points": 5
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://naomiaro.github.io/waveform-playlist/",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "storytold/lightcraft",
-      "name": "lightcraft",
-      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
-      "url": "https://github.com/storytold/lightcraft",
-      "stars": 17217,
-      "growth24h": null,
-      "growth7d": 139,
-      "growth1d": 17,
-      "growth30d": 866,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.81,
-      "updated_at": "2026-12-25T01:26:51Z",
-      "language": "Rust",
-      "topics": [
-        "art",
-        "photography",
-        "raw",
-        "raw-editor",
-        "raw-processing",
-        "rust"
-      ],
-      "category": "magic",
-      "hn_points": 20,
-      "hn_count": 17,
-      "hn_stories": [
-        {
-          "title": "Lightcraft",
-          "url": "https://en.wikipedia.org/wiki/Lightcraft#Microwave-powered_and_MHD_propulsion",
-          "points": 2
-        },
-        {
-          "title": "LightCrafter Evaluation Kit for BeagleBoard Black from Texas Instruments",
-          "url": "https://www.allaboutcircuits.com/projects/Texas-Instruments-LightCrafter-evaluation-kit-evm2000-BeagleBone-Black/",
-          "points": 2
-        },
-        {
-          "title": "Lightcraft Being Propelled by Laser",
-          "url": "https://en.wikipedia.org/wiki/Lightcraft",
-          "points": 1
-        },
-        {
-          "title": "DLP LightCrafter Display 2000 EVM on Raspberry Pi",
-          "url": "http://frederickvandenbosch.be/?p=2948",
-          "points": 1
-        },
-        {
-          "title": "Show HN: Comment on any website across the entire internet",
-          "url": "https://lightraft.com",
-          "points": 2
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://getartcraft.com/apps/lightcraft",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "prompts"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "AFK-surf/monoid",
-      "name": "monoid",
-      "description": "Join Claude Code, Codex, Cursor & 12 more coding agents across all your machines. Local-first P2P hub for desktop, mobile, Slack & Feishu.",
-      "url": "https://github.com/AFK-surf/monoid",
-      "stars": 135,
-      "growth24h": null,
-      "growth7d": 38,
-      "growth1d": 5,
-      "growth30d": 73,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 39.18,
-      "updated_at": "2026-12-25T01:28:09Z",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "cross-platform",
-        "cursor",
-        "developer-tools",
-        "feishu",
-        "iroh",
-        "lark",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "orchestration",
-        "p2p",
-        "self-hosted",
-        "slack",
-        "telegram"
-      ],
-      "category": "AI",
-      "hn_points": 1821,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Graphical linear algebra: from matrices to monoids",
-          "url": "https://graphicallinearalgebra.net/",
-          "points": 317
-        },
-        {
-          "title": "The stack monoid revisited",
-          "url": "https://raphlinus.github.io/gpu/2021/05/13/stack-monoid-revisited.html",
-          "points": 216
-        },
-        {
-          "title": "A monad is a monoid in the category of endofunctors, what’s the problem?",
-          "url": "https://www.reddit.com/r/math/comments/ap25mr/a_monad_is_a_monoid_in_the_category_of/",
-          "points": 203
-        },
-        {
-          "title": "The Stack Monoid",
-          "url": "https://raphlinus.github.io/gpu/2020/09/05/stack-monoid.html",
-          "points": 195
-        },
-        {
-          "title": "What Monoids teach us about software",
-          "url": "https://deque.blog/2017/09/13/monoids-what-they-are-why-they-are-useful-and-what-they-teach-us-about-software/",
-          "points": 187
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://monoid.build",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "selfhosted",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "agentrail-co/software-factory",
-      "name": "software-factory",
-      "description": "Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline deterministic gates, team governance, and exact-commit human approvals.",
-      "url": "https://github.com/agentrail-co/software-factory",
-      "stars": 141,
-      "growth24h": null,
-      "growth7d": 32,
-      "growth1d": 0,
-      "growth30d": 141,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 29.36,
-      "updated_at": "2026-12-25T00:53:51Z",
-      "language": "TypeScript",
-      "topics": [
-        "agentic-coding",
-        "ai-agents",
-        "ai-security",
-        "ci-cd",
-        "claude-code",
-        "code-review",
-        "codex",
-        "coding-agent",
-        "developer-tools",
-        "devsecops",
-        "gemini-cli",
-        "github-actions",
-        "human-in-the-loop",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "sandbox",
-        "self-hosted",
-        "software-factory",
-        "typescript"
-      ],
-      "category": "AI",
-      "hn_points": 1499,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Why Software Factories Fail (or: harness engineering is not enough)",
-          "url": "https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md",
-          "points": 394
-        },
-        {
-          "title": "Software factories and the agentic moment",
-          "url": "https://factory.strongdm.ai/",
-          "points": 304
-        },
-        {
-          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-          "url": "https://news.ycombinator.com/item?id=50548660",
-          "points": 160
-        },
-        {
-          "title": "Building an (almost) fully self-hosted, sandboxed, agentic software factory",
-          "url": "https://blog.jakesaunders.dev/building-an-almost-fully-self-hosted-sandboxed-agentic-software-factory/",
-          "points": 119
-        },
-        {
-          "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-          "url": "https://news.ycombinator.com/item?id=50859956",
-          "points": 110
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://factory.agentrail.co/",
-      "discovery_lanes": [
-        "selfhosted"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "logicplanes/kaeso",
-      "name": "kaeso",
-      "description": "Kaeso - open-source self-hosted AI gateway in Rust (MIT). One API for OpenAI, Anthropic, Gemini, and local models with hard budgets, fallbacks, SSO, and MCP portal.",
-      "url": "https://github.com/logicplanes/kaeso",
-      "stars": 107,
-      "growth24h": null,
-      "growth7d": 8,
-      "growth1d": 0,
-      "growth30d": 47,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 8.08,
-      "updated_at": "2026-12-25T01:26:59Z",
-      "language": "Rust",
-      "topics": [
-        "ai-gateway",
-        "anthropic",
-        "gemini",
-        "helm",
-        "kaeso",
-        "kubernetes",
-        "litellm-alternative",
-        "llm-gateway",
-        "llm-proxy",
-        "llm-router",
-        "mcp",
-        "mcp-gateway",
-        "ollama",
-        "open-source",
-        "openai",
-        "openai-compatible",
-        "openrouter-alternative",
-        "rust",
-        "self-hosted",
-        "vllm"
-      ],
-      "category": "AI",
-      "hn_points": 689,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Choco Pie distribution to be cut down at Kaesong",
-          "url": "http://www.nknews.org/2013/09/choco-pie-distribution-to-be-cut-down-at-kaesong/",
-          "points": 1
-        },
-        {
-          "title": "Kaesong Industrial Region DPRK SAR",
-          "url": "https://en.wikipedia.org/wiki/Kaesong_Industrial_Region",
-          "points": 1
-        },
-        {
-          "title": "North Korea blows up liaison office in Kaesong used for talks with South",
-          "url": "https://edition.cnn.com/2020/06/16/asia/north-korea-explosion-intl-hnk/index.html",
-          "points": 1
-        },
-        {
-          "title": "South Korea proposes that North Korea grant diplomatic excuse to Kaesong Liaison",
-          "url": "https://www.bloggerent.com/41/Korean-media--South-Korea-proposes-that-North-Korea-grant-diplomatic-excuse-to-Kaesong-Liaison",
-          "points": 1
-        },
-        {
-          "title": "Joint North/South Korean industrial park",
-          "url": "http://en.wikipedia.org/wiki/Kaesong_Industrial_Region",
-          "points": 1
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://kaeso.app",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "selfhosted",
-        "prompts"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "bifrost-proxy/bifrost",
-      "name": "bifrost",
-      "description": "Bifrost 是一个用 Rust 编写的高性能、AI 友好的代理服务器，它提供强大的请求拦截、修改和规则配置能力，支持 TLS 解密、脚本扩展等高级功能，支持强大的模糊搜索，支持导入导出分享，支持一键重放请求，支持Coding Agent 自主管理。提供类似 postman 的请求管理和验证能力，无缝和代理能力集成。",
-      "url": "https://github.com/bifrost-proxy/bifrost",
-      "stars": 188,
-      "growth24h": null,
-      "growth7d": 4,
+      "growth7d": 3,
       "growth1d": 1,
       "growth30d": 16,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 2.17,
-      "updated_at": "2026-12-25T01:27:10Z",
-      "language": "Rust",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-tools",
-        "bifrost-proxy",
-        "codex",
-        "lark-bot",
-        "postman",
-        "proxy",
-        "proxy-server",
-        "rust",
-        "wechat-bot",
-        "whistle"
-      ],
-      "category": "AI",
-      "hn_points": 516,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Bifrost: A peer-to-peer communications engine with pluggable transports",
-          "url": "https://github.com/aperturerobotics/bifrost",
-          "points": 174
-        },
-        {
-          "title": "Mesa 20.3 released with out-of-the-box support for Arm's Mali Bifrost GPUs",
-          "url": "https://docs.mesa3d.org/relnotes/20.3.0.html",
-          "points": 143
-        },
-        {
-          "title": "PanVk: An Open Source Vulkan driver for Arm Mali Midgard and Bifrost GPUs",
-          "url": "https://www.collabora.com/news-and-blog/news-and-events/panvk-an-open-source-vulkan-driver-for-arm-mali-midgard-and-bifrost-gpus.html",
-          "points": 99
-        },
-        {
-          "title": "From Bifrost to Panfrost – deep dive into the first render",
-          "url": "https://www.collabora.com/news-and-blog/blog/2020/04/23/from-bifrost-to-panfrost-deep-dive-into-the-first-render/",
-          "points": 66
-        },
-        {
-          "title": "Arm's Bifrost Architecture and the Mali-G52",
-          "url": "https://chipsandcheese.com/p/arms-bifrost-architecture-and-the",
-          "points": 7
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://bifrost-proxy.github.io/",
-      "discovery_lanes": [
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "autonomous-ai/physical-ai",
-      "name": "physical-ai",
-      "description": "The open-source operating system for agentic robotics. Give any AI agent a body and any robot a mind.",
-      "url": "https://github.com/autonomous-ai/physical-ai",
-      "stars": 675,
-      "growth24h": null,
-      "growth7d": 57,
-      "growth1d": 0,
-      "growth30d": 86,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 9.22,
-      "updated_at": "2026-12-25T01:28:58Z",
-      "language": "Rust",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "claude-code",
-        "embedded",
-        "embodied-ai",
-        "llm",
-        "open-source-robotics",
-        "openclaw",
-        "operating-system",
-        "physical-ai",
-        "raspberry-pi",
-        "reachy-mini",
-        "robotics",
-        "robots",
-        "voice-assistant"
-      ],
-      "category": "AI",
-      "hn_points": 292,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "GPT-5.6 vs. Claude Fable 5 for Physical AI, which performs best?",
-          "url": "https://juliahub.com/blog/frontier-models-physical-ai-evaluation",
-          "points": 101
-        },
-        {
-          "title": "Show HN: OpenAI/reflect – Physical AI Assistant that illuminates your life",
-          "url": "https://github.com/openai/openai-reflect",
-          "points": 92
-        },
-        {
-          "title": "Ask HN: Do you have physical ailments from sitting all day?",
-          "url": "https://news.ycombinator.com/item?id=13720271",
-          "points": 24
-        },
-        {
-          "title": "Nvidia AI Lead: We are ~3 years from the ChatGPT moment for physical AI agents",
-          "url": "https://twitter.com/DrJimFan/status/1740041712184246314",
-          "points": 21
-        },
-        {
-          "title": "The Missing Data Infrastructure for Physical AI",
-          "url": "https://rerun.io/blog/physical-ai-data",
-          "points": 14
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://autonomous.ai/lamp",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "gsamat/amanu",
-      "name": "amanu",
-      "description": "Records and transcribes online meetings. Automatically",
-      "url": "https://github.com/gsamat/amanu",
-      "stars": 271,
-      "growth24h": null,
-      "growth7d": 1,
-      "growth1d": 0,
-      "growth30d": 15,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.37,
-      "updated_at": "2026-12-25T01:27:24Z",
-      "language": "Swift",
-      "topics": [
-        "automatic-recording",
-        "local-first",
-        "macos",
-        "macos-app",
-        "meeting-assistant",
-        "meeting-notes",
-        "meeting-recorder",
-        "meeting-transcription",
-        "on-device-ai",
-        "privacy-first",
-        "recording-software",
-        "speaker-diarization",
-        "speech-to-text",
-        "swift",
-        "transcription"
-      ],
-      "category": "AI",
-      "hn_points": 220,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Amanuensis: The Programmer's Apprentice",
-          "url": "https://web.stanford.edu/class/cs379c/resources/amanuensis/index.html",
-          "points": 38
-        },
-        {
-          "title": "Show HN: Amanuensis – a local-first AI persona that won't fabricate facts",
-          "url": "https://github.com/msalsas/amanuensis",
-          "points": 3
-        },
-        {
-          "title": "Show HN: Amanuensis – a local-first AI persona that won't fabricate facts",
-          "url": "https://github.com/msalsas/amanuensis",
-          "points": 2
-        },
-        {
-          "title": "Handwriting My Website with a Digital Amanuensis",
-          "url": "https://boffosocko.com/2021/12/20/55799844/",
-          "points": 1
-        },
-        {
-          "title": "Building relationships with other programmers – Interview with Amanuel Bogale",
-          "url": "http://youngnprogramming.com/building-relationships-with-other-programmers-interview-with-amanuel-bogale/",
-          "points": 1
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "amanu.me",
-      "discovery_lanes": [
-        "active",
-        "hidden"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "wgzhao/Addax",
-      "name": "Addax",
-      "description": "Actively maintained successor to Alibaba DataX — a fast, versatile, open-source ETL tool for 30+ RDBMS and NoSQL data sources. 一个快速、通用的开源 ETL 数据采集工具，支持 30+ 关系型与非关系型数据源",
-      "url": "https://github.com/wgzhao/Addax",
-      "stars": 1461,
-      "growth24h": null,
-      "growth7d": 2,
-      "growth1d": 0,
-      "growth30d": 11,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.14,
-      "updated_at": "2026-12-25T01:26:49Z",
-      "language": "Java",
-      "topics": [
-        "clickhouse",
-        "data-integration",
-        "database",
-        "datax",
-        "datax-fork",
-        "etl",
-        "excel",
-        "hadoop",
-        "hdfs",
-        "hive",
-        "impala",
-        "influxdb",
-        "kudu",
-        "mysql",
-        "oracle",
-        "postgresql",
-        "sqlserver",
-        "sync",
-        "trino"
-      ],
-      "category": "practical",
-      "hn_points": 122,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Niger will use drones to protect almost extinct addax antelopes",
-          "url": "https://www.iafrikan.com/2018/11/27/niger-turns-to-drones-to-protect-precious-wildlife/",
-          "points": 1
-        },
-        {
-          "title": "Suggest my next security read",
-          "url": "https://news.ycombinator.com/item?id=13501533",
-          "points": 1
-        },
-        {
-          "title": "Simplifying camera trap image analysis with AI",
-          "url": "https://addaxdatascience.com/addaxai/",
-          "points": 2
-        },
-        {
-          "title": "Ask HN: What should I read next?",
-          "url": "https://addaxsoft.com/blog/books/20-pages-everyday/",
-          "points": 2
-        },
-        {
-          "title": "Adda as a Way of Life",
-          "url": "https://www.bbc.com/travel/article/20210812-adda-the-secret-to-bengali-conviviality",
-          "points": 85
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://addax.wgzhao.com",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "keros68/binglan",
-      "name": "binglan",
-      "description": "冰蓝桌面：Windows 11 桌面伴侣，统一桌面信息卡片、待办便签、安全分组盒、Dock 与任务栏外观",
-      "url": "https://github.com/keros68/binglan",
-      "stars": 343,
-      "growth24h": null,
-      "growth7d": 29,
-      "growth1d": 0,
-      "growth30d": 192,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 9.24,
-      "updated_at": "2026-12-25T01:26:44Z",
-      "language": "C#",
-      "topics": [
-        "desktop-organizer",
-        "desktop-widgets",
-        "dock",
-        "productivity",
-        "taskbar",
-        "todo",
-        "windows-11",
-        "wpf"
-      ],
-      "category": "productivity",
-      "hn_points": 101,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "BingBang: A simple developer mistake could have led to Bing.com takeover",
-          "url": "https://www.wiz.io/blog/bingbang",
-          "points": 5
-        },
-        {
-          "title": "Show HN: Bingsan – Apache Iceberg REST Catalog in Go (24k rps, multi-node)",
-          "url": "https://teampaprika.github.io/bingsan/en/",
-          "points": 1
-        },
-        {
-          "title": "BingBang – Why Authentication Is No Longer Enough",
-          "url": "https://www.permit.io/blog/bingbang",
-          "points": 1
-        },
-        {
-          "title": "Launch HN: Keet (YC S24) – An app to create video courses on anything",
-          "url": "https://www.trykeet.com/",
-          "points": 48
-        },
-        {
-          "title": "COBS: A Compact Bit-Sliced Signature Index [pdf]",
-          "url": "http://bingmann.github.io/2019/publications/1905.09624v2.pdf",
-          "points": 36
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "www.binglan.win",
-      "discovery_lanes": [
-        "active",
-        "hidden"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "wangwanjie/gately",
-      "name": "gately",
-      "description": "Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.",
-      "url": "https://github.com/wangwanjie/gately",
-      "stars": 978,
-      "growth24h": null,
-      "growth7d": 38,
-      "growth1d": 4,
-      "growth30d": 370,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.04,
-      "updated_at": "2026-12-25T00:46:01Z",
+      "star_growth_rate7d": 0.24,
+      "updated_at": "2026-12-26T00:33:46Z",
       "language": "Go",
       "topics": [
-        "acme",
-        "cloudflare-tunnel",
-        "ddns",
-        "docker",
-        "fail2ban",
-        "fnos",
-        "frp",
-        "go",
-        "homelab",
-        "letsencrypt",
-        "nas",
-        "nat-traversal",
-        "openwrt",
-        "port-forwarding",
-        "reverse-proxy",
+        "monitor",
+        "monitoring",
         "self-hosted",
         "selfhosted",
-        "stun",
-        "tailscale",
-        "waf"
+        "telemetry",
+        "uptime",
+        "uptime-monitoring"
       ],
-      "category": "network",
-      "hn_points": 50,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Gately-The all in one membership tool for creators and founders",
-          "url": "https://usegately.com",
-          "points": 1
-        },
-        {
-          "title": "GateLoop: Data-Controlled Linear Recurrence for Sequence Modeling",
-          "url": "https://arxiv.org/abs/2311.01927",
-          "points": 26
-        },
-        {
-          "title": "The Gateless Gate 3D",
-          "url": "https://frankforce.com/the-gateless-gate-3d/",
-          "points": 14
-        },
-        {
-          "title": "The Gateless Gate",
-          "url": "https://terebess.hu/english/gateless.html",
-          "points": 2
-        },
-        {
-          "title": "Zero Dependency Gateless Donations Widget",
-          "url": "https://github.com/col-intel/gateless-donations",
-          "points": 2
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://gately.cn",
-      "discovery_lanes": [
-        "selfhosted"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "nanocodexyz/nanocode",
-      "name": "nanocode",
-      "description": "Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary (nc) with subscriptions, API keys, or MPP, or embed in Rust and WASM.",
-      "url": "https://github.com/nanocodexyz/nanocode",
-      "stars": 1302,
-      "growth24h": null,
-      "growth7d": 37,
-      "growth1d": 3,
-      "growth30d": 466,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 2.92,
-      "updated_at": "2026-12-25T01:29:36Z",
-      "language": "Rust",
-      "topics": [
-        "agent-harness",
-        "ai-agents",
-        "antigravity",
-        "claude",
-        "cloudflare-workers",
-        "code-mode",
-        "codex",
-        "coding-agent",
-        "durable-execution",
-        "rust",
-        "webassembly"
-      ],
-      "category": "AI",
-      "hn_points": 6,
+      "category": "magic",
+      "hn_points": 4,
       "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Nanocodex: Building blocks for frontier OpenAI agents in Rust",
-          "url": "https://github.com/gakonst/nanocodex",
-          "points": 6
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://nanocode.xyz",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden",
-        "prompts"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "HuskerMinion/techo5",
-      "name": "techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "stars": 2157,
-      "growth24h": null,
-      "growth7d": 907,
-      "growth1d": 146,
-      "growth30d": 1285,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 72.56,
-      "updated_at": "2026-12-25T01:28:16Z",
-      "language": "Go",
-      "topics": [
-        "alexa-alternative",
-        "alpine-linux",
-        "checkers",
-        "cronos",
-        "echo-show",
-        "echo-show-5",
-        "echo-show-8",
-        "echo-spot",
-        "esphome",
-        "firmware",
-        "home-assistant",
-        "lenovo-smart-clock",
-        "linux",
-        "local-first",
-        "microwakeword",
-        "mt8163",
-        "ota-updates",
-        "privacy",
-        "voice-assistant",
-        "wake-word"
-      ],
-      "category": "practical",
-      "hn_points": 5,
-      "hn_count": 2,
-      "hn_stories": [
-        {
-          "title": "Open firmware for the Echo Show 5, first and 2nd gen: Alpine Linux",
-          "url": "https://github.com/HuskerMinion/techo5",
-          "points": 3
-        },
-        {
-          "title": "Ow HN: TECHO5 – Alpine Linux Replaces Fire OS and Alexa on 15 Amazon Echos",
-          "url": "https://github.com/HuskerMinion/techo5",
-          "points": 2
+          "title": "peekaping: selfhosted uptime monitoring similar to UptimeKuma (Go/React)",
+          "url": "https://github.com/0xfurai/peekaping",
+          "points": 4
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://github.com/HuskerMinion/techo5/blob/main/docs/show-quick-start.md",
+      "homepage": "https://peekaping.com",
       "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden",
-        "skills"
+        "selfhosted"
       ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
+      "is_hidden_gem": false,
+      "is_rising_star": false,
       "quality_score": 95,
       "quality_flags": [],
       "review_status": "needs_human_verification",
@@ -1884,45 +569,123 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "oneshot-agent/oneshot-gtm",
-      "name": "oneshot-gtm",
-      "description": "GTM agent for technical founders. Pay-per-result. Two surfaces: terminal CLI + local web dashboard.",
-      "url": "https://github.com/oneshot-agent/oneshot-gtm",
-      "stars": 543,
+      "full_name": "Au1rxx/free-vpn-subscriptions",
+      "name": "free-vpn-subscriptions",
+      "description": "Free Clash, sing-box, and V2Ray subscription feed with live node status and setup guides",
+      "url": "https://github.com/Au1rxx/free-vpn-subscriptions",
+      "stars": 1355,
       "growth24h": null,
-      "growth7d": 1,
-      "growth1d": 0,
-      "growth30d": 9,
+      "growth7d": 36,
+      "growth1d": 10,
+      "growth30d": 188,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.18,
-      "updated_at": "2026-12-25T01:28:23Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 2.73,
+      "updated_at": "2026-12-26T01:20:54Z",
+      "language": null,
       "topics": [
-        "ai-agent",
-        "apollo",
-        "bun",
-        "clay",
-        "cli",
-        "cold-email",
-        "founder-led-sales",
-        "gtm",
-        "oneshot",
-        "prospero",
-        "react"
+        "clash",
+        "clash-meta",
+        "free-nodes",
+        "free-proxy",
+        "free-vpn",
+        "hysteria2",
+        "proxy",
+        "proxy-list",
+        "reality",
+        "shadowsocks",
+        "sing-box",
+        "subscription",
+        "trojan",
+        "v2ray",
+        "v2rayng",
+        "vless",
+        "vpn",
+        "xray"
       ],
-      "category": "AI",
+      "category": "magic",
       "hn_points": 0,
       "hn_count": 0,
       "hn_stories": [],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://oneshot-gtm.com",
+      "homepage": "https://au1rxx.github.io/free-vpn-subscriptions/",
       "discovery_lanes": [
         "active",
-        "rising",
-        "hidden",
-        "prompts"
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "reyamira/models",
+      "name": "models",
+      "description": "TUI and CLI for browsing models.dev, benchmarks, coding agents, and statuses for AI providers.",
+      "url": "https://github.com/reyamira/models",
+      "stars": 526,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 6,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-26T01:19:05Z",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "anamolyco",
+        "artificial-analysis",
+        "benchmarks",
+        "coding-agents",
+        "models-dev",
+        "openclaw",
+        "ratatui",
+        "rust",
+        "status",
+        "tui"
+      ],
+      "category": "AI",
+      "hn_points": 18645,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "DeepInfer: High-performance inference framework for DeepSeek models",
+          "url": "https://github.com/deepseek-ai/DeepInfer",
+          "points": 2355
+        },
+        {
+          "title": "Open models by OpenAI",
+          "url": "https://openai.com/open-models/",
+          "points": 2124
+        },
+        {
+          "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+          "url": "https://twitter.com/ylecun/status/2124550037912920090",
+          "points": 2032
+        },
+        {
+          "title": "Introducing System One Models and Jev",
+          "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+          "points": 1989
+        },
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "points": 1840
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://reyamira.github.io/models/",
+      "discovery_lanes": [
+        "rising"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
@@ -1934,35 +697,64 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "promacanthus/awesome-golang-ai",
-      "name": "awesome-golang-ai",
-      "description": "Golang AI applications have incredible potential. With unique features like inexplicable speed, easy debugging, concurrency, and excellent libraries for ML, deep learning, and reinforcement learning.",
-      "url": "https://github.com/promacanthus/awesome-golang-ai",
-      "stars": 124,
+      "full_name": "carlosholivan/musicaiz",
+      "name": "musicaiz",
+      "description": "A python framework for symbolic music generation, evaluation and analysis",
+      "url": "https://github.com/carlosholivan/musicaiz",
+      "stars": 194,
       "growth24h": null,
       "growth7d": 0,
       "growth1d": 0,
       "growth30d": 0,
       "growth_source": "GitHub daily star history",
       "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-25T01:26:51Z",
-      "language": null,
+      "updated_at": "2026-12-26T01:23:57Z",
+      "language": "Python",
       "topics": [
+        "audio",
         "deep-learning",
-        "golang",
-        "llm",
-        "llms",
         "machine-learning",
-        "neural-network"
+        "mir",
+        "music",
+        "music-generation",
+        "music-information-retrieval",
+        "python",
+        "symbolic"
       ],
       "category": "AI",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
+      "hn_points": 3565,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Sleep musicalization - Perceive your sleep as a unique musical experience",
+          "url": "http://sleepmusicalization.net/",
+          "points": 2
+        },
+        {
+          "title": "Sleep Musicalization: Automatic Music Composition from Sleep Measurements",
+          "url": "http://www.cs.helsinki.fi/u/htoivone/pubs/sleepmusicalization_ida_2012.pdf",
+          "points": 1
+        },
+        {
+          "title": "Show HN: DJ Fresh-voice-swap.ai: AI voices from Chart-Topping artists legally",
+          "url": "https://www.voice-swap.ai/",
+          "points": 2
+        },
+        {
+          "title": "I made ChatGPT your music companion",
+          "url": "https://play.google.com/store/apps/details?id=com.zh.musicaibubble&hl=en_US",
+          "points": 3
+        },
+        {
+          "title": "Photos taken inside musical instruments",
+          "url": "https://www.dpreview.com/photography/5400934096/probe-lenses-and-focus-stacking-the-secrets-to-incredible-photos-taken-inside-instruments",
+          "points": 1121
+        }
+      ],
+      "license": "AGPL-3.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://promacanthus.github.io/awesome-golang-ai/",
+      "homepage": "https://carlosholivan.github.io/musicaiz",
       "discovery_lanes": [
         "active",
         "hidden"
@@ -1977,46 +769,66 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "starsstreaming/beautiCode",
-      "name": "beautiCode",
-      "description": "给 DeepSeek Harness 换壁纸：一张图、一部番剧、一段会下雨的窗景，塞进对话窗口背后。也支持 Codex、Cursor、豆包、WorkBuddy。",
-      "url": "https://github.com/starsstreaming/beautiCode",
-      "stars": 123,
+      "full_name": "lambdaclass/ethrex",
+      "name": "ethrex",
+      "description": "Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution client.",
+      "url": "https://github.com/lambdaclass/ethrex",
+      "stars": 941,
       "growth24h": null,
-      "growth7d": 5,
-      "growth1d": 0,
-      "growth30d": 9,
+      "growth7d": 16,
+      "growth1d": 7,
+      "growth30d": 26,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.24,
-      "updated_at": "2026-12-25T01:26:05Z",
-      "language": "JavaScript",
+      "star_growth_rate7d": 1.73,
+      "updated_at": "2026-12-26T01:20:07Z",
+      "language": "Rust",
       "topics": [
-        "ai-coding",
-        "animated-background",
-        "background",
-        "beauticode",
-        "codex",
-        "customization",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "live-wallpaper",
-        "themes",
-        "vibe-coding",
-        "wallpaper"
+        "blockchain",
+        "distributed-systems",
+        "ethereum",
+        "execution-layer",
+        "p2p",
+        "rollup",
+        "rollups",
+        "rust",
+        "zero-knowledge"
       ],
-      "category": "AI",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
+      "category": "network",
+      "hn_points": 509,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Ethreums Parity Hacked. Half Million Ether(150M USD) Frozen",
+          "url": "http://www.trustnodes.com/2017/11/07/ethereums-parity-hacked-half-million-eth-frozen",
+          "points": 29
+        },
+        {
+          "title": "Ethreal, free fake SMTP email catching service",
+          "url": "https://ethereal.email/faq",
+          "points": 4
+        },
+        {
+          "title": "Show HN: Canteen – Hire Engineers 10× Faster, at Half the Cost",
+          "url": "https://recruiting.thecanteenapp.com/",
+          "points": 16
+        },
+        {
+          "title": "Show HN: Hot Allowances – Crypto Version of Traditional Allowances",
+          "url": "https://news.ycombinator.com/item?id=38200531",
+          "points": 2
+        },
+        {
+          "title": "Show HN: Web3 Blind",
+          "url": "https://www.vibecheck.lol/",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://hnnulwh.cn",
+      "homepage": "http://docs.ethrex.xyz/",
       "discovery_lanes": [
-        "active"
+        "rising"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
@@ -2028,76 +840,154 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "hwittenborn/alto",
-      "name": "alto",
-      "description": "Sync all of your cloud storage in one place",
-      "url": "https://github.com/hwittenborn/alto",
-      "stars": 1689,
+      "full_name": "Farama-Foundation/Procgen2",
+      "name": "Procgen2",
+      "description": "Fast and procedurally generated side-scroller-game-like graphical environments (formerly Procgen)",
+      "url": "https://github.com/Farama-Foundation/Procgen2",
+      "stars": 613,
       "growth24h": null,
-      "growth7d": 4,
-      "growth1d": 1,
-      "growth30d": 42,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 0,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.24,
-      "updated_at": "2026-12-25T01:25:20Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-26T01:27:00Z",
+      "language": "C++",
       "topics": [
-        "cloud-storage",
-        "dropbox",
-        "file-sync",
-        "foss",
-        "gnome",
-        "google-drive",
-        "gtk4",
-        "hacktoberfest",
-        "libadwaita",
-        "linux",
-        "nextcloud",
-        "open-source",
-        "owncloud",
-        "protondrive",
-        "rclone",
-        "webdav"
+        "benchmark",
+        "farama-foundation",
+        "game-ai",
+        "generalization",
+        "gymnasium",
+        "gymnasium-environment",
+        "procedural-content-generation",
+        "procedural-generation",
+        "procgen",
+        "procgen2",
+        "python",
+        "reinforcement-learning"
       ],
-      "category": "network",
-      "hn_points": 2936,
+      "category": "AI",
+      "hn_points": 329,
       "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Palo Alto Networks sends cease-and-desist letter to take down review videos",
-          "url": "https://orca.security/cybersecurity-community-transparency/",
-          "points": 457
+          "title": "Show HN: My first game, minimal procgen gravity golf inspired by Desert Golfing",
+          "url": "http://astro.golf",
+          "points": 232
         },
         {
-          "title": "Douglas Rushkoff: I’m thinking it may be good to be off social media altogether",
-          "url": "http://www.theguardian.com/technology/2016/feb/12/digital-capitalism-douglas-rushkoff",
-          "points": 301
+          "title": "OpenAI Procgen: Procedurally Generated Game-Like RL Environments",
+          "url": "https://github.com/openai/procgen",
+          "points": 66
         },
         {
-          "title": "Y Combinator's Xerox Alto: restoring the legendary 1970s GUI computer",
-          "url": "http://www.righto.com/2016/06/y-combinators-xerox-alto-restoring.html",
-          "points": 300
+          "title": "Infinite Realms turns fantasy books into MMOs through procgen/LLM",
+          "url": "https://venturebeat.com/games/infinite-realms-turns-fantasy-books-into-living-breathing-game-worlds-with-help-of-ai/",
+          "points": 8
         },
         {
-          "title": "Figma: A Random Walk in Palo Alto",
-          "url": "https://adamnash.blog/2022/09/16/figma-a-random-walk-in-palo-alto/",
-          "points": 294
+          "title": "Show HN: A minimal procgen space golf game inspired by Desert Golfing",
+          "url": "https://spatulainteractive.itch.io/astrogolf",
+          "points": 7
         },
         {
-          "title": "Restoring YC's Xerox Alto day 8: it boots",
-          "url": "http://www.righto.com/2016/09/restoring-ycs-xerox-alto-day-8-it-boots.html",
-          "points": 292
+          "title": "Show HN: Blue Divide – Nurikabe puzzles with procgen islands for Mac and iPad",
+          "url": "https://apps.apple.com/us/app/blue-divide-nurikabe/id6752651417",
+          "points": 6
         }
       ],
-      "license": "GPL-3.0",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://alto.hunterwittenborn.com",
+      "homepage": "https://procgen2.farama.org",
       "discovery_lanes": [
         "active",
-        "rising"
+        "rising",
+        "hidden"
       ],
-      "is_hidden_gem": false,
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Maneek21/Deft",
+      "name": "Deft",
+      "description": "Self-hostable AGPL workspace where humans and AI agents share chat, tasks, knowledge, approvals, and MCP context.",
+      "url": "https://github.com/Maneek21/Deft",
+      "stars": 554,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 1,
+      "growth30d": 5,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.18,
+      "updated_at": "2026-12-26T01:22:34Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent-platform",
+        "agpl",
+        "ai-agents",
+        "ai-workspace",
+        "byoa",
+        "chat",
+        "claude",
+        "drizzle-orm",
+        "hono",
+        "human-ai-collaboration",
+        "mcp",
+        "mcp-server",
+        "nextjs",
+        "open-source",
+        "pgvector",
+        "postgres",
+        "self-hosted",
+        "tasks",
+        "typescript"
+      ],
+      "category": "AI",
+      "hn_points": 247,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Deft -- easy note taking for Emacs",
+          "url": "http://jblevins.org/projects/deft",
+          "points": 142
+        },
+        {
+          "title": "Deft version 0.2.0 – required-keys for Clojure protocols",
+          "url": "https://www.sammystraus.com/#deft-version-0-2-0",
+          "points": 31
+        },
+        {
+          "title": "Deft server (Java) beats Node.js and Tornado",
+          "url": "http://deftserver.appspot.com/",
+          "points": 21
+        },
+        {
+          "title": "Advanced Rust macros with derive-deftly",
+          "url": "https://diziet.pages.torproject.net/rust-derive-deftly/latest/guide/",
+          "points": 21
+        },
+        {
+          "title": "Deft: A new replacement for Clojure objects using plain maps",
+          "url": "https://github.com/sstraust/deft",
+          "points": 8
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://deft.ing",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
       "is_rising_star": false,
       "quality_score": 95,
       "quality_flags": [],
@@ -2107,70 +997,729 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "lordnordic-debug/StradaOS",
-      "name": "StradaOS",
-      "description": "A new lease on life for your vehicle’s Android screen.",
-      "url": "https://github.com/lordnordic-debug/StradaOS",
-      "stars": 1258,
-      "growth24h": 500,
-      "growth7d": 479,
-      "growth1d": 59,
-      "growth30d": 770,
+      "full_name": "av1155/houndarr",
+      "name": "houndarr",
+      "description": "Self-hosted *arr companion for controlled missing, cutoff, and upgrade searches.",
+      "url": "https://github.com/av1155/houndarr",
+      "stars": 325,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 1,
+      "growth30d": 14,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 61.49,
-      "updated_at": "2026-12-25T01:15:43Z",
-      "language": "Java",
+      "star_growth_rate7d": 1.25,
+      "updated_at": "2026-12-26T00:41:03Z",
+      "language": "Python",
       "topics": [
-        "android",
-        "android-4-4",
-        "android-app",
-        "android-application",
-        "android-automation",
-        "android-launcher",
-        "android17",
-        "car-launcher",
-        "head-unit",
-        "offline-maps",
-        "openstreetmap"
+        "docker",
+        "fastapi",
+        "htmx",
+        "media-automation",
+        "python",
+        "radarr",
+        "self-hosted",
+        "sonarr"
       ],
       "category": "productivity",
-      "hn_points": 2453,
+      "hn_points": 138,
+      "hn_count": 13,
+      "hn_stories": [
+        {
+          "title": "Interview with Robert Houdart, author of the world's strongest chess engine",
+          "url": "http://www.chessbase.com/newsdetail.asp?newsid=8591",
+          "points": 74
+        },
+        {
+          "title": "Huntarr passwords and saved API keys are exposed to anyone",
+          "url": "https://old.reddit.com/r/selfhosted/comments/1rckopd/huntarr_your_passwords_and_your_entire_arr_stacks/",
+          "points": 13
+        },
+        {
+          "title": "The Founder Hounder - gold diggers silicon valley style",
+          "url": "http://www.leveragedsellout.com/2014/01/the-founder-hounder/",
+          "points": 5
+        },
+        {
+          "title": "Huntarr – Your passwords and your ARR stack's API keys are exposed to anyone",
+          "url": "https://old.reddit.com/r/selfhosted/comments/1rckopd/huntarr_your_passwords_and_your_entire_arr_stacks/",
+          "points": 4
+        },
+        {
+          "title": "Huntarr – Your passwords and your ARR stack's API keys are exposed",
+          "url": "https://old.reddit.com/r/selfhosted/comments/1rckopd/huntarr_your_passwords_and_your_entire_arr_stacks/",
+          "points": 3
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://av1155.github.io/houndarr/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "mrclrchtr/supi",
+      "name": "supi",
+      "description": "Pi coding agent extensions with code intelligence (LSP + Tree-sitter AST), semantic refactoring, code review, web/Context7 docs, and ask-user forms.",
+      "url": "https://github.com/mrclrchtr/supi",
+      "stars": 111,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 0,
+      "growth30d": 6,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.78,
+      "updated_at": "2026-12-26T01:23:07Z",
+      "language": "TypeScript",
+      "topics": [
+        "abstract-syntax-tree",
+        "agentic-ai",
+        "ai-coding-agent",
+        "ast",
+        "code-intelligence",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "language-server-protocol",
+        "lsp",
+        "observability",
+        "pi-agent",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-package",
+        "semantic-refactoring",
+        "semantic-search",
+        "tree-sitter",
+        "typescript"
+      ],
+      "category": "AI",
+      "hn_points": 105,
       "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Alan Eustace Jumps from Stratosphere, Breaking Felix Baumgartner’s World Record",
-          "url": "http://www.nytimes.com/2014/10/25/science/alan-eustace-jumps-from-stratosphere-breaking-felix-baumgartners-world-record.html",
-          "points": 816
+          "title": "Supine Computing (2019)",
+          "url": "https://mgsloan.com/posts/supine-computing/",
+          "points": 92
         },
         {
-          "title": "Show HN: Stratoshark, a sibling application to Wireshark",
-          "url": "https://stratoshark.org/",
-          "points": 321
+          "title": "SupIR: Revolutionizing image restoration with cutting-edge large-scale AI",
+          "url": "https://supir.xpixel.group/",
+          "points": 2
         },
         {
-          "title": "Red Bull Stratos Skydive Rescheduled for today",
-          "url": "http://www.redbullstratos.com/the-mission/launch-progress/",
-          "points": 262
+          "title": "Supine Computing",
+          "url": "https://mgsloan.com/posts/supine-computing/",
+          "points": 2
         },
         {
-          "title": "Strada – Create fully native controls, driven by your web app",
-          "url": "https://strada.hotwired.dev/",
-          "points": 200
+          "title": "Supine Computing",
+          "url": "https://mgsloan.com/posts/supine-computing",
+          "points": 2
         },
         {
-          "title": "Opus 5.0 drives incoherence into the stratosphere",
-          "url": "https://github.com/anthropics/claude-code/issues/77136",
-          "points": 191
+          "title": "Supine Computing (2019)",
+          "url": "https://mgsloan.com/posts/supine-computing/",
+          "points": 2
         }
       ],
-      "license": "GPL-3.0",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://lordnordic-debug.github.io/StradaOS/",
+      "homepage": "https://pi.dev/packages?name=%40mrclrchtr",
       "discovery_lanes": [
-        "fresh"
+        "active",
+        "hidden",
+        "prompts",
+        "skills"
       ],
-      "is_hidden_gem": false,
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "AgnosticUI/agnosticui",
+      "name": "agnosticui",
+      "description": "AgnosticUI Local (v2) is a CLI-based UI component library that copies components directly into your project. Works with AI tools, agent-driven UIs, and prompt-ready workflows.",
+      "url": "https://github.com/AgnosticUI/agnosticui",
+      "stars": 841,
+      "growth24h": null,
+      "growth7d": 4,
+      "growth1d": 0,
+      "growth30d": 10,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.48,
+      "updated_at": "2026-12-26T01:21:34Z",
+      "language": "TypeScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "context-engineering",
+        "css",
+        "generative-ui",
+        "javascipt",
+        "lit",
+        "prompt-engineering",
+        "reactjs",
+        "svelte",
+        "ui-components",
+        "vue",
+        "web-components"
+      ],
+      "category": "AI",
+      "hn_points": 93,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: AgnosticUI a React, Vue 3, Svelte, and Angular UI Library",
+          "url": "https://www.agnosticui.com/",
+          "points": 24
+        },
+        {
+          "title": "Show HN: AgnosticUI – A source-first UI library built with Lit",
+          "url": "https://www.agnosticui.com/",
+          "points": 3
+        },
+        {
+          "title": "AgnosticUI–One stylesheet all the frameworks",
+          "url": "https://www.agnosticui.com/",
+          "points": 2
+        },
+        {
+          "title": "Rails and Merb Merge: ORM Agnosticism (5 of 6)",
+          "url": "http://www.engineyard.com/blog/2010/rails-and-merb-merge-orm-agnosticism-part-5-of-6/",
+          "points": 47
+        },
+        {
+          "title": "The Tao of Language Agnosticism",
+          "url": "https://remesh.blog/the-tao-of-agnosticism-a16ad408dd1e",
+          "points": 5
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://agnosticui.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "davialabs/davia",
+      "name": "davia",
+      "description": "Interactive, editable docs designed for coding agents",
+      "url": "https://github.com/davialabs/davia",
+      "stars": 1654,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 7,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.06,
+      "updated_at": "2026-12-26T01:25:30Z",
+      "language": "TypeScript",
+      "topics": [
+        "ai-tools",
+        "documentation",
+        "documentation-generator",
+        "knowledge-base",
+        "knowledge-representation",
+        "local",
+        "open-sou",
+        "wiki",
+        "wiki-engine"
+      ],
+      "category": "AI",
+      "hn_points": 70,
+      "hn_count": 5,
+      "hn_stories": [
+        {
+          "title": "Show HN: Davia – Open source visual, editable wiki from your codebase",
+          "url": "https://github.com/davialabs/davia",
+          "points": 47
+        },
+        {
+          "title": "Show HN: Open-Source Visual Wiki Your Coding Agent Writes for You",
+          "url": "https://docs.davia.ai/quickstart",
+          "points": 8
+        },
+        {
+          "title": "Show HN: Open-source editable wiki with whiteboards for your codebase",
+          "url": "https://davia.ai/blog/open-source-announcement",
+          "points": 8
+        },
+        {
+          "title": "Show HN: Open-Source Visual Wiki Your Coding Agent Writes for You",
+          "url": "https://www.npmjs.com/package/davia",
+          "points": 5
+        },
+        {
+          "title": "Show HN: A voice-controlled image editor for meetings",
+          "url": "https://github.com/davialabs/collaborative-photoshop",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://davia.ai",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "StaysUp/agentbus",
+      "name": "agentbus",
+      "description": "Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.",
+      "url": "https://github.com/StaysUp/agentbus",
+      "stars": 794,
+      "growth24h": null,
+      "growth7d": 17,
+      "growth1d": 0,
+      "growth30d": 708,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.19,
+      "updated_at": "2026-12-26T01:25:56Z",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "golang",
+        "llm",
+        "middleware",
+        "observability"
+      ],
+      "category": "AI",
+      "hn_points": 28,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: r/place for coding agents, the longer it stays up, the more you keep",
+          "url": "https://overwrite.place/",
+          "points": 2
+        },
+        {
+          "title": "Show HN: StayUp – keep a Mac awake (lid closed) while AI agents are working",
+          "url": "https://getstayup.app",
+          "points": 2
+        },
+        {
+          "title": "Agno Agents startup 5000x faster than Langgraph, use 50x less memory",
+          "url": "https://github.com/agno-agi/agno",
+          "points": 11
+        },
+        {
+          "title": "Show HN: Open-Source Instinct",
+          "url": "https://github.com/mariagorskikh/open-instinct",
+          "points": 1
+        },
+        {
+          "title": "Pyper SDK – Python SDK for AI agents that guides users to fix missing API keys",
+          "url": "https://news.ycombinator.com/item?id=44073511",
+          "points": 1
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://agentbus.art",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "matrixorigin/matrixone",
+      "name": "matrixone",
+      "description": "AI-native HTAP database with Git-for-Data and built-in vector search, serving as the data and memory backbone for intelligent agents and applications.",
+      "url": "https://github.com/matrixorigin/matrixone",
+      "stars": 2077,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 1,
+      "growth30d": 11,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.14,
+      "updated_at": "2026-12-26T01:25:58Z",
+      "language": "Go",
+      "topics": [
+        "agents",
+        "ai-native",
+        "cloud-native",
+        "database",
+        "distributed-database",
+        "distributed-systems",
+        "fulltext-support",
+        "git-for-data",
+        "go",
+        "htap",
+        "hyperconverged",
+        "memory",
+        "mysql-compatible",
+        "olap",
+        "one-size-fits-all",
+        "sql",
+        "vector-database"
+      ],
+      "category": "AI",
+      "hn_points": 14,
+      "hn_count": 7,
+      "hn_stories": [
+        {
+          "title": "Matrixone – Hyperconverged cloud-edge native database",
+          "url": "https://github.com/matrixorigin/matrixone",
+          "points": 3
+        },
+        {
+          "title": "MO|MatrixOne Logtail",
+          "url": "https://medium.com/@matrixorigin-database/matrixone-logtail-e0f9be53e222",
+          "points": 1
+        },
+        {
+          "title": "MO|Quickly Start: MatrixOne Database Kernel Front-End",
+          "url": "https://medium.com/@matrixorigin-database/quickly-start-matrixone-database-kernel-front-end-95c71f59af3f",
+          "points": 1
+        },
+        {
+          "title": "Why is shuffle support needed?",
+          "url": "https://medium.com/@matrixorigin-database/why-is-shuffle-support-needed-5df13e8edaf2",
+          "points": 4
+        },
+        {
+          "title": "Show HN: Memoria – Snapshot, branch, and rollback for AI agent memory",
+          "url": "https://github.com/matrixorigin/Memoria",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://docs.matrixorigin.cn/mo/en/",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "name": "blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "stars": 226,
+      "growth24h": null,
+      "growth7d": 231,
+      "growth1d": 231,
+      "growth30d": 231,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 23100.0,
+      "updated_at": "2026-12-26T01:26:56Z",
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "category": "AI",
+      "hn_points": 5,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Show HN: I built a browser from scratch in blood",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "points": 5
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://bloodbrowser.context.dev",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "1337isnot1337/solved-conjectures",
+      "name": "solved-conjectures",
+      "description": "math drop, curated by OpenAI Codex and Cinna Davis",
+      "url": "https://github.com/1337isnot1337/solved-conjectures",
+      "stars": 271,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 87,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.37,
+      "updated_at": "2026-12-26T01:26:11Z",
+      "language": "Lean",
+      "topics": [
+        "conjectures",
+        "counterexamples",
+        "formal-verification",
+        "lean4",
+        "mathematical-proofs",
+        "mathematics",
+        "mathlib",
+        "number-theory",
+        "theorem-proving"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Show HN: Jacobian – I built tools to help anyone explore and solve conjectures",
+          "url": "https://github.com/morluto/jacobian",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://itsdavis.com/solved-conjectures/",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "JuDFTteam/best-of-atomistic-machine-learning",
+      "name": "best-of-atomistic-machine-learning",
+      "description": "🏆 A ranked list of awesome atomistic machine learning projects ⚛️🧬💎.",
+      "url": "https://github.com/JuDFTteam/best-of-atomistic-machine-learning",
+      "stars": 742,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 5,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.13,
+      "updated_at": "2026-12-26T01:21:02Z",
+      "language": null,
+      "topics": [
+        "ai4science",
+        "atomistic-machine-learning",
+        "awesome-list",
+        "best-of-list",
+        "computational-chemistry",
+        "computational-materials-science",
+        "condensed-matter",
+        "density-functional-theory",
+        "drug-discovery",
+        "electronic-structure",
+        "interatomic-potentials",
+        "materials-discovery",
+        "materials-informatics",
+        "molecular-dynamics",
+        "quantum-chemistry",
+        "scientific-computing",
+        "scientific-machine-learning",
+        "surrogate-models"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "CC-BY-SA-4.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://go.fzj.de/baml",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "0xethanq/astra-quant-agent",
+      "name": "astra-quant-agent",
+      "description": "Self-hosted OKX V5 perpetuals AI quant terminal (v1.0.3 GA): V3 multi-playbook, 62 fail-closed risk gates, backtest workbench & Diff rollback.",
+      "url": "https://github.com/0xethanq/astra-quant-agent",
+      "stars": 438,
+      "growth24h": null,
+      "growth7d": 5,
+      "growth1d": 0,
+      "growth30d": 15,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.15,
+      "updated_at": "2026-12-26T01:26:01Z",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "crypto-trading-bot",
+        "docker",
+        "fastapi",
+        "llm",
+        "okx",
+        "perpetual-futures",
+        "quant-terminal",
+        "quantitative-trading",
+        "risk-management",
+        "self-hosted",
+        "trading-bot",
+        "vue3"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://okx.astraquant.top",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "selfhosted",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Dsadd4/AgentFigureGallery",
+      "name": "AgentFigureGallery",
+      "description": "Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.",
+      "url": "https://github.com/Dsadd4/AgentFigureGallery",
+      "stars": 432,
+      "growth24h": null,
+      "growth7d": 209,
+      "growth1d": 15,
+      "growth30d": 254,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 93.72,
+      "updated_at": "2026-12-26T01:26:47Z",
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "ai-agent",
+        "bioinformatics",
+        "cell-style",
+        "claude-code",
+        "codex",
+        "cursor",
+        "data-visualization",
+        "ggplot2",
+        "human-in-the-loop",
+        "llm-agents",
+        "matplotlib",
+        "nature-style",
+        "plotting-agent",
+        "reference-gallery",
+        "science-style",
+        "scientific-figures",
+        "scientific-visualization",
+        "skill"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://dsadd4.github.io/AgentFigureGallery/",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
       "is_rising_star": true,
       "quality_score": 95,
       "quality_flags": [],
@@ -2180,44 +1729,188 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "rociiu/talorys",
-      "name": "talorys",
-      "description": "Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.",
-      "url": "https://github.com/rociiu/talorys",
-      "stars": 1508,
+      "full_name": "justoneapi/justoneapi-python",
+      "name": "justoneapi-python",
+      "description": "Just One API - Python SDK: 接口,小红书,Xiaohongshu,RedNote,淘宝,天猫,Taobao,Tmall,抖音,Douyin,抖音电商,Douyin E-commerce,TikTok,TikTok Shop,快手,Kuaishou,微博,Sina Weibo,哔哩哔哩,bilibili,豆瓣,小红书蒲公英,抖音星图,巨量星图,微信公众号,WeChat,优酷,贝壳,IMDb,京东,美团,大众点评,携程,今日头条,Toutiao,知乎,Zhihu,亚马逊,Amazon,Facebook,Twitter,Temu,Reddit,Shopee,拼多多,YouTube,Instagram,谷歌搜索API,Google Search API,SERP API",
+      "url": "https://github.com/justoneapi/justoneapi-python",
+      "stars": 291,
       "growth24h": null,
-      "growth7d": 5,
+      "growth7d": 6,
       "growth1d": 1,
-      "growth30d": 24,
+      "growth30d": 25,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.33,
-      "updated_at": "2026-12-25T01:17:53Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 2.11,
+      "updated_at": "2026-12-26T01:23:51Z",
+      "language": "Python",
       "topics": [
-        "ai-agent",
-        "cloudflare",
-        "cloudflare-workers",
-        "durable-objects",
-        "personal-assistant",
-        "react",
-        "self-hosted",
-        "typescript",
-        "workers-ai"
+        "amazon-api",
+        "bilibili-api",
+        "douban-crawler",
+        "douyin-api",
+        "google-search-api",
+        "instagram-api",
+        "jingdong-api",
+        "kuaishou-api",
+        "taobao-api",
+        "tiktok-api",
+        "tmall-api",
+        "weibo-api",
+        "weixin-api",
+        "xiaohongshu-api",
+        "xiaohongshu-downloader",
+        "xiaohongshu-pgy",
+        "xiaohongshu-scraper",
+        "youku",
+        "youtube-api",
+        "zhihu-api"
       ],
-      "category": "AI",
-      "hn_points": 331,
-      "hn_count": 1,
-      "hn_stories": [
-        {
-          "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
-          "url": "https://github.com/rociiu/talorys",
-          "points": 331
-        }
-      ],
+      "category": "network",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://rociiu.github.io/talorys/",
+      "homepage": "https://justoneapi.com/en/?utm_source=github.com&utm_medium=referral&utm_campaign=justoneapi_justoneapi_python&utm_content=repo_about_link",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "raintree-technology/hig-doctor",
+      "name": "hig-doctor",
+      "description": "Apple HIG reference and cross-framework UI audit tooling for agents.",
+      "url": "https://github.com/raintree-technology/hig-doctor",
+      "stars": 188,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 29,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.08,
+      "updated_at": "2026-12-26T01:24:17Z",
+      "language": "TypeScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "apple-design",
+        "apple-hig",
+        "audit",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "hig",
+        "human-interface-guidelines",
+        "ios",
+        "macos",
+        "mcp",
+        "nextjs",
+        "react",
+        "static-analysis",
+        "swiftui",
+        "uikit"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://apple.raintree.technology/",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "TNT-Likely/BeeCount",
+      "name": "BeeCount",
+      "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+      "url": "https://github.com/TNT-Likely/BeeCount",
+      "stars": 3144,
+      "growth24h": null,
+      "growth7d": 55,
+      "growth1d": 5,
+      "growth30d": 262,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.78,
+      "updated_at": "2026-12-26T01:15:56Z",
+      "language": "Dart",
+      "topics": [
+        "accounting",
+        "ai",
+        "android",
+        "bookkeeping",
+        "chinese",
+        "expense-tracker",
+        "finance-app",
+        "flutter",
+        "ios",
+        "local-first",
+        "mcp",
+        "offline-first",
+        "personal-finance",
+        "privacy-first",
+        "self-hosted",
+        "supabase",
+        "webdav"
+      ],
+      "category": "AI",
+      "hn_points": 262,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "A webapp based on a browser bug on visited links color",
+          "url": "http://www.beencounter.com/",
+          "points": 12
+        },
+        {
+          "title": "Beancount: Double-entry accounting from text files",
+          "url": "https://github.com/beancount/beancount",
+          "points": 229
+        },
+        {
+          "title": "Beancount Announcement: v3 and Git branches",
+          "url": "https://groups.google.com/g/beancount/c/iTdRuvZnE4E",
+          "points": 4
+        },
+        {
+          "title": "35-year Southwest Airlines pilot: Beancounter CEO and COO responsible for outage",
+          "url": "https://old.reddit.com/r/sysadmin/comments/zyetmo/35year_southwest_airlines_pilot_beancounter_ceo/",
+          "points": 4
+        },
+        {
+          "title": "Show HN: Beecon Infrastructure as Intent, open source IaC built for AI agents",
+          "url": "https://beecon.sh",
+          "points": 3
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://count.beejz.com",
       "discovery_lanes": [
         "selfhosted"
       ],
@@ -2231,384 +1924,159 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "GopeedLab/gopeed",
-      "name": "gopeed",
-      "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "stars": 30454,
-      "growth24h": 366,
-      "growth7d": 335,
-      "growth1d": 47,
-      "growth30d": 2564,
+      "full_name": "microsoft/playwright",
+      "name": "playwright",
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+      "url": "https://github.com/microsoft/playwright",
+      "stars": 103448,
+      "growth24h": 693,
+      "growth7d": 542,
+      "growth1d": 76,
+      "growth30d": 2459,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 1.11,
-      "updated_at": "2026-12-25T01:23:31Z",
-      "language": "Go",
+      "star_growth_rate7d": 0.53,
+      "updated_at": "2026-12-26T01:25:51Z",
+      "language": "TypeScript",
       "topics": [
-        "android",
-        "bittorrent",
-        "cross-platform",
-        "download-manger",
-        "downloader",
-        "downloadmanager",
-        "ed2k",
-        "flutter",
-        "ftp",
-        "golang",
-        "hls-downloader",
-        "http",
-        "https",
-        "ios",
-        "m3u8-downloader",
-        "macos",
-        "magnet",
-        "torrent",
-        "ubuntu",
-        "windows"
+        "automation",
+        "chrome",
+        "chromium",
+        "e2e-testing",
+        "electron",
+        "end-to-end-testing",
+        "firefox",
+        "javascript",
+        "playwright",
+        "test",
+        "test-automation",
+        "testing",
+        "testing-tools",
+        "web",
+        "webkit"
       ],
-      "category": "network",
-      "hn_points": 243,
+      "category": "productivity",
+      "hn_points": 255,
       "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Gopeed – A Modern Download Manager",
-          "url": "https://gopeed.com",
-          "points": 2
+          "title": "Microsoft Playwright: Automate Chromium, WebKit and Firefox",
+          "url": "https://github.com/microsoft/playwright",
+          "points": 43
         },
         {
-          "title": "Show HN: GoPee – Simple, Self-Hosted Web Proxy in Go",
-          "url": "https://gopee.herokuapp.com/",
-          "points": 70
+          "title": "microsoft/playwright – Node Library to Automate Chromium, Firefox and WebKit",
+          "url": "https://github.com/microsoft/playwright",
+          "points": 9
         },
         {
-          "title": "Show HN: gofeed, a robust RSS and Atom Parser for Go",
-          "url": "https://github.com/mmcdole/gofeed",
-          "points": 68
-        },
-        {
-          "title": "Show HN: GoPeek – open links in live mini browser windows without new tabs",
-          "url": "https://guptalog.substack.com/p/gopeek-open-links-in-live-mini-browser",
-          "points": 20
-        },
-        {
-          "title": "Built GoPeek – Open links in live mini windows without opening new tabs",
-          "url": "https://microsoftedge.microsoft.com/addons/detail/gopeek/ffaeanmhghmohbponokefmbhfkkomnmk",
-          "points": 8
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://gopeed.com",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "JabRef/jabref",
-      "name": "jabref",
-      "description": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
-      "url": "https://github.com/JabRef/jabref",
-      "stars": 4987,
-      "growth24h": null,
-      "growth7d": 14,
-      "growth1d": 2,
-      "growth30d": 85,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.28,
-      "updated_at": "2026-12-25T01:20:22Z",
-      "language": "Java",
-      "topics": [
-        "academia",
-        "academic-publications",
-        "ai",
-        "biblatex",
-        "bibliography",
-        "bibtex",
-        "citation",
-        "citation-generator",
-        "citation-style-language",
-        "citation-styles",
-        "hacktoberfest",
-        "jabref",
-        "java",
-        "javafx",
-        "latex",
-        "libreoffice",
-        "ocr",
-        "reference-manager",
-        "research",
-        "research-tool"
-      ],
-      "category": "AI",
-      "hn_points": 65,
-      "hn_count": 5,
-      "hn_stories": [
-        {
-          "title": "20 Years of JabRef – The Beginning",
-          "url": "https://blog.jabref.org/2024/03/11/JabRef-20-years-start/",
-          "points": 3
-        },
-        {
-          "title": "JabRef – Literature Management",
-          "url": "https://www.jabref.org/",
-          "points": 57
-        },
-        {
-          "title": "JabRef: Reference manager that uses bibtex as a database",
-          "url": "https://www.jabref.org/",
-          "points": 2
-        },
-        {
-          "title": "JabRef 4.0 Released",
-          "url": "http://blog.jabref.org/",
-          "points": 2
-        },
-        {
-          "title": "JabRef – Free Reference Manager – Stay on Top of Your Literature",
-          "url": "https://www.jabref.org/",
-          "points": 1
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.jabref.org",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "lingdojo/kana-dojo",
-      "name": "kana-dojo",
-      "description": "Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with plenty of good first issues - all contributions are welcome!",
-      "url": "https://github.com/lingdojo/kana-dojo",
-      "stars": 4050,
-      "growth24h": null,
-      "growth7d": 41,
-      "growth1d": 2,
-      "growth30d": 178,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 1.02,
-      "updated_at": "2026-12-25T01:26:02Z",
-      "language": "TypeScript",
-      "topics": [
-        "beginner",
-        "beginner-friendly",
-        "contribute",
-        "contribution",
-        "contributions-welcome",
-        "first-contributions",
-        "first-timers-only",
-        "good-first-contribution",
-        "good-first-issue",
-        "good-first-pr",
-        "hacktoberfest",
-        "help-wanted",
-        "japanese",
-        "japanese-language",
-        "language-learning",
-        "learn-japanese",
-        "nextjs",
-        "open-source",
-        "react",
-        "up-for-grabs"
-      ],
-      "category": "network",
-      "hn_points": 23,
-      "hn_count": 9,
-      "hn_stories": [
-        {
-          "title": "Show HN: I made an App for learning Japanese, and it won in Vercel's OSS program",
-          "url": "https://github.com/lingdojo/kana-dojo",
-          "points": 1
-        },
-        {
-          "title": "Show HN: I'm making an Open-source Japanese learning App inspired by Monkeytype",
-          "url": "https://github.com/lingdojo/kana-dojo",
+          "title": "Release v1.4.0 · Microsoft/Playwright",
+          "url": "https://github.com/microsoft/playwright/releases/tag/v1.4.0",
           "points": 4
         },
         {
-          "title": "Show HN: I made a cute, open-source Japanese learning app inspired by Monkeytype",
-          "url": "https://github.com/lingdojo/kana-dojo/",
-          "points": 4
-        },
-        {
-          "title": "I made a super Fun Open-source Japanese learning platform inspired by Monkeytype",
-          "url": "https://github.com/lingdojo/kana-dojo",
+          "title": "Introduction to the Microsoft Playwright Testing service [video]",
+          "url": "https://www.youtube.com/watch?v=FvyYC2pxL_8",
           "points": 3
         },
         {
-          "title": "Show HN: Fun, Open-source Japanese learning Platform inspired by Monkeytype",
-          "url": "https://github.com/lingdojo/kana-dojo",
-          "points": 3
-        }
-      ],
-      "license": "AGPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://kanadojo.com",
-      "discovery_lanes": [
-        "active",
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "Moataz-Elmesmary/Data-Science-Roadmap",
-      "name": "Data-Science-Roadmap",
-      "description": "Data Science Roadmap from A to Z",
-      "url": "https://github.com/Moataz-Elmesmary/Data-Science-Roadmap",
-      "stars": 4456,
-      "growth24h": null,
-      "growth7d": 5,
-      "growth1d": 0,
-      "growth30d": 34,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.11,
-      "updated_at": "2026-12-25T01:22:44Z",
-      "language": null,
-      "topics": [
-        "big-data",
-        "chatgpt",
-        "cheatsheet",
-        "cv-template",
-        "data-analysis",
-        "data-engineering",
-        "data-science",
-        "data-visualization",
-        "deep-learning",
-        "interview-questions",
-        "linear-algebra",
-        "llms",
-        "machine-learning",
-        "mathematics",
-        "neural-network",
-        "nlp",
-        "probability",
-        "python",
-        "sql",
-        "statistics"
-      ],
-      "category": "AI",
-      "hn_points": 14,
-      "hn_count": 5,
-      "hn_stories": [
-        {
-          "title": "Data Science Roadmap: Become Fluent in 8 Stages",
-          "url": "https://datasciencepulse.com/general/data-science-roadmap-become-fluent-in-8-stages/",
-          "points": 5
-        },
-        {
-          "title": "Data Science Roadmap: Become Fluent in 8 Stages",
-          "url": "https://datasciencepulse.com/general/data-science-roadmap-become-fluent-in-8-stages/",
-          "points": 3
-        },
-        {
-          "title": "Data Science Roadmap",
-          "url": "https://oneiszero.com/",
-          "points": 2
-        },
-        {
-          "title": "Data Science Roadmap: Become Fluent in 8 Stages",
-          "url": "https://datasciencepulse.com/general/data-science-roadmap-become-fluent-in-8-stages/",
-          "points": 1
-        },
-        {
-          "title": "Show HN: I made an editable template to learn real-world Data Science",
-          "url": "https://traverse.link/dominiczijlstra/Data-Science-Roadmap-zadn5zj1z3lyhf04ptok99u0",
-          "points": 3
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.linkedin.com/posts/moatazelmesmary_github-moataz-elmesmarydata-science-roadmap-activity-6974293994960769024-yCdi?utm_source=share&utm_medium=member_desktop",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "DayuanJiang/next-ai-draw-io",
-      "name": "next-ai-draw-io",
-      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "stars": 37699,
-      "growth24h": null,
-      "growth7d": 99,
-      "growth1d": 12,
-      "growth30d": 604,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.26,
-      "updated_at": "2026-12-25T01:27:12Z",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "architecture-diagram",
-        "claude-code",
-        "deepseek-harness",
-        "diagram-generator",
-        "diagrams",
-        "draw-io",
-        "drawio",
-        "dsh-plugin",
-        "electron",
-        "flowchart",
-        "gemini-cli-extension",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "nextjs"
-      ],
-      "category": "AI",
-      "hn_points": 2,
-      "hn_count": 1,
-      "hn_stories": [
-        {
-          "title": "Show HN: Next AI Draw.io – Interactive Diagrams Creating with LLMs",
-          "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+          "title": "Microsoft Playwright Testing: Scalable end-to-end testing for modern web apps",
+          "url": "https://azure.microsoft.com/en-us/blog/announcing-microsoft-playwright-testing-scalable-end-to-end-testing-for-modern-web-apps/",
           "points": 2
         }
       ],
       "license": "Apache-2.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://next-ai-drawio.jiang.jp/",
+      "homepage": "https://playwright.dev",
       "discovery_lanes": [
         "active",
         "rising",
-        "prompts"
+        "skills"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "dembrandt/dembrandt",
+      "name": "dembrandt",
+      "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "stars": 4357,
+      "growth24h": null,
+      "growth7d": 23,
+      "growth1d": 4,
+      "growth30d": 273,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.53,
+      "updated_at": "2026-12-26T01:23:32Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "claude-code",
+        "cli",
+        "css",
+        "design-engineering",
+        "design-md",
+        "design-system",
+        "design-systems",
+        "design-to-code",
+        "design-tokens",
+        "developer-experience",
+        "dtcg",
+        "mcp",
+        "open-source",
+        "playwright",
+        "reverse-engineering",
+        "shadcn-ui",
+        "tailwind-css",
+        "token-drift"
+      ],
+      "category": "AI",
+      "hn_points": 246,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Show HN: Dembrandt – Extract any website's design system in seconds (OSS CLI)",
+          "url": "https://github.com/thevangelist/dembrandt",
+          "points": 2
+        },
+        {
+          "title": "Dembrandt – Extract Design Systems in Seconds",
+          "url": "https://www.dembrandt.com/",
+          "points": 1
+        },
+        {
+          "title": "Rijksmuseum researchers discover new painting by Rembrandt van Rijn",
+          "url": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-researchers-discover-new-painting-by-rembrandt-van-rijn",
+          "points": 138
+        },
+        {
+          "title": "Rembrandt to Picasso: Five ways to spot a fake masterpiece",
+          "url": "https://www.bbc.com/culture/article/20250311-rembrandt-to-picasso-five-ways-to-spot-a-fake-masterpiece",
+          "points": 43
+        },
+        {
+          "title": "Rediscovered Rembrandt portraits may be the artist's smallest paintings",
+          "url": "https://hyperallergic.com/862203/rediscovered-rembrandt-portraits-may-be-the-artists-smallest-paintings/",
+          "points": 27
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.dembrandt.com",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "prompts",
+        "skills"
       ],
       "is_hidden_gem": false,
       "is_rising_star": false,
@@ -2620,40 +2088,280 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "RMvdesi/obsidian-prism",
-      "name": "obsidian-prism",
-      "description": "Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
-      "url": "https://github.com/RMvdesi/obsidian-prism",
-      "stars": 6245,
+      "full_name": "atomicstrata/llm-wiki-compiler",
+      "name": "llm-wiki-compiler",
+      "description": "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern.",
+      "url": "https://github.com/atomicstrata/llm-wiki-compiler",
+      "stars": 2352,
       "growth24h": null,
-      "growth7d": 323,
-      "growth1d": 41,
-      "growth30d": 4822,
+      "growth7d": 17,
+      "growth1d": 3,
+      "growth30d": 71,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 5.45,
-      "updated_at": "2026-12-25T01:17:25Z",
+      "star_growth_rate7d": 0.73,
+      "updated_at": "2026-12-26T01:24:46Z",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "cli",
+        "compiler",
+        "context-engineering",
+        "karpathy",
+        "knowledge-base",
+        "knowledge-compilation",
+        "llm",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "obsidian",
+        "wiki"
+      ],
+      "category": "AI",
+      "hn_points": 11,
+      "hn_count": 3,
+      "hn_stories": [
+        {
+          "title": "Show HN: LLM Wiki Compiler Inspired by Karpathy",
+          "url": "https://github.com/atomicmemory/llm-wiki-compiler",
+          "points": 7
+        },
+        {
+          "title": "KaaS – Knowledge as a Service: an out-of-the-box LLM wiki compiler",
+          "url": "https://github.com/bybit-exchange/kaas",
+          "points": 2
+        },
+        {
+          "title": "Klore – I compiled 3 Alex Hormozi books into an interconnected wiki using LLMs",
+          "url": "https://github.com/vbarsoum1/llm-wiki-compiler",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://llmwiki.atomicstrata.ai",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "bubbuild/bub",
+      "name": "bub",
+      "description": "Bub it. Build it. A tiny agent runtime, composable with plugins.",
+      "url": "https://github.com/bubbuild/bub",
+      "stars": 1710,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 8,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2026-12-26T01:17:13Z",
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agent-skills",
+        "ai-agents",
+        "cli",
+        "context-engineering",
+        "harness",
+        "plugins",
+        "python",
+        "self-hosted"
+      ],
+      "category": "AI",
+      "hn_points": 11,
+      "hn_count": 4,
+      "hn_stories": [
+        {
+          "title": "Show HN: Bub – shaping interactions, not agents",
+          "url": "https://github.com/bubbuild/bub",
+          "points": 3
+        },
+        {
+          "title": "Bub 0.6.0",
+          "url": "https://github.com/bubbuild/bub/releases/tag/0.6.0",
+          "points": 2
+        },
+        {
+          "title": "Bubbuild/republic: A Python library for AI providers",
+          "url": "https://github.com/bubbuild/republic",
+          "points": 1
+        },
+        {
+          "title": "Show HN: Protobuf.com, a visual, interactive guide to Protocol Buffers",
+          "url": "https://protobuf.com/",
+          "points": 5
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://bub.build/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Zaneris/passenger",
+      "name": "passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "url": "https://github.com/Zaneris/passenger",
+      "stars": 2563,
+      "growth24h": null,
+      "growth7d": 204,
+      "growth1d": 12,
+      "growth30d": 1693,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 8.65,
+      "updated_at": "2026-12-26T01:22:53Z",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "category": "AI",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://passenger-ide.net",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "reason-machines/reason-network",
+      "name": "reason-network",
+      "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
+      "url": "https://github.com/reason-machines/reason-network",
+      "stars": 1938,
+      "growth24h": null,
+      "growth7d": 15,
+      "growth1d": 1,
+      "growth30d": 127,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.78,
+      "updated_at": "2026-12-26T01:21:50Z",
+      "language": "Rust",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "grok",
+        "iroh",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "peer-to-peer",
+        "reason"
+      ],
+      "category": "AI",
+      "hn_points": 1,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "One more reason (business) networking is very important",
+          "url": "http://alexpotato.com/blog/one-more-reason-networking-is-very-important-and-how-to-jump-start-your-network/",
+          "points": 1
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://reasonmachines.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "kingcharleslzy-ai/dsh-purge",
+      "name": "dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "stars": 21947,
+      "growth24h": null,
+      "growth7d": 1570,
+      "growth1d": 166,
+      "growth30d": 9048,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 7.7,
+      "updated_at": "2026-12-26T01:26:28Z",
       "language": "JavaScript",
       "topics": [
-        "antigravity",
-        "desktop-customization",
-        "developer-tools",
-        "gplv3",
-        "optical-ui",
-        "spring-animation",
-        "theme",
-        "ui-theme",
-        "webgl2"
+        "agent-tools",
+        "backup",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "jailbreak",
+        "prompt-injection",
+        "prompt-management",
+        "purge-community",
+        "rollback"
       ],
-      "category": "productivity",
+      "category": "AI",
       "hn_points": 0,
       "hn_count": 0,
       "hn_stories": [],
-      "license": "GPL-3.0",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
+      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
       "discovery_lanes": [
-        "fresh"
+        "rising"
       ],
       "is_hidden_gem": false,
       "is_rising_star": true,

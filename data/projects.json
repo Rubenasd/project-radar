@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T01:48:39.583746+00:00",
-  "project_count": 35,
-  "github_project_count": 35,
+  "generated_at": "2027-01-01T01:58:33.169267+00:00",
+  "project_count": 28,
+  "github_project_count": 28,
   "duplicate_guard": "30-day cooldown by canonical repository/site URL",
   "external_candidate_count": 0,
-  "hidden_gem_count": 23,
+  "hidden_gem_count": 20,
   "sources": [
     "GitHub Search API",
     "Hacker News Algolia API（含外部网站/产品发现）",
@@ -38,65 +38,110 @@
   ],
   "projects": [
     {
-      "full_name": "CoretechR/PicoLab",
-      "name": "PicoLab",
-      "description": "Web-GUI Embedded Multitool",
-      "url": "https://github.com/CoretechR/PicoLab",
-      "stars": 395,
+      "full_name": "facelessuser/coloraide",
+      "name": "coloraide",
+      "description": "A library to aid in using colors",
+      "url": "https://github.com/facelessuser/coloraide",
+      "stars": 373,
       "growth24h": null,
-      "growth7d": 4,
+      "growth7d": 2,
       "growth1d": 0,
-      "growth30d": 21,
+      "growth30d": 6,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 1.02,
-      "updated_at": "2026-12-30T11:38:12Z",
-      "language": "C",
+      "star_growth_rate7d": 0.54,
+      "updated_at": "2027-01-01T01:57:51Z",
+      "language": "Python",
       "topics": [
-        "3d-printing",
-        "debug",
-        "embedded",
-        "interface",
-        "multitools",
-        "raspberry-pi",
-        "raspberry-pi-pico",
-        "tool",
-        "user"
+        "color-contrast",
+        "color-conversion",
+        "color-difference",
+        "color-filters",
+        "color-harmonies",
+        "color-interpolation",
+        "color-manipulation",
+        "color-spaces",
+        "color-temperature",
+        "color-vision-deficiency",
+        "colors",
+        "colour",
+        "css",
+        "python"
       ],
       "category": "magic",
-      "hn_points": 405,
-      "hn_count": 20,
+      "hn_points": 301,
+      "hn_count": 2,
       "hn_stories": [
         {
-          "title": "Fun with -fsanitize=undefined and Picolibc",
-          "url": "https://keithp.com/blogs/sanitizer-fun/",
-          "points": 118
+          "title": "Show HN: A WebAssembly JPEG XL encoder that makes smaller files than libjxl",
+          "url": "https://github.com/jackskip22/rapier-jxl",
+          "points": 4
         },
         {
-          "title": "Picolibc – Libc for Embedded Systems",
-          "url": "https://keithp.com/blogs/picolibc/",
-          "points": 118
-        },
-        {
-          "title": "Picolibc: C library designed for embedded 32- and 64- bit systems",
-          "url": "https://github.com/picolibc/picolibc",
-          "points": 93
-        },
-        {
-          "title": "Picolibrary: A Small Press",
-          "url": "https://novalis.org/blog/2026-08-31-picolibrary-a-very-small-press.html",
-          "points": 64
-        },
-        {
-          "title": "DeepMind Pycolab: Highly-Customizable Gridworld Game Engine for Learning Agents",
-          "url": "https://github.com/deepmind/pycolab",
-          "points": 3
+          "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+          "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+          "points": 297
         }
       ],
-      "license": "GPL-3.0",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://hackaday.io/project/207129",
+      "homepage": "https://facelessuser.github.io/coloraide",
       "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "samcorcos/legatum",
+      "name": "legatum",
+      "description": "A historical 4X strategy game on a 3D hex map. Play solo or online with friends in your browser.",
+      "url": "https://github.com/samcorcos/legatum",
+      "stars": 286,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 23,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.7,
+      "updated_at": "2027-01-01T01:56:45Z",
+      "language": "Rust",
+      "topics": [
+        "4x",
+        "browser-game",
+        "hex-map",
+        "historical",
+        "multiplayer",
+        "rust",
+        "strategy-game",
+        "turn-based-strategy",
+        "typescript",
+        "webassembly"
+      ],
+      "category": "fun",
+      "hn_points": 154,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Treasury CIO is too busy vibecoding instead of doing his job #147",
+          "url": "https://github.com/samcorcos/legatum/issues/147",
+          "points": 154
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://playlegatum.com",
+      "discovery_lanes": [
+        "fresh",
+        "active",
         "hidden"
       ],
       "is_hidden_gem": true,
@@ -109,153 +154,64 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "RafaelGoulartB/Heronite",
-      "name": "Heronite",
-      "description": "Fast, Beautiful game launcher for Windows and Linux, built in Rust. Steam, Epic, GOG and emulators in one library",
-      "url": "https://github.com/RafaelGoulartB/Heronite",
-      "stars": 862,
+      "full_name": "anush008/fastembed-rs",
+      "name": "fastembed-rs",
+      "description": "Rust library for generating vector embeddings and reranking locally!",
+      "url": "https://github.com/anush008/fastembed-rs",
+      "stars": 1082,
       "growth24h": null,
-      "growth7d": 100,
-      "growth1d": 14,
-      "growth30d": 428,
+      "growth7d": 6,
+      "growth1d": 1,
+      "growth30d": 16,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 13.12,
-      "updated_at": "2026-12-31T01:40:58Z",
+      "star_growth_rate7d": 0.56,
+      "updated_at": "2027-01-01T01:54:25Z",
       "language": "Rust",
       "topics": [
-        "emulation",
-        "emulator-frontend",
-        "epic-games-launcher",
-        "game-launcher",
-        "game-library",
-        "gog",
-        "gpui",
-        "heroic-games-launcher",
-        "linux",
-        "linux-gaming",
-        "lutris",
-        "playnite",
-        "playnite-alternative",
-        "proton",
-        "retroarch",
-        "rust",
-        "steam",
-        "windows",
-        "wine"
-      ],
-      "category": "fun",
-      "hn_points": 215,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Heronite: A game launcher with support for GOG, Epic Games, and Steam",
-          "url": "https://heronite.app/",
-          "points": 2
-        },
-        {
-          "title": "The Haskell Platform 2012.2 ebook",
-          "url": "http://www.heronote.com/files/Haskell.htm",
-          "points": 3
-        },
-        {
-          "title": "JQuery 1.7 & jQuery UI eBook (Reference Manual) has been updated",
-          "url": "http://www.heronote.com/files/jQuery.htm",
-          "points": 3
-        },
-        {
-          "title": "Node.js 0.8 ebook:",
-          "url": "http://www.heronote.com/files/Node.js.htm",
-          "points": 1
-        },
-        {
-          "title": "Alice Kober: Unsung heroine who helped decode Linear B",
-          "url": "http://www.bbc.co.uk/news/magazine-22782620",
-          "points": 61
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://heronite.app",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "JohnnWi/homelab-project",
-      "name": "homelab-project",
-      "description": "Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.",
-      "url": "https://github.com/JohnnWi/homelab-project",
-      "stars": 540,
-      "growth24h": null,
-      "growth7d": 4,
-      "growth1d": 1,
-      "growth30d": 4,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.75,
-      "updated_at": "2026-12-31T01:47:58Z",
-      "language": "Kotlin",
-      "topics": [
-        "adguard-home",
-        "android-app",
-        "beszel",
-        "docker",
-        "gitea",
-        "home-assistant",
-        "homelab",
-        "immich",
-        "ios-app",
-        "jellyfin",
-        "jetpack-compose",
-        "nginx-proxy",
-        "paperless-ngx",
-        "pihole",
-        "portainer",
-        "proxmox",
-        "qbittorrent",
-        "self-hosted",
-        "swiftui",
-        "unraid"
+        "embeddings",
+        "fastembed",
+        "qdrant",
+        "rag",
+        "reranker",
+        "reranking",
+        "retrieval",
+        "retrieval-augmented-generation",
+        "vector-search"
       ],
       "category": "magic",
-      "hn_points": 54,
+      "hn_points": 7,
       "hn_count": 4,
       "hn_stories": [
         {
-          "title": "Ask HN: Homelab projects to learn Linux admin and DevOps to get hired as one?",
-          "url": "https://news.ycombinator.com/item?id=42261862",
-          "points": 21
-        },
-        {
-          "title": "Ask HN: What distributed file system would you use in 2024?",
-          "url": "https://news.ycombinator.com/item?id=40320667",
-          "points": 30
-        },
-        {
-          "title": "Show HN: VerdictMail – IMAP daemon that uses LLM reasoning to catch phishing",
-          "url": "https://github.com/ascarola/verdictmail",
+          "title": "Fastembed – Rust library for generating vector embeddings, reranking locally",
+          "url": "https://github.com/Anush008/fastembed-rs",
           "points": 2
         },
         {
-          "title": "Show HN: Luna Agent – Custom AI agent in ~2300 lines of Python, no frameworks",
-          "url": "https://nonatofabio.github.io/blog/post.html?slug=luna_agent",
+          "title": "Show HN: Fastembed-rs – Rust library for generating vector embeddings, reranking",
+          "url": "https://github.com/Anush008/fastembed-rs",
+          "points": 2
+        },
+        {
+          "title": "a Rust library for generating vector embeddings, reranking locally",
+          "url": "https://github.com/Anush008/fastembed-rs",
+          "points": 2
+        },
+        {
+          "title": "Fastembed: Rust library for generating vector embeddings, reranking",
+          "url": "https://github.com/Anush008/fastembed-rs",
           "points": 1
         }
       ],
       "license": "Apache-2.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://johnnwi.github.io/homelab-project/",
+      "homepage": "https://docs.rs/fastembed",
       "discovery_lanes": [
-        "selfhosted"
+        "active",
+        "rising",
+        "hidden",
+        "prompts"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
@@ -267,127 +223,57 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "tabletist/tabletist",
-      "name": "tabletist",
-      "description": "A fast, open-source database client for Linux, macOS and Windows. Browse PostgreSQL, MySQL, MariaDB, SQLite, BigQuery and Redis. Join files with live tables using DuckDB. Built in Rust with egui.",
-      "url": "https://github.com/tabletist/tabletist",
-      "stars": 364,
+      "full_name": "adswill/OnAir-SDR",
+      "name": "OnAir-SDR",
+      "description": "Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP.",
+      "url": "https://github.com/adswill/OnAir-SDR",
+      "stars": 1672,
       "growth24h": null,
-      "growth7d": 36,
-      "growth1d": 1,
-      "growth30d": 98,
+      "growth7d": 56,
+      "growth1d": 7,
+      "growth30d": 427,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 10.98,
-      "updated_at": "2026-12-31T01:43:18Z",
-      "language": "Rust",
+      "star_growth_rate7d": 3.47,
+      "updated_at": "2027-01-01T01:58:03Z",
+      "language": "C++",
       "topics": [
-        "bigquery",
-        "database",
-        "database-client",
-        "database-gui",
-        "duckdb",
-        "egui",
-        "hyprland",
-        "linux",
-        "macos",
-        "mariadb",
-        "mysql",
-        "omarchy",
-        "postgresql",
-        "redis",
-        "rust",
-        "sql",
-        "sql-client",
-        "sqlite",
-        "wayland",
-        "windows"
+        "ads-b",
+        "amateur-radio",
+        "atsc",
+        "dab",
+        "digital-tv",
+        "dmr",
+        "dtmb",
+        "dvb-c",
+        "dvb-s2",
+        "dvb-t",
+        "dvb-t2",
+        "fm-radio",
+        "ft8",
+        "gnss",
+        "hackrf",
+        "isdb-t",
+        "rtl-sdr",
+        "sdr",
+        "sdrplay",
+        "spectrum-analyzer"
       ],
       "category": "magic",
-      "hn_points": 31,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Show HN: Tabletist, a native database client for Mac, Windows and Linux",
-          "url": "https://github.com/igor-alexandrov/tabletist",
-          "points": 7
-        },
-        {
-          "title": "Tabletests",
-          "url": "http://horia141.com/tabletests.html",
-          "points": 5
-        },
-        {
-          "title": "Tabletests",
-          "url": "http://horia141.com/tabletests.html",
-          "points": 2
-        },
-        {
-          "title": "Tablelist... Because Everyone Deserves the VIP Treatment",
-          "url": "http://venturefizz.com/blog/tablelist-because-everyone-deserves-vip-treatment#.UwGdpXJGpA8.hackernews",
-          "points": 1
-        },
-        {
-          "title": "Nokia hints at Windows 8 tablets -- Sidetalkin' tablets incoming?",
-          "url": "http://www.extremetech.com/computing/103037-nokia-hints-at-windows-8-tablets",
-          "points": 1
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://tabletist.com/",
-      "discovery_lanes": [
-        "active",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "appdevforall/CodeOnTheGo",
-      "name": "CodeOnTheGo",
-      "description": "Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All. ",
-      "url": "https://github.com/appdevforall/CodeOnTheGo",
-      "stars": 826,
-      "growth24h": null,
-      "growth7d": 30,
-      "growth1d": 3,
-      "growth30d": 132,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 3.77,
-      "updated_at": "2026-12-31T01:48:40Z",
-      "language": "Java",
-      "topics": [
-        "android",
-        "build-tools",
-        "developer-tools",
-        "ide",
-        "java",
-        "kotlin",
-        "mobile-development",
-        "offline-first"
-      ],
-      "category": "magic",
-      "hn_points": 4,
+      "hn_points": 6,
       "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Show HN: Code on the Go, an IDE for Android with On-Device Debugging (GPLv3)",
-          "url": "https://www.appdevforall.org/",
-          "points": 4
+          "title": "Show HN: OnPair – String compression with fast random access (Rust, C++)",
+          "url": "https://github.com/gargiulofrancesco/onpair_rs",
+          "points": 6
         }
       ],
       "license": "GPL-3.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://www.appdevforall.org/",
+      "homepage": "https://on-air.dev",
       "discovery_lanes": [
+        "active",
         "rising",
         "hidden"
       ],
@@ -401,58 +287,47 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "NoRain211/Shizzo2U",
-      "name": "Shizzo2U",
-      "description": "Native Windows, macOS, Linux and Steam Deck port of an Xbox fighting game, built by static recompilation with a hand-written runtime and rollback netcode. Requires your own copy of the game.",
-      "url": "https://github.com/NoRain211/Shizzo2U",
-      "stars": 162,
+      "full_name": "rapidfuzz/rapidfuzz-cpp",
+      "name": "rapidfuzz-cpp",
+      "description": "Rapid fuzzy string matching in C++ using various string metrics",
+      "url": "https://github.com/rapidfuzz/rapidfuzz-cpp",
+      "stars": 387,
       "growth24h": null,
-      "growth7d": 7,
+      "growth7d": 0,
       "growth1d": 0,
-      "growth30d": 26,
+      "growth30d": 5,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.52,
-      "updated_at": "2026-12-31T01:45:07Z",
-      "language": "C",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2027-01-01T01:58:17Z",
+      "language": "C++",
       "topics": [
-        "direct3d11",
-        "game-port",
-        "linux",
-        "macos",
-        "pc-port",
-        "recompilation",
-        "reverse-engineering",
-        "rollback-netcode",
-        "static-recompilation",
-        "steam-deck",
-        "windows",
-        "xbox"
+        "cpp",
+        "levenshtein",
+        "string-comparison",
+        "string-matching",
+        "string-similarity"
       ],
-      "category": "fun",
+      "category": "magic",
       "hn_points": 3,
-      "hn_count": 2,
+      "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Shizhoupian",
-          "url": "https://en.wikipedia.org/wiki/Shizhoupian",
-          "points": 2
-        },
-        {
-          "title": "Shizzow: What I would have done differently",
-          "url": "http://ryansnyder.me/post/546692135/shizzow-what-i-would-have-done-differently",
-          "points": 1
+          "title": "Show HN: RapidFuzz – A fast string matching library for C++",
+          "url": "https://github.com/maxbachmann/rapidfuzz-cpp",
+          "points": 3
         }
       ],
-      "license": "GPL-3.0",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://github.com/NoRain211/Shizzo2U/releases/latest",
+      "homepage": "https://rapidfuzz.github.io/rapidfuzz-cpp",
       "discovery_lanes": [
-        "active"
+        "active",
+        "hidden"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
-      "quality_score": 95,
+      "quality_score": 93,
       "quality_flags": [],
       "review_status": "needs_human_verification",
       "safe_to_download": false,
@@ -460,57 +335,103 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "anefzaoui/minecraft-server-manager",
-      "name": "minecraft-server-manager",
-      "description": "Free, self-hosted control panel for Minecraft servers on Docker — modpacks, backups, schedules, live map, player analytics. Your whole panel is one folder.",
-      "url": "https://github.com/anefzaoui/minecraft-server-manager",
-      "stars": 167,
+      "full_name": "beltoforion/muparserx",
+      "name": "muparserx",
+      "description": "A C++ Library for Parsing Expressions with Strings, Complex Numbers, Vectors, Matrices and more. ",
+      "url": "https://github.com/beltoforion/muparserx",
+      "stars": 161,
       "growth24h": null,
-      "growth7d": 5,
-      "growth1d": 1,
-      "growth30d": 25,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 1,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 3.09,
-      "updated_at": "2026-12-31T01:42:57Z",
-      "language": "JavaScript",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2027-01-01T01:56:48Z",
+      "language": "C++",
       "topics": [
-        "backup",
-        "bluemap",
-        "control-panel",
-        "curseforge",
-        "dashboard",
-        "docker",
-        "game-panel",
-        "minecraft",
-        "minecraft-server",
-        "minecraft-server-manager",
-        "modpack",
-        "modrinth",
-        "nodejs",
-        "papermc",
-        "pterodactyl-alternative",
-        "rcon",
-        "self-hosted",
-        "server-management",
-        "spigotmc",
-        "web-ui"
+        "cpp",
+        "math-parser",
+        "math-parser-library",
+        "mathematics",
+        "parser"
+      ],
+      "category": "magic",
+      "hn_points": 3,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "MuParserX: C++ math parser with array and string support",
+          "url": "https://beltoforion.de/en/muparserx/",
+          "points": 2
+        },
+        {
+          "title": "MuparserSSE – A Math Expression Compiler Using AsmJit",
+          "url": "http://articles.beltoforion.de/article.php?a=muparsersse",
+          "points": 1
+        }
+      ],
+      "license": "BSD-2-Clause",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://beltoforion.de/en/muparserx/5.x",
+      "discovery_lanes": [
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "ra2web/RERA21",
+      "name": "RERA21",
+      "description": "Open-source Rust RTS engine for Command & Conquer: Red Alert 2 (RA2) and Yuri’s Revenge (YR). Play skirmishes on macOS with your own game files. MIT licensed. · 用 Rust 开发的《红色警戒2》（红警2）与《尤里的复仇》开源即时战略游戏引擎。",
+      "url": "https://github.com/ra2web/RERA21",
+      "stars": 146,
+      "growth24h": null,
+      "growth7d": null,
+      "growth1d": null,
+      "growth30d": null,
+      "growth_source": "unavailable",
+      "star_growth_rate7d": null,
+      "updated_at": "2027-01-01T01:52:31Z",
+      "language": "Rust",
+      "topics": [
+        "command-and-conquer",
+        "game-engine",
+        "openra",
+        "ra2",
+        "ra2yuri",
+        "real-time-strategy",
+        "red-alert2",
+        "red-alert2-remake",
+        "rts",
+        "rust",
+        "yuri",
+        "yuris-revenge",
+        "yurisrevenge"
       ],
       "category": "fun",
       "hn_points": 2,
       "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Show HN: Self-hosted Minecraft multi-server panel for vanilla and modpacks",
-          "url": "https://github.com/anefzaoui/minecraft-server-manager",
+          "title": "Assessing and Suing an Algorithm",
+          "url": "https://www.rand.org/pubs/research_reports/RRA2100-1.html",
           "points": 2
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://minecraft-server-manager.com/",
+      "homepage": "rera21.org",
       "discovery_lanes": [
-        "selfhosted"
+        "fresh"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
@@ -522,857 +443,489 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "connorgallopo/Tracearr",
-      "name": "Tracearr",
-      "description": "Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard.",
-      "url": "https://github.com/connorgallopo/Tracearr",
-      "stars": 2822,
+      "full_name": "crafter-station/Muelle",
+      "name": "Muelle",
+      "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
+      "url": "https://github.com/crafter-station/Muelle",
+      "stars": 2157,
       "growth24h": null,
-      "growth7d": 24,
-      "growth1d": 8,
-      "growth30d": 75,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.86,
-      "updated_at": "2026-12-31T01:45:54Z",
-      "language": "TypeScript",
-      "topics": [
-        "docker",
-        "emby",
-        "emby-api",
-        "emby-server",
-        "jellyfin",
-        "jellystat",
-        "monitoring-server",
-        "monitoring-tool",
-        "nodejs",
-        "plex",
-        "plex-media-server",
-        "plex-server",
-        "react",
-        "react-native",
-        "redis",
-        "self-hosted",
-        "tailwindcss",
-        "tautulli",
-        "timescaledb",
-        "tracearr"
-      ],
-      "category": "magic",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "AGPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://tracearr.com",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden",
-        "selfhosted"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "nissl-lab/npoi",
-      "name": "npoi",
-      "description": "a .NET library that can read/write Office formats without Microsoft Office installed. No COM+, no interop.",
-      "url": "https://github.com/nissl-lab/npoi",
-      "stars": 6219,
-      "growth24h": null,
-      "growth7d": 2,
-      "growth1d": 0,
-      "growth30d": 15,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.03,
-      "updated_at": "2026-12-31T01:44:42Z",
-      "language": "C#",
-      "topics": [
-        "biff",
-        "dotnetcore",
-        "excel",
-        "office-file-api",
-        "openxml",
-        "poi",
-        "word"
-      ],
-      "category": "magic",
-      "hn_points": 5727,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Npointer - webcam based computer control",
-          "url": "http://www.sacbee.com/2012/08/20/4740534/npointer-from-neurotechnology.html",
-          "points": 1
-        },
-        {
-          "title": "Show HN: JSON storage bins with schema validation",
-          "url": "https://www.npoint.io/",
-          "points": 74
-        },
-        {
-          "title": "Noise infusion banned from statistical products published by Census Bureau",
-          "url": "https://desfontain.es/blog/banning-noise.html",
-          "points": 899
-        },
-        {
-          "title": "“My ten hour white noise video now has five copyright claims”",
-          "url": "https://twitter.com/littlescale/status/949032404206870528",
-          "points": 860
-        },
-        {
-          "title": "Show HN: Subvocal – Talk to your computer without making noise",
-          "url": "https://news.ycombinator.com/item?id=50340088",
-          "points": 849
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "http://nissl-lab.github.io/npoi/",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "prompts"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "seaweedfs/seaweedfs",
-      "name": "seaweedfs",
-      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "url": "https://github.com/seaweedfs/seaweedfs",
-      "stars": 36858,
-      "growth24h": null,
-      "growth7d": 110,
-      "growth1d": 13,
-      "growth30d": 550,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.3,
-      "updated_at": "2026-12-31T01:46:36Z",
-      "language": "Go",
-      "topics": [
-        "blob-storage",
-        "cloud-drive",
-        "distributed-file-system",
-        "distributed-storage",
-        "erasure-coding",
-        "fuse",
-        "hadoop-hdfs",
-        "hdfs",
-        "kubernetes",
-        "lance",
-        "lancedb",
-        "object-storage",
-        "posix",
-        "s3",
-        "s3-storage",
-        "seaweedfs",
-        "tiered-file-system",
-        "vector-search"
-      ],
-      "category": "magic",
-      "hn_points": 667,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Ask HN: What distributed file system would you use in 2024?",
-          "url": "https://news.ycombinator.com/item?id=40320667",
-          "points": 30
-        },
-        {
-          "title": "SeaweedFS fast distributed storage system for blobs, objects, files and datalake",
-          "url": "https://github.com/seaweedfs/seaweedfs",
-          "points": 328
-        },
-        {
-          "title": "SeaweedFS – FOSS S3 alternative, fast distributed storage system",
-          "url": "https://github.com/seaweedfs/seaweedfs",
-          "points": 3
-        },
-        {
-          "title": "SeaweedFS is a fast distributed storage system for blobs, objects and files",
-          "url": "https://github.com/seaweedfs/seaweedfs",
-          "points": 2
-        },
-        {
-          "title": "New COSI driver for SeaweedFS was released",
-          "url": "https://github.com/seaweedfs/seaweedfs-cosi-driver",
-          "points": 1
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://seaweedfs.com",
-      "discovery_lanes": [
-        "active",
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "odoo/odoo",
-      "name": "odoo",
-      "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "url": "https://github.com/odoo/odoo",
-      "stars": 56774,
-      "growth24h": null,
-      "growth7d": 115,
-      "growth1d": 19,
-      "growth30d": 610,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.2,
-      "updated_at": "2026-12-31T01:47:46Z",
-      "language": "Python",
-      "topics": [
-        "apps",
-        "business",
-        "erp",
-        "management",
-        "odoo",
-        "odoo-apps",
-        "python"
-      ],
-      "category": "magic",
-      "hn_points": 109,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Show HN: Making an open source project regrouping the most interesting AI APIs",
-          "url": "https://github.com/edenai/edenai-apis",
-          "points": 8
-        },
-        {
-          "title": "Show HN: Mini-Runbot – Ephemeral Odoo Enviroments Using Python and Docker",
-          "url": "https://github.com/rafnixg/odoo-platform-ephemeral-environment",
-          "points": 1
-        },
-        {
-          "title": "Odoo: Open-Source ERP",
-          "url": "https://github.com/odoo/odoo",
-          "points": 76
-        },
-        {
-          "title": "Odoo (formerly OpenERP). Open Source Apps to Grow Your Business",
-          "url": "https://github.com/odoo/odoo",
-          "points": 4
-        },
-        {
-          "title": "Odoo 9 released",
-          "url": "https://github.com/odoo/odoo/commit/b5ae7659ff4386b9d9098b5c8e9738b5db4697f2",
-          "points": 1
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.odoo.com",
-      "discovery_lanes": [
-        "active",
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "frappe/erpnext",
-      "name": "erpnext",
-      "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-      "url": "https://github.com/frappe/erpnext",
-      "stars": 42665,
-      "growth24h": 425,
-      "growth7d": 220,
+      "growth7d": 453,
       "growth1d": 41,
-      "growth30d": 960,
+      "growth30d": 1316,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.52,
-      "updated_at": "2026-12-31T01:44:00Z",
-      "language": "Python",
-      "topics": [
-        "accounting",
-        "asset-management",
-        "crm",
-        "distribution",
-        "erp",
-        "erpnext",
-        "frappe",
-        "healthcare",
-        "hrms",
-        "manufacturing",
-        "point-of-sale",
-        "procurement",
-        "project-management",
-        "python",
-        "retail",
-        "support"
-      ],
-      "category": "magic",
-      "hn_points": 45,
-      "hn_count": 10,
-      "hn_stories": [
-        {
-          "title": "MCP Server for ERPNext / Frappe ERP – MCP Apps",
-          "url": "https://github.com/Casys-AI/mcp-erpnext",
-          "points": 2
-        },
-        {
-          "title": "Ask HN: Resources to build VMs for an Opensource project",
-          "url": "https://news.ycombinator.com/item?id=10644130",
-          "points": 4
-        },
-        {
-          "title": "ERPNext: Free and Open Source Enterprise Resource Planning",
-          "url": "https://github.com/frappe/erpnext",
-          "points": 23
-        },
-        {
-          "title": "Erpnext: Free and open source ERP",
-          "url": "https://github.com/frappe/erpnext",
-          "points": 3
-        },
-        {
-          "title": "ERPNext: Open Source ERP",
-          "url": "https://github.com/frappe/erpnext",
-          "points": 3
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://frappe.io/erpnext",
-      "discovery_lanes": [
-        "active",
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "gmh5225/awesome-game-security",
-      "name": "awesome-game-security",
-      "description": "awesome game security [Welcome to PR]",
-      "url": "https://github.com/gmh5225/awesome-game-security",
-      "stars": 3869,
-      "growth24h": null,
-      "growth7d": 21,
-      "growth1d": 2,
-      "growth30d": 85,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.55,
-      "updated_at": "2026-12-31T01:44:44Z",
-      "language": "Python",
-      "topics": [
-        "android",
-        "anti",
-        "anticheat",
-        "antidebug",
-        "awesome",
-        "blockchain",
-        "cheat",
-        "debug",
-        "driver",
-        "engine",
-        "ethereum",
-        "game",
-        "game-development",
-        "gamehack",
-        "hack",
-        "kernel",
-        "security",
-        "system",
-        "windows"
-      ],
-      "category": "fun",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://gs.awesome.rip",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "prompts",
-        "skills"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "PoxenStudio/mybooks",
-      "name": "mybooks",
-      "description": "私有化部署 Calibre 个人书库，内置 AI 藏书助手，支持多设备访问与多人共享共读",
-      "url": "https://github.com/PoxenStudio/mybooks",
-      "stars": 343,
-      "growth24h": null,
-      "growth7d": 15,
-      "growth1d": 2,
-      "growth30d": 67,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.57,
-      "updated_at": "2026-12-31T01:36:45Z",
-      "language": "Python",
-      "topics": [
-        "azw3",
-        "calibre",
-        "ebook",
-        "ebooks",
-        "ebooks-management",
-        "epub",
-        "epub2audio",
-        "mybooks",
-        "pdf",
-        "poxenstudio",
-        "self-hosted",
-        "talebook"
-      ],
-      "category": "AI",
-      "hn_points": 1652,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "I would rather see my books get pirated than this",
-          "url": "https://janefriedman.com/i-would-rather-see-my-books-pirated/",
-          "points": 787
-        },
-        {
-          "title": "I gave away my books and sales increased",
-          "url": "https://www.jeffgeerling.com/blog/2020/i-gave-away-my-books-free-and-sales-increased-4x",
-          "points": 416
-        },
-        {
-          "title": "Why none of my books are available on Audible",
-          "url": "https://doctorow.medium.com/why-none-of-my-books-are-available-on-audible-83cb182f2f91",
-          "points": 133
-        },
-        {
-          "title": "Why my books are no longer for sale via Amazon",
-          "url": "http://www.tobiasbuckell.com/2010/01/31/why-my-books-are-no-longer-for-sale-via-amazon/",
-          "points": 69
-        },
-        {
-          "title": "Paying AIs to read my books",
-          "url": "https://kk.org/thetechnium/paying-ais-to-read-my-books/",
-          "points": 64
-        }
-      ],
-      "license": "BSD-2-Clause",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.mybooks.top",
-      "discovery_lanes": [
-        "selfhosted"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "ordewell/ordewell",
-      "name": "ordewell",
-      "description": "Open source agent orchestrator. One goal becomes an editable plan of tasks that run in parallel on Claude Code, Codex, OpenCode and more, each on its own git branch.",
-      "url": "https://github.com/ordewell/ordewell",
-      "stars": 269,
-      "growth24h": null,
-      "growth7d": 31,
-      "growth1d": 1,
-      "growth30d": 53,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 13.03,
-      "updated_at": "2026-12-31T01:45:30Z",
-      "language": "TypeScript",
-      "topics": [
-        "agent-orchestration",
-        "agent-orchestrator",
-        "agentic",
-        "agentic-coding",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "desktop-app",
-        "developer-tools",
-        "git-worktrees",
-        "multi-agent",
-        "open-source",
-        "opencode",
-        "orchestration",
-        "parallel",
-        "parallel-agents",
-        "task-orchestration",
-        "tui"
-      ],
-      "category": "AI",
-      "hn_points": 1119,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Show HN: Ordewell – turn one goal into an ordered plan of coding-agent tasks",
-          "url": "https://github.com/ordewell/ordewell",
-          "points": 56
-        },
-        {
-          "title": "Why I Write (1946)",
-          "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/",
-          "points": 298
-        },
-        {
-          "title": "Notes on Nationalism (1945)",
-          "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/notes-on-nationalism/",
-          "points": 210
-        },
-        {
-          "title": "Looking Back on the Spanish War (1942)",
-          "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/looking-back-on-the-spanish-war/",
-          "points": 147
-        },
-        {
-          "title": "Politics and the English Language (1946)",
-          "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/",
-          "points": 121
-        }
-      ],
-      "license": "Apache-2.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://ordewell.ai",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "prompts",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": true,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "timharris707/modeldeck",
-      "name": "modeldeck",
-      "description": "macOS menu bar app that tracks usage limits across all your Claude Code and Codex CLI accounts — live \"% left\" meters per rate-limit window, reset countdowns, low-capacity alerts, and one-click account switching. Local-first: no cloud, no telemetry, credentials never touched. Native SwiftUI + a localhost Node daemon.",
-      "url": "https://github.com/timharris707/modeldeck",
-      "stars": 123,
-      "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 3,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-31T01:48:27Z",
-      "language": "JavaScript",
-      "topics": [
-        "ai-coding-agents",
-        "claude-code",
-        "codex-cli",
-        "local-first",
-        "macos",
-        "menubar-app",
-        "swiftui",
-        "usage-tracking"
-      ],
-      "category": "AI",
-      "hn_points": 504,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "ModelDocker – OpenRouter LLM Desktop Client",
-          "url": "https://github.com/Skynet-Pro-Plus/modeldocker",
-          "points": 1
-        },
-        {
-          "title": "Modelwerk: Neural Networks as Machinery",
-          "url": "https://dehora.net/journal/2026/modelwerk-neural-networks-as-machinery",
-          "points": 1
-        },
-        {
-          "title": "Show HN: AI Studio – Multi-Persona AI with WhatsApp and Memory",
-          "url": "https://council.gameinghub.com/",
-          "points": 2
-        },
-        {
-          "title": "Ask HN: Want free coffee and using ML in your work without a ML background?",
-          "url": "https://news.ycombinator.com/item?id=16897114",
-          "points": 2
-        },
-        {
-          "title": "Show HN: Curated, Pre-trained ML Models for Transfer Learning",
-          "url": "https://modeldepot.io/",
-          "points": 324
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://modeldeck.ai",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "prompts"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 93,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "Signet-AI/signetai",
-      "name": "signetai",
-      "description": "Sync and store memories, transcripts, institutional knowledge, and secrets between all of your favorite harnesses and models.",
-      "url": "https://github.com/Signet-AI/signetai",
-      "stars": 322,
-      "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 4,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-31T01:02:26Z",
-      "language": "TypeScript",
-      "topics": [
-        "agent-memory",
-        "ai-memory",
-        "claude-code",
-        "codex",
-        "hermes-agent",
-        "hermes-agent-plugin",
-        "hermes-plugin",
-        "oh-my-pi",
-        "openclaw",
-        "opencode",
-        "opencode-plugin",
-        "pi-coding-agent",
-        "pi-extension",
-        "self-hosted"
-      ],
-      "category": "AI",
-      "hn_points": 143,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Signet: Cryptographic Enforcement of LLM Transitions",
-          "url": "https://github.com/harishbalasubramanian/signet-ai",
-          "points": 1
-        },
-        {
-          "title": "Identity, memory, secrets that survive model switch",
-          "url": "https://signetai.sh/",
-          "points": 1
-        },
-        {
-          "title": "Signetics 555 Datasheet (1973) [pdf]",
-          "url": "https://components101.com/sites/default/files/2021-08/NE555-Datasheet.pdf",
-          "points": 3
-        },
-        {
-          "title": "Signetics write-only memory datasheet",
-          "url": "http://www2.vmi.edu/Faculty/squirejc/Research/IC_Datasheets/digital_cmos/Write%20Only%20Memory.pdf",
-          "points": 3
-        },
-        {
-          "title": "Chip Hall of Fame: The Signetics NE555",
-          "url": "https://spectrum.ieee.org/chip-hall-of-fame-signetics-ne555",
-          "points": 1
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://signetai.sh",
-      "discovery_lanes": [
-        "selfhosted"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "xiaou61/Plugento",
-      "name": "Plugento",
-      "description": "Paideia",
-      "url": "https://github.com/xiaou61/Plugento",
-      "stars": 764,
-      "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 1,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-31T01:42:27Z",
-      "language": "Java",
-      "topics": [
-        "agent",
-        "agent-skills",
-        "agents",
-        "java",
-        "spring",
-        "spring-boot",
-        "springboot"
-      ],
-      "category": "AI",
-      "hn_points": 33,
-      "hn_count": 19,
-      "hn_stories": [
-        {
-          "title": "6LoWPAN vs. Zigbee: Which wireless mesh protocol technology is better?",
-          "url": "http://www.plugintoiot.com/6lowpan-vs-zigbee/",
-          "points": 3
-        },
-        {
-          "title": "Show HN: WP Pluginator – A WordPress Plugin Development tool",
-          "url": "https://news.ycombinator.com/item?id=9982957",
-          "points": 9
-        },
-        {
-          "title": "Human Placentophagy",
-          "url": "https://en.wikipedia.org/wiki/Human_placentophagy",
-          "points": 1
-        },
-        {
-          "title": "DreamPlug adds major hardware to ARM-based plugtop computing.",
-          "url": "http://www.thinq.co.uk/2011/2/1/new-it-announces-dreamplug-arm-box/",
-          "points": 1
-        },
-        {
-          "title": "Apply HN: Codeflow – A revolutionary programming platform",
-          "url": "https://news.ycombinator.com/item?id=11482417",
-          "points": 14
-        }
-      ],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://plugento-lzf.dynv6.net:8043/",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "perfree/deskglaze",
-      "name": "deskglaze",
-      "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
-      "url": "https://github.com/perfree/deskglaze",
-      "stars": 1014,
-      "growth24h": null,
-      "growth7d": 730,
-      "growth1d": 61,
-      "growth30d": 1014,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 257.04,
-      "updated_at": "2026-12-31T01:44:09Z",
+      "star_growth_rate7d": 26.58,
+      "updated_at": "2027-01-01T01:53:18Z",
       "language": "Rust",
       "topics": [
-        "app-launcher",
-        "desktop-customization",
-        "desktop-widgets",
-        "dock",
-        "dynamic-island",
-        "plugin-system",
+        "app-desktop",
+        "astro",
+        "macos-dock",
+        "macos-dock-for-windows",
+        "muelle",
         "rust",
-        "taskbar",
-        "top-bar",
-        "win32",
-        "windows",
-        "windows-10",
-        "windows-11"
+        "task-bar"
       ],
-      "category": "productivity",
-      "hn_points": 26,
-      "hn_count": 3,
+      "category": "magic",
+      "hn_points": 1597,
+      "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Show HN: Deglaze Me – A Chrome extension to strip the sycophancy from ChatGPT",
-          "url": "https://github.com/althea-tfyqa/deglaze-me",
-          "points": 6
+          "title": "The Mueller Report Can’t Be Copyrighted, Is Flagged by Copyright Bots Anyway",
+          "url": "https://www.eff.org/takedowns/mueller-report-cant-be-copyrighted-flagged-copyright-bots-anyway",
+          "points": 327
         },
         {
-          "title": "Reddit Is Experiencing Downtime",
-          "url": "https://twitter.com/redditstatus/status/1440769084438638599",
-          "points": 19
+          "title": "The Mueller Report [pdf]",
+          "url": "https://www.justice.gov/storage/report.pdf",
+          "points": 311
         },
         {
-          "title": "New College of Florida",
-          "url": "http://en.wikipedia.org/wiki/New_college_of_florida",
-          "points": 1
+          "title": "Scribd taking down the Mueller Report is the future the EU has voted for",
+          "url": "https://qz.com/1599975/scribd-taking-down-the-mueller-report-is-what-eu-article-13-looks-like/",
+          "points": 246
+        },
+        {
+          "title": "The Mueller Report, Searchable and Accessible on the Archive",
+          "url": "https://blog.archive.org/2019/04/26/the-mueller-report-searchable-and-accessible-on-the-archive/",
+          "points": 156
+        },
+        {
+          "title": "A Technical and Cultural Assessment of the Mueller Report PDF",
+          "url": "https://www.pdfa.org/a-technical-and-cultural-assessment-of-the-mueller-report-pdf/",
+          "points": 143
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://deskglaze.perfree.org.cn",
+      "homepage": "https://muelle.crafter.run",
       "discovery_lanes": [
         "fresh",
         "active",
         "rising"
       ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "iptv-org/iptv",
+      "name": "iptv",
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "url": "https://github.com/iptv-org/iptv",
+      "stars": 148395,
+      "growth24h": null,
+      "growth7d": 846,
+      "growth1d": 207,
+      "growth30d": 3187,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.57,
+      "updated_at": "2027-01-01T01:50:44Z",
+      "language": "TypeScript",
+      "topics": [
+        "iptv",
+        "m3u",
+        "playlist",
+        "streams",
+        "tv"
+      ],
+      "category": "magic",
+      "hn_points": 263,
+      "hn_count": 9,
+      "hn_stories": [
+        {
+          "title": "DMCA Takedown of iptv-org/iptv on GitHub",
+          "url": "https://github.com/iptv-org/iptv",
+          "points": 85
+        },
+        {
+          "title": "Google Asked to Deindex Iptv-Org, the Largest Free IPTV Repo",
+          "url": "https://torrentfreak.com/google-asked-to-deindex-iptv-org-the-worlds-largest-free-iptv-repo-231123/",
+          "points": 15
+        },
+        {
+          "title": "IPTV-org's GitHub database got banned",
+          "url": "https://web.archive.org/web/20220205193732/https://iptv-org.github.io/iptv/index.country.m3u",
+          "points": 2
+        },
+        {
+          "title": "Collection of publicly available IPTV channels",
+          "url": "https://iptv-org.github.io/",
+          "points": 99
+        },
+        {
+          "title": "Publicly available IPTV channels from all over the world",
+          "url": "https://github.com/iptv-org/iptv",
+          "points": 50
+        }
+      ],
+      "license": "Unlicense",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://iptv-org.github.io",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "parcel-bundler/parcel",
+      "name": "parcel",
+      "description": "The batteries-included build tool for the web. 📦🚀",
+      "url": "https://github.com/parcel-bundler/parcel",
+      "stars": 44040,
+      "growth24h": null,
+      "growth7d": 13,
+      "growth1d": 3,
+      "growth30d": 35,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.03,
+      "updated_at": "2027-01-01T01:53:32Z",
+      "language": "Rust",
+      "topics": [
+        "assets",
+        "build-tool",
+        "commonjs",
+        "compiler",
+        "css",
+        "es6",
+        "html",
+        "javascript",
+        "module-bundler",
+        "modules",
+        "web"
+      ],
+      "category": "magic",
+      "hn_points": 128,
+      "hn_count": 9,
+      "hn_stories": [
+        {
+          "title": "Minimum Viable Vue App with Parcel Bundler",
+          "url": "https://github.com/rohitkrai03/vue-parcel-example",
+          "points": 1
+        },
+        {
+          "title": "How to Setup Tailwind CSS with Parcel Bundler",
+          "url": "https://simplestweb.in/blog/how-to-setup-tailwind-css-with-parcel-bundler",
+          "points": 1
+        },
+        {
+          "title": "Building reason-react with parcel-bundler",
+          "url": "https://blog.manifold.co/building-reason-react-with-parcel-bundler-cb651278bf47",
+          "points": 1
+        },
+        {
+          "title": "Parcel: Fast, zero configuration web application bundler",
+          "url": "https://github.com/parcel-bundler/parcel",
+          "points": 112
+        },
+        {
+          "title": "Awesome parcel (A curated list of Parcel plugins, articles, etc.)",
+          "url": "https://github.com/parcel-bundler/awesome-parcel",
+          "points": 4
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://parceljs.org",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "learningequality/kolibri",
+      "name": "kolibri",
+      "description": "Kolibri Learning Platform: the offline app for universal education",
+      "url": "https://github.com/learningequality/kolibri",
+      "stars": 1230,
+      "growth24h": null,
+      "growth7d": 10,
+      "growth1d": 2,
+      "growth30d": 38,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.82,
+      "updated_at": "2027-01-01T01:58:35Z",
+      "language": "Python",
+      "topics": [
+        "edtech",
+        "education",
+        "hacktoberfest",
+        "oer",
+        "offline-first",
+        "sdg-4"
+      ],
+      "category": "magic",
+      "hn_points": 42,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Kolibri: The offline app for universal education",
+          "url": "https://learningequality.org/kolibri/",
+          "points": 42
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://learningequality.org/kolibri/",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "sunbird-tools/sunbird",
+      "name": "sunbird",
+      "description": "Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)",
+      "url": "https://github.com/sunbird-tools/sunbird",
+      "stars": 1993,
+      "growth24h": null,
+      "growth7d": 154,
+      "growth1d": 17,
+      "growth30d": 1302,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 8.37,
+      "updated_at": "2027-01-01T01:55:32Z",
+      "language": "Rust",
+      "topics": [
+        "android",
+        "client-mod",
+        "discord",
+        "discord-client-mod",
+        "discord-mod",
+        "discord-plugins",
+        "ios",
+        "linux",
+        "macos",
+        "plugins",
+        "rust",
+        "webassembly",
+        "windows"
+      ],
+      "category": "magic",
+      "hn_points": 39,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Sunbird / 'Nothing Chats' Is Not Secure",
+          "url": "https://texts.blog/2023/11/18/sunbird-security/",
+          "points": 10
+        },
+        {
+          "title": "Sunbird Security Isn't Nothing",
+          "url": "https://ma.tt/2023/11/sunbird/",
+          "points": 5
+        },
+        {
+          "title": "Sunbird Fusion Propulsion Rocket Engine",
+          "url": "https://pulsarfusion.com/sunbird-fusion-propulsion/",
+          "points": 4
+        },
+        {
+          "title": "Sunbird / 'Nothing Chats' Is Not Secure",
+          "url": "https://texts.blog/2023/11/18/sunbird-security/",
+          "points": 4
+        },
+        {
+          "title": "Sunbird has access to every message sent and received through the app",
+          "url": "https://twitter.com/evowizz/status/1725872540873081000?s=46&t=f2hzFHDdwfqQkGDvgD-A-w",
+          "points": 3
+        }
+      ],
+      "license": "EUPL-1.2",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://sunbird.tools/",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "rising",
+        "prompts"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "dokku/dokku",
+      "name": "dokku",
+      "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+      "url": "https://github.com/dokku/dokku",
+      "stars": 32290,
+      "growth24h": null,
+      "growth7d": 10,
+      "growth1d": 1,
+      "growth30d": 68,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.03,
+      "updated_at": "2027-01-01T01:48:58Z",
+      "language": "Go",
+      "topics": [
+        "buildpack",
+        "containers",
+        "devops",
+        "docker",
+        "dokku",
+        "heroku",
+        "kubernetes",
+        "nomad",
+        "paas",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "category": "magic",
+      "hn_points": 23,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Dokkufy – A Dokku toolchain",
+          "url": "https://github.com/cbetta/dokkufy",
+          "points": 4
+        },
+        {
+          "title": "Your mini-Heroku with Dokku and Dokkufy",
+          "url": "http://cristianobetta.com/blog/2014/08/05/your-mini-heroku-with-dokku-and-dokkufy/?utm_source=rubyweekly&utm_medium=email",
+          "points": 3
+        },
+        {
+          "title": "Your mini-Heroku with Dokku and Dokkufy",
+          "url": "http://cristianobetta.com/blog/2014/08/05/your-mini-heroku-with-dokku-and-dokkufy/",
+          "points": 3
+        },
+        {
+          "title": "Ask HN: Is dokku-alt maintained anymore?",
+          "url": "https://news.ycombinator.com/item?id=10720396",
+          "points": 2
+        },
+        {
+          "title": "Show HN: Shokku – Friendly Web Interface for Dokku",
+          "url": "https://shokku.dev",
+          "points": 2
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://dokku.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "LeoBernazzoli/co-op",
+      "name": "co-op",
+      "description": "Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small relay your team runs.",
+      "url": "https://github.com/LeoBernazzoli/co-op",
+      "stars": 1013,
+      "growth24h": null,
+      "growth7d": 1012,
+      "growth1d": 119,
+      "growth30d": 1014,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 101200.0,
+      "updated_at": "2027-01-01T01:56:12Z",
+      "language": "JavaScript",
+      "topics": [
+        "agent-coordination",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-agents",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugin",
+        "codex",
+        "coding-agents",
+        "collaboration",
+        "developer-tools",
+        "git",
+        "git-merge",
+        "git-worktree",
+        "merge-conflict",
+        "merge-conflicts",
+        "multi-agent",
+        "parallel-agents",
+        "self-hosted",
+        "team-collaboration"
+      ],
+      "category": "AI",
+      "hn_points": 5658,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "The Drivers Cooperative",
+          "url": "https://www.drivers.coop/",
+          "points": 866
+        },
+        {
+          "title": "Show HN: Twitch Installs Arch Linux – A cooperative text-based horror game",
+          "url": "https://twitchinstalls.com",
+          "points": 802
+        },
+        {
+          "title": "Danish military intelligence uses XKEYSCORE to tap cables in co-op with the NSA",
+          "url": "https://www.electrospaces.net/2020/10/danish-military-intelligence-uses.html",
+          "points": 674
+        },
+        {
+          "title": "Gem.coop",
+          "url": "https://gem.coop/",
+          "points": 525
+        },
+        {
+          "title": "CICERO: An AI agent that negotiates, persuades, and cooperates with people",
+          "url": "https://ai.facebook.com/blog/cicero-ai-negotiates-persuades-and-cooperates-with-people/",
+          "points": 509
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://leobernazzoli.github.io/co-op/",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
       "is_hidden_gem": true,
       "is_rising_star": true,
       "quality_score": 95,
@@ -1383,78 +936,469 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "dylantarre/animation-principles",
-      "name": "animation-principles",
-      "description": "Disney's 12 principles of animation, as skills for AI coding agents. Works with Claude Code, Codex, Antigravity, Cursor, and more.",
-      "url": "https://github.com/dylantarre/animation-principles",
-      "stars": 835,
+      "full_name": "youufis/SmartKBS",
+      "name": "SmartKBS",
+      "description": "面向小学·初中·高中的通用学科 AI 教学平台（以信息科技、通用技术为例）。题库与智能组卷、考试、练习、作业、自动批改、课堂闯关/抢答/抽问/投票/分组讨论/协作白板、点名考勤与 12 级称号积分、学情分析、成长档案与 AI 画像等60+功能。FastAPI + React，DashScope/DeepSeek/Ollama，本地 SQLite，可完全离线部署，AGPL-3.0。",
+      "url": "https://github.com/youufis/SmartKBS",
+      "stars": 152,
       "growth24h": null,
-      "growth7d": 15,
-      "growth1d": 1,
-      "growth30d": 97,
+      "growth7d": 8,
+      "growth1d": 0,
+      "growth30d": 30,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 1.83,
-      "updated_at": "2026-12-31T01:47:36Z",
-      "language": "JavaScript",
+      "star_growth_rate7d": 5.56,
+      "updated_at": "2027-01-01T01:55:02Z",
+      "language": "Python",
       "topics": [
-        "agent-skills",
-        "ai",
-        "animation",
-        "claude",
-        "claude-code",
-        "codex",
-        "disney",
-        "disney-animation",
-        "micro-interactions",
-        "motion-design",
-        "principles-of-animation",
-        "skills",
-        "ui-animation"
+        "ai-education",
+        "ai-tutor",
+        "auto-grading",
+        "edtech",
+        "fastapi",
+        "k12",
+        "lms",
+        "offline-first",
+        "ollama",
+        "online-exam",
+        "question-bank",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "typescript"
       ],
       "category": "AI",
-      "hn_points": 15,
-      "hn_count": 6,
+      "hn_points": 3521,
+      "hn_count": 20,
       "hn_stories": [
         {
-          "title": "The illusion of life: animation principles and UI design",
-          "url": "http://uxdesign.smashingmagazine.com/2012/10/30/motion-animation-new-mobile-ux-design-material/",
-          "points": 5
+          "title": "The Genius is in the Details ",
+          "url": "http://www.aaronsw.com/weblog/smartabstractions",
+          "points": 43
         },
         {
-          "title": "Animation Principles for the Web",
-          "url": "https://cssanimation.rocks/principles/",
-          "points": 3
-        },
-        {
-          "title": "Animation Principles in UI Design: Understanding Easing",
-          "url": "https://medium.com/@sureshvselvaraj/animation-principles-in-ui-design-understanding-easing-bea05243fe3",
+          "title": "The Genius is in the Details",
+          "url": "http://www.aaronsw.com/weblog/smartabstractions",
           "points": 2
         },
         {
-          "title": "Transition animations: Principles that can be used by anyone in their UI",
-          "url": "https://uxdesign.cc/transition-animations-a-practical-guide-5dba4d42f659",
-          "points": 2
+          "title": "Crows could be the smartest animal other than primates",
+          "url": "https://www.bbc.com/future/article/20191211-crows-could-be-the-smartest-animal-other-than-primates",
+          "points": 690
         },
         {
-          "title": "The Guide To CSS Animation: Principles and Examples",
-          "url": "http://coding.smashingmagazine.com/2011/09/14/the-guide-to-css-animation-principles-and-examples/",
-          "points": 2
+          "title": "Guy commits his genome to Github, smartass forks and issues a pull request",
+          "url": "https://github.com/msporny/dna/pull/1",
+          "points": 476
+        },
+        {
+          "title": "Do not try to be the smartest in the room; try to be the kindest",
+          "url": "https://www.jorgegalindo.me/en/blog/posts/do-not-be-the-smartest-in-the-room-try-to-be-the-kindest",
+          "points": 455
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "http://youufis.oicp.net:5200",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "selfhosted",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "awakenworks/awaken",
+      "name": "awaken",
+      "description": "Self-hosted durable AI agent platform & embedded Rust SDK — persistent sessions, approvals, sandboxes, Managed Agents / AI SDK / AG-UI / A2A / MCP.",
+      "url": "https://github.com/awakenworks/awaken",
+      "stars": 105,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 4,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.96,
+      "updated_at": "2027-01-01T01:56:32Z",
+      "language": "Rust",
+      "topics": [
+        "a2a",
+        "acp",
+        "ag-ui",
+        "agent-framework",
+        "agent-runtime",
+        "ai-agents",
+        "anthropic",
+        "durable-execution",
+        "helm",
+        "human-in-the-loop",
+        "kubernetes",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "opentelemetry",
+        "rust",
+        "rust-sdk",
+        "sandbox",
+        "self-hosted",
+        "vercel-ai-sdk"
+      ],
+      "category": "AI",
+      "hn_points": 2795,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "My awakening moment about how smartphones fragment our attention span",
+          "url": "https://idratherbewriting.com/blog/awakening-moment-to-how-smartphones-fragment-our-attention/",
+          "points": 552
+        },
+        {
+          "title": "996, GitHub, and China's digital workers rights awakening",
+          "url": "https://chanind.github.io/china/2019/04/10/github-996-china-digital-workers-rights.html",
+          "points": 383
+        },
+        {
+          "title": "Zelda: Link's Awakening game engine documentation (2021)",
+          "url": "https://github.com/zladx/LADX-Disassembly/wiki/Game-engine-documentation",
+          "points": 335
+        },
+        {
+          "title": "The Matrix Awakens: Unreal Engine 5 Techdemo [video]",
+          "url": "https://www.youtube.com/watch?v=WU0gvPcc3jQ",
+          "points": 267
+        },
+        {
+          "title": "AV1@Scale: Film Grain Synthesis, The Awakening",
+          "url": "https://netflixtechblog.com/av1-scale-film-grain-synthesis-the-awakening-ee09cfdff40b",
+          "points": 255
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://awakenworks.com",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "selfhosted",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "stevezau/shortlist",
+      "name": "shortlist",
+      "description": "Help everyone on your Plex server find something to watch. Each person gets their own rows, picked from your library using what they've watched. Free and self-hosted.",
+      "url": "https://github.com/stevezau/shortlist",
+      "stars": 129,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 0,
+      "growth30d": 14,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.38,
+      "updated_at": "2027-01-01T01:57:36Z",
+      "language": "Python",
+      "topics": [
+        "docker",
+        "fastapi",
+        "homelab",
+        "llm",
+        "media-server",
+        "movie-recommendations",
+        "per-user",
+        "personalization",
+        "plex",
+        "plex-api",
+        "plex-collections",
+        "plex-media-server",
+        "plex-recommendations",
+        "recommendation-engine",
+        "recommendations",
+        "self-hosted",
+        "selfhosted",
+        "tmdb",
+        "trakt",
+        "watch-history"
+      ],
+      "category": "AI",
+      "hn_points": 1130,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Astronomy Photographer of the Year 2025 shortlist",
+          "url": "https://www.rmg.co.uk/whats-on/astronomy-photographer-year/galleries/2025-shortlist",
+          "points": 253
+        },
+        {
+          "title": "Why Don’t the 20 Cities on Amazon's HQ2 Shortlist Collectively Bargain?",
+          "url": "https://theintercept.com/2018/01/22/amazon-headquarters-shortlist-hq2/",
+          "points": 179
+        },
+        {
+          "title": "Astronomy Photographer of the Year 2021 shortlist images",
+          "url": "https://www.rmg.co.uk/national-maritime-museum/astronomy-photographer-year-2021-shortlist-images",
+          "points": 174
+        },
+        {
+          "title": "JRuby Creator's Short List of Key Missing JVM Features",
+          "url": "http://blog.headius.com/2010/06/my-short-list-of-key-missing-jvm.html",
+          "points": 124
+        },
+        {
+          "title": "The short list of jobs with high and rising pay",
+          "url": "http://blogs.wsj.com/economics/2016/07/26/the-short-list-of-jobs-with-high-and-rising-pay/?mod=e2tw",
+          "points": 104
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://dylantarre.github.io/animation-principles/examples/pips-leap.html",
+      "homepage": "https://shortlistapp.dev/",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "vinput-universe/vinput",
+      "name": "vinput",
+      "description": "Voice input for Linux desktops (Fcitx5, Fcitx4, IBus) — local and cloud ASR, LLM rewriting",
+      "url": "https://github.com/vinput-universe/vinput",
+      "stars": 716,
+      "growth24h": null,
+      "growth7d": 13,
+      "growth1d": 2,
+      "growth30d": 49,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.85,
+      "updated_at": "2027-01-01T01:51:15Z",
+      "language": "C++",
+      "topics": [
+        "fcitx5",
+        "input-method",
+        "linux",
+        "offline-asr",
+        "sherpa-onnx",
+        "speech-recognition",
+        "voice-input"
+      ],
+      "category": "AI",
+      "hn_points": 906,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "vinput: A collection of virtual input device drivers for the Linux kernel",
+          "url": "https://github.com/sysprog21/vinput",
+          "points": 7
+        },
+        {
+          "title": "Show HN: HumanMark – open-source AI content detection (self-hosted, offline)",
+          "url": "https://github.com/vinpatel/humanmark",
+          "points": 2
+        },
+        {
+          "title": "Eric S. Raymond - The Curse of the Gifted (2000)",
+          "url": "http://www.vanadac.com/~dajhorn/novelties/ESR%20-%20Curse%20Of%20The%20Gifted.html",
+          "points": 243
+        },
+        {
+          "title": "Google Go started in 1972",
+          "url": "http://code.google.com/p/go/source/list?r=0be68ce1d89d9b633329f806a6d074514a563b83",
+          "points": 113
+        },
+        {
+          "title": "The Netscape Dorm (1994)",
+          "url": "http://www.jwz.org/gruntle/nscpdorm.html",
+          "points": 98
+        }
+      ],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://fcitx5-vinput.github.io/fcitx5-vinput/",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Fzkuji/OpenProgram",
+      "name": "OpenProgram",
+      "description": "OpenProgram Harness: Everything is Simply Code.",
+      "url": "https://github.com/Fzkuji/OpenProgram",
+      "stars": 666,
+      "growth24h": null,
+      "growth7d": null,
+      "growth1d": null,
+      "growth30d": null,
+      "growth_source": "unavailable",
+      "star_growth_rate7d": null,
+      "updated_at": "2027-01-01T01:50:08Z",
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "agentic",
+        "ai-agent",
+        "llm",
+        "openprogram",
+        "oph",
+        "python",
+        "self-programming"
+      ],
+      "category": "AI",
+      "hn_points": 359,
+      "hn_count": 4,
+      "hn_stories": [
+        {
+          "title": "U.S. to open program to replace Huawei equipment in U.S. networks",
+          "url": "https://www.reuters.com/business/media-telecom/us-open-program-replace-huawei-equipment-us-networks-2021-09-27/",
+          "points": 348
+        },
+        {
+          "title": "Wave Computing Releases First MIPS Open Program Components",
+          "url": "https://www.mipsopen.com/press/wave-computing-releases-first-mips-open-program-components-to-accelerate-innovation-for-next-generation-system-on-chip-designs/",
+          "points": 3
+        },
+        {
+          "title": "Wave Computing Adds MIPS32 MicroAptiv Cores to MIPS Open Program",
+          "url": "https://wavecomp.ai/wave-computing-adds-mips32-microaptiv-cores-to-mips-open-program/",
+          "points": 2
+        },
+        {
+          "title": "Ask HN: A $1.5B company ignores a critical RCE for 9 months?",
+          "url": "https://news.ycombinator.com/item?id=44183000",
+          "points": 6
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://openprogram.io/",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "EvotecIT/OfficeIMO",
+      "name": "OfficeIMO",
+      "description": "MIT-licensed, COM-free .NET libraries for creating, reading, editing, converting, rendering, and extracting Office, PDF, email, OneNote, and text formats.",
+      "url": "https://github.com/EvotecIT/OfficeIMO",
+      "stars": 791,
+      "growth24h": null,
+      "growth7d": 17,
+      "growth1d": 2,
+      "growth30d": 40,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.2,
+      "updated_at": "2027-01-01T01:55:02Z",
+      "language": "C#",
+      "topics": [
+        "aspose-alternative",
+        "c-sharp",
+        "document-automation",
+        "document-conversion",
+        "document-generation",
+        "docx",
+        "dotnet",
+        "email",
+        "hacktoberfest",
+        "office",
+        "onenote",
+        "openxml",
+        "openxml-sdk",
+        "ost",
+        "pdf",
+        "pptx",
+        "pst",
+        "rag",
+        "word",
+        "xlsx"
+      ],
+      "category": "productivity",
+      "hn_points": 322,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "By Paying Employees To Live Near The Office, Imo Cuts Commutes, Ups Happiness",
+          "url": "http://www.fastcompany.com/3007365/creative-conversations/paying-employees-live-near-office-imo-cuts-commutes-ups-happiness",
+          "points": 1
+        },
+        {
+          "title": "Word, Excel, PowerPoint, Markdown, PowerPoint, Visio, OneNote, Email as C#/MIT",
+          "url": "https://officeimo.com/",
+          "points": 2
+        },
+        {
+          "title": "Dad gets OfficeMax mail addressed 'Daughter Killed in Car Crash'",
+          "url": "http://www.latimes.com/nation/nationnow/la-na-nn-officemax-mail-20140119,0,6457094.story#axzz2qubhydAY",
+          "points": 165
+        },
+        {
+          "title": "OfficePod - Tiny, Minimalist Office Space",
+          "url": "http://www.officepod.co.uk/",
+          "points": 48
+        },
+        {
+          "title": "Ask Alexis Ohanian anything about your startup on OfficeHours.TV",
+          "url": "http://www.officehours.tv/senseis/alexis-ohanian",
+          "points": 40
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://officeimo.com/",
       "discovery_lanes": [
         "active",
         "rising",
         "hidden",
-        "prompts",
-        "skills"
+        "prompts"
       ],
       "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
+      "is_rising_star": true,
+      "quality_score": 93,
       "quality_flags": [],
       "review_status": "needs_human_verification",
       "safe_to_download": false,
@@ -1462,84 +1406,70 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "Hash-7777/HashCortX",
-      "name": "HashCortX",
-      "description": "A local-first AI workspace for Mac and Windows: chat with 22 providers or local models, HashGentic the coding agent with a full harness and sandboxed commands, agent teams, 3D models, and an ERP that runs a shop. No backend. No telemetry. No account. MIT-licensed.",
-      "url": "https://github.com/Hash-7777/HashCortX",
-      "stars": 227,
+      "full_name": "anomalyco/switchblade",
+      "name": "switchblade",
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "url": "https://github.com/anomalyco/switchblade",
+      "stars": 1113,
       "growth24h": null,
-      "growth7d": 6,
-      "growth1d": 1,
-      "growth30d": 33,
+      "growth7d": 1115,
+      "growth1d": 144,
+      "growth30d": 1115,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 2.71,
-      "updated_at": "2026-12-31T01:45:30Z",
-      "language": "JavaScript",
+      "star_growth_rate7d": 111500.0,
+      "updated_at": "2027-01-01T01:55:50Z",
+      "language": "C",
       "topics": [
-        "agentic-ai",
-        "ai",
-        "claude-code",
-        "coding-agent",
-        "desktop-application",
-        "gemini",
-        "gpt",
-        "harness",
-        "harness-ai",
-        "javascript",
-        "llms",
-        "local-first",
-        "nodejs",
-        "ollama",
-        "ollama-ui",
-        "open-source",
-        "privacy",
-        "rust",
-        "swarm",
-        "tauri-app"
+        "clipboard-manager",
+        "desktop-search",
+        "launcher",
+        "linux",
+        "macos",
+        "webassembly"
       ],
-      "category": "AI",
-      "hn_points": 15,
-      "hn_count": 9,
+      "category": "productivity",
+      "hn_points": 301,
+      "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Show HN: HashCortx 4.5 comes with the biggest updates and influences 30000 clone",
-          "url": "https://www.youtube.com/watch?v=p-D_RkB2_3Y",
-          "points": 1
+          "title": "Air Support in a Backpack: The Switchblade",
+          "url": "https://asianometry.substack.com/p/air-support-in-a-backpack-the-switchblade",
+          "points": 136
         },
         {
-          "title": "Show HN: HashCortx just hit the 7th trending repo on all languages in October",
-          "url": "https://github.com/Hash-7777/HashCortX",
-          "points": 2
+          "title": "The tank is dead: Long live the javelin, the switchblade, the ... ?",
+          "url": "https://warontherocks.com/2022/04/the-tank-is-dead-long-live-the-javelin-the-switchblade-the/",
+          "points": 111
         },
         {
-          "title": "HashCortX – AI workspace app, Now works on pre-2013 CPU windows devices",
-          "url": "https://github.com/Hash-7777/HashCortX",
-          "points": 2
+          "title": "The Samson Switchblade flying car",
+          "url": "https://www.samsonsky.com/",
+          "points": 23
         },
         {
-          "title": "Experimenting with HashCortX Lately",
-          "url": "https://github.com/Hash-7777/HashCortX",
-          "points": 1
+          "title": "Switchblade: $170k Flying Car Has Taken Its First Flight",
+          "url": "https://simpleflying.com/samson-switchblade-flying-car-first-flight/",
+          "points": 12
         },
         {
-          "title": "Show HN: HashCortX a full local harness on ur machine",
-          "url": "https://github.com/Hash-7777/HashCortX",
-          "points": 1
+          "title": "Biden Aministration weighs providing Ukraine with Switchblade 600 drones",
+          "url": "https://www.nbcnews.com/politics/national-security/ukraine-asks-biden-admin-armed-drones-jamming-gear-surface-air-missile-rcna20197",
+          "points": 6
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://hashcortx.com/",
+      "homepage": "https://anoma.ly/switchblade/",
       "discovery_lanes": [
+        "fresh",
         "active",
-        "hidden",
-        "prompts",
-        "skills"
+        "rising",
+        "hidden"
       ],
       "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
+      "is_rising_star": true,
+      "quality_score": 93,
       "quality_flags": [],
       "review_status": "needs_human_verification",
       "safe_to_download": false,
@@ -1547,67 +1477,139 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "mauhpr/agentlint",
-      "name": "agentlint",
-      "description": "Local guardrails for AI coding agents. Check proposed file changes and shell commands, block risky patterns, and return actionable feedback. Works with Claude Code, Codex, Cursor, Gemini CLI, and more",
-      "url": "https://github.com/mauhpr/agentlint",
-      "stars": 338,
+      "full_name": "sunmodza/picgrep",
+      "name": "picgrep",
+      "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "url": "https://github.com/sunmodza/picgrep",
+      "stars": 318,
       "growth24h": null,
-      "growth7d": 37,
-      "growth1d": 4,
-      "growth30d": 158,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 12.29,
-      "updated_at": "2026-12-31T01:47:24Z",
-      "language": "Python",
+      "growth7d": null,
+      "growth1d": null,
+      "growth30d": null,
+      "growth_source": "unavailable",
+      "star_growth_rate7d": null,
+      "updated_at": "2027-01-01T01:53:48Z",
+      "language": "Rust",
       "topics": [
-        "agentlinter",
+        "agent-skills",
         "ai-agents",
-        "ai-safety",
         "claude-code",
         "cli",
-        "code-quality",
-        "codex",
-        "cursor",
+        "clip",
+        "computer-vision",
+        "dataset-curation",
         "developer-tools",
-        "gemini-cl",
-        "gemini-cli",
-        "guardrails",
-        "hooks",
-        "linting",
+        "gemini-cli-extension",
+        "grep",
+        "image-search",
         "mcp",
-        "python",
-        "security"
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "onnx",
+        "playwright",
+        "rust",
+        "semantic-search",
+        "yolo"
       ],
       "category": "AI",
-      "hn_points": 10,
-      "hn_count": 4,
+      "hn_points": 207,
+      "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Show HN: AgentLint v0.5 – 42 rules, stack-aware guardrails for AI agents",
-          "url": "https://news.ycombinator.com/item?id=47116780",
-          "points": 4
-        },
-        {
-          "title": "AgentLint v0.7.1 – regex guardrails for AI agents on infra (yes, regex)",
-          "url": "https://news.ycombinator.com/item?id=47223457",
-          "points": 2
-        },
-        {
-          "title": "AgentLint: Real-time guardrails for Claude Code (open source)",
-          "url": "https://github.com/mauhpr/agentlint",
-          "points": 3
-        },
-        {
-          "title": "Show HN: AgentLint – Real-time guardrails for AI coding agents",
-          "url": "https://github.com/mauhpr/agentlint",
-          "points": 1
+          "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+          "url": "https://github.com/sunmodza/picgrep",
+          "points": 207
         }
       ],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://mauhpr.github.io/agentlint/",
+      "homepage": "https://sunmodza.github.io/picgrep/",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "AIprice-club/aiprice",
+      "name": "aiprice",
+      "description": "AI价网（AIPrice，也叫 AI价格网、AI比价网）aiprice.club：卡网比价与 AI 价格比较。收录近 2000 家卡网店铺、7 万多条报价；每小时更新 ChatGPT Plus、Claude Pro/Max、Gemini、Grok、Cursor 最低价和库存，标出成品号、代充、车位和质保；对比 AI 官方订阅 200 多个国家和地区的价格、4000 多家 API 中转站价格。只比价不卖货，数据每日更新。",
+      "url": "https://github.com/AIprice-club/aiprice",
+      "stars": 141,
+      "growth24h": null,
+      "growth7d": 42,
+      "growth1d": 2,
+      "growth30d": 105,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 42.42,
+      "updated_at": "2027-01-01T01:58:06Z",
+      "language": "Python",
+      "topics": [
+        "ai-price",
+        "ai-subscription",
+        "anthropic",
+        "api-pricing",
+        "chatgpt",
+        "chatgpt-plus",
+        "chinese",
+        "claude",
+        "claude-pro",
+        "cursor",
+        "dataset",
+        "gemini",
+        "grok",
+        "kawang",
+        "llm-api",
+        "llm-pricing",
+        "open-data",
+        "openai",
+        "price-comparison",
+        "price-tracker"
+      ],
+      "category": "AI",
+      "hn_points": 141,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "McDonald's push to have AI price your Big Mac",
+          "url": "https://www.cnbc.com/2026/09/29/inside-mcdonalds-push-ai-price-big-mac.html",
+          "points": 62
+        },
+        {
+          "title": "CA May Ban Lyft and Uber from AI Price Gouging Users with Low Phone Batteries",
+          "url": "https://www.jalopnik.com/1933954/california-may-ban-lyft-uber-ai-price-gouge/",
+          "points": 25
+        },
+        {
+          "title": "The AI Price War Is Here, Piling Pressure on OpenAI and Anthropic",
+          "url": "https://www.wsj.com/tech/ai/the-ai-price-war-is-here-piling-pressure-on-openai-and-anthropic-86e1d21b",
+          "points": 24
+        },
+        {
+          "title": "Inside McDonald's push to have AI price your Big Mac",
+          "url": "https://www.reuters.com/business/inside-mcdonalds-push-have-ai-price-your-big-mac-2026-09-29/",
+          "points": 6
+        },
+        {
+          "title": "The AI Price War Is Here, Piling Pressure on OpenAI and Anthropic",
+          "url": "https://www.wsj.com/tech/ai/the-ai-price-war-is-here-piling-pressure-on-openai-and-anthropic-86e1d21b",
+          "points": 5
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://aiprice.club",
       "discovery_lanes": [
         "active",
         "hidden"
@@ -1622,54 +1624,77 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "receptron/mulmoclaude",
-      "name": "mulmoclaude",
-      "description": "Nurture your own AI assistant on your own computer. Local-first and MIT: memories, data and apps stay as plain files in your workspace. Chat summons the right GUI — wiki, spreadsheet, chart, form, 3D. Build small apps for an audience of one, no programming required.",
-      "url": "https://github.com/receptron/mulmoclaude",
-      "stars": 404,
+      "full_name": "pipelab-org/pipelock",
+      "name": "pipelock",
+      "description": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
+      "url": "https://github.com/pipelab-org/pipelock",
+      "stars": 1081,
       "growth24h": null,
-      "growth7d": 1,
-      "growth1d": 0,
-      "growth30d": 13,
+      "growth7d": 11,
+      "growth1d": 3,
+      "growth30d": 45,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.25,
-      "updated_at": "2026-12-31T01:33:12Z",
-      "language": "TypeScript",
+      "star_growth_rate7d": 1.03,
+      "updated_at": "2027-01-01T01:49:15Z",
+      "language": "Go",
       "topics": [
+        "agent-security",
+        "ai-agent-security",
         "ai-agents",
-        "ai-assistant",
-        "ai-native",
-        "chat-ui",
-        "claude",
-        "claude-code",
-        "knowledge-management",
-        "local-first",
+        "ai-firewall",
+        "ai-security",
+        "dlp",
+        "egress-proxy",
+        "github-action",
+        "golang",
+        "integrity-monitoring",
+        "llm-firewall",
+        "llm-security",
         "mcp",
-        "no-code",
-        "personal-assistant",
-        "personal-wiki",
-        "plugins",
-        "privacy",
-        "schema-driven",
-        "self-hosted",
-        "typescript"
+        "mcp-security",
+        "prompt-injection",
+        "security",
+        "security-scanning",
+        "security-tools",
+        "ssrf",
+        "ssrf-protection"
       ],
       "category": "AI",
-      "hn_points": 8,
-      "hn_count": 1,
+      "hn_points": 111,
+      "hn_count": 20,
       "hn_stories": [
         {
-          "title": "Show HN: MulmoClaude – open-source platform where Claude composes tools and GUIs",
-          "url": "https://github.com/receptron/mulmoclaude",
-          "points": 8
+          "title": "AI coding tools have broad filesystem and network access",
+          "url": "https://news.ycombinator.com/item?id=47498251",
+          "points": 2
+        },
+        {
+          "title": "Pipesocks, a pipe-like SOCKS5 tunnel system going through firewalls",
+          "url": "https://github.com/pipesocks/pipesocks",
+          "points": 5
+        },
+        {
+          "title": "Show HN: A golang websocket server you can pipe to",
+          "url": "https://github.com/minikomi/pipesock",
+          "points": 45
+        },
+        {
+          "title": "Pipework – Software-Defined Networking for Linux Containers",
+          "url": "https://github.com/jpetazzo/pipework",
+          "points": 26
+        },
+        {
+          "title": "Prelockd",
+          "url": "https://github.com/hakavlad/prelockd",
+          "points": 18
         }
       ],
-      "license": "MIT",
+      "license": "Apache-2.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://www.npmjs.com/package/mulmoclaude",
+      "homepage": "https://pipelab.org",
       "discovery_lanes": [
-        "selfhosted"
+        "rising"
       ],
       "is_hidden_gem": true,
       "is_rising_star": false,
@@ -1681,49 +1706,49 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "captivus/chrome-agent",
-      "name": "chrome-agent",
-      "description": "CLI that gives AI coding agents direct access to Chrome via the DevTools Protocol. Many agents and humans can share one browser, each with isolated event subscriptions.",
-      "url": "https://github.com/captivus/chrome-agent",
-      "stars": 320,
+      "full_name": "mvalentsev/awesome-free-ai-coding",
+      "name": "awesome-free-ai-coding",
+      "description": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "stars": 362,
       "growth24h": null,
-      "growth7d": 0,
-      "growth1d": 0,
-      "growth30d": 6,
+      "growth7d": 14,
+      "growth1d": 1,
+      "growth30d": 66,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-31T01:48:19Z",
+      "star_growth_rate7d": 4.02,
+      "updated_at": "2027-01-01T01:58:21Z",
       "language": "Python",
       "topics": [
-        "ai-agents",
-        "browser-automation",
-        "cdp",
-        "chrome",
-        "chrome-devtools-protocol",
+        "ai-coding",
+        "awesome",
+        "awesome-list",
+        "claude",
         "claude-code",
-        "cli",
+        "coding-agents",
+        "developer-tools",
+        "free-ai",
+        "free-api",
+        "free-llm",
+        "free-llm-api",
+        "free-models",
+        "free-tier",
+        "gemini-api",
+        "gpt",
         "llm",
-        "python"
+        "llm-api",
+        "no-credit-card",
+        "openai-compatible",
+        "openrouter"
       ],
       "category": "AI",
-      "hn_points": 5,
-      "hn_count": 2,
-      "hn_stories": [
-        {
-          "title": "Chrome-agent: LLM-native browser automation tool written in Rust",
-          "url": "https://github.com/sderosiaux/chrome-agent",
-          "points": 2
-        },
-        {
-          "title": "OpenAI's Atlas Browser Takes Direct Aim at Google Chrome",
-          "url": "https://www.wired.com/story/openai-atlas-browser-chrome-agents-web-browsing/",
-          "points": 3
-        }
-      ],
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://pypi.org/project/chrome-agent/",
+      "homepage": "https://mvalentsev.github.io/awesome-free-ai-coding/",
       "discovery_lanes": [
         "active",
         "hidden",
@@ -1739,149 +1764,39 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "jeffreytse/jekyll-theme-yat",
-      "name": "jekyll-theme-yat",
-      "description": "🎨 Yet another theme for elegant writers with modern flat style and beautiful night/dark mode.",
-      "url": "https://github.com/jeffreytse/jekyll-theme-yat",
-      "stars": 1208,
+      "full_name": "fanchenggang/Davflare",
+      "name": "Davflare",
+      "description": "Self-hosted cloud drive on Cloudflare Workers + R2 or Docker + S3. Share files, sync Obsidian notes over WebDAV, and manage bookmarks. | 自托管私有云盘，支持文件分享、WebDAV 挂载、Obsidian 同步与发布、浏览器书签管理。",
+      "url": "https://github.com/fanchenggang/Davflare",
+      "stars": 135,
       "growth24h": null,
-      "growth7d": 0,
+      "growth7d": 2,
       "growth1d": 0,
-      "growth30d": 3,
+      "growth30d": 23,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.0,
-      "updated_at": "2026-12-31T01:48:07Z",
-      "language": "JavaScript",
-      "topics": [
-        "aesthetic",
-        "awesome",
-        "beautiful",
-        "blog",
-        "customizable",
-        "dairy",
-        "dark-mode",
-        "dark-theme",
-        "elegant",
-        "flat",
-        "github-pages",
-        "jekyll",
-        "jekyll-site",
-        "jekyll-theme",
-        "minimalistic",
-        "modern",
-        "neat",
-        "responsive",
-        "theme",
-        "website"
-      ],
-      "category": "network",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://jeffreytse.github.io/jekyll-theme-yat",
-      "discovery_lanes": [
-        "active",
-        "rising",
-        "hidden",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "bruc3van/awesome-dsh-plugin-pro",
-      "name": "awesome-dsh-plugin-pro",
-      "description": "DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.",
-      "url": "https://github.com/bruc3van/awesome-dsh-plugin-pro",
-      "stars": 553,
-      "growth24h": null,
-      "growth7d": 5,
-      "growth1d": 1,
-      "growth30d": 25,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.91,
-      "updated_at": "2026-12-31T01:45:05Z",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "awesome",
-        "awesome-list",
-        "curated-list",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-market",
-        "dsh-market-pro",
-        "dsh-plugin",
-        "dsh-plugin-market",
-        "plugin-directory",
-        "plugin-market",
-        "plugin-marketplace"
-      ],
-      "category": "AI",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "MIT",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://dsh-market-pro.com/",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "tx7do/go-wind-cms",
-      "name": "go-wind-cms",
-      "description": "Open-source, self-hosted AI content hub & multi-channel publishing platform on Go (go-kratos): real-time co-editing (ygo), pgvector RAG & AI Agent orchestration, 10-platform social distribution, multi-tenant RBAC — React 19 admin + Next.js, Nuxt, Taro & Flutter frontends.",
-      "url": "https://github.com/tx7do/go-wind-cms",
-      "stars": 233,
-      "growth24h": null,
-      "growth7d": 1,
-      "growth1d": 0,
-      "growth30d": 1,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.43,
-      "updated_at": "2026-12-31T01:41:40Z",
+      "star_growth_rate7d": 1.5,
+      "updated_at": "2027-01-01T01:16:43Z",
       "language": "TypeScript",
       "topics": [
-        "ai-agent",
-        "collaborative-editing",
-        "content-hub",
-        "ent",
-        "flutter",
-        "go",
-        "go-kratos",
-        "headless-cms",
-        "multi-tenant",
-        "nextjs",
-        "nuxt",
-        "pgvector",
-        "postgresql",
-        "protobuf",
-        "rag",
-        "rbac",
-        "react",
+        "bookmark-manager",
+        "browser-extension",
+        "cloud-storage",
+        "cloudflare",
+        "cloudflare-pages",
+        "cloudflare-r2",
+        "cloudflare-workers",
+        "docker",
+        "file-manager",
+        "file-sharing",
+        "image-hosting",
+        "mcp-server",
+        "obsidian",
+        "r2",
+        "s3",
         "self-hosted",
-        "social-media-automation",
-        "taro"
+        "serverless",
+        "webdav",
+        "webdav-server"
       ],
       "category": "AI",
       "hn_points": 0,
@@ -1890,7 +1805,7 @@
       "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://www.gowind.cloud/cms/intro.html",
+      "homepage": "https://davflare.com/",
       "discovery_lanes": [
         "selfhosted"
       ],
@@ -1904,127 +1819,75 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "yzhao062/awesome-auditable-ai",
-      "name": "awesome-auditable-ai",
-      "description": "A curated guide to auditing AI agents, from permission checks to failure detection and attribution. Papers, tools, datasets, benchmarks, and standards.",
-      "url": "https://github.com/yzhao062/awesome-auditable-ai",
-      "stars": 174,
+      "full_name": "bytedance/deer-flow",
+      "name": "deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 88307,
       "growth24h": null,
-      "growth7d": 5,
-      "growth1d": 0,
-      "growth30d": 7,
+      "growth7d": 1568,
+      "growth1d": 377,
+      "growth30d": 2446,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 2.96,
-      "updated_at": "2026-12-31T01:47:13Z",
+      "star_growth_rate7d": 1.81,
+      "updated_at": "2027-01-01T01:48:20Z",
       "language": "Python",
       "topics": [
-        "agent-auditing",
-        "agent-evaluation",
-        "agent-reliability",
-        "agentic-ai",
-        "ai-agents",
-        "ai-safety",
-        "auditable",
-        "auditing",
-        "awesome",
-        "awesome-list",
-        "failure-attribution",
-        "failure-detection",
-        "llm-agents",
-        "observability",
-        "trustworthy-ai"
-      ],
-      "category": "AI",
-      "hn_points": 0,
-      "hn_count": 0,
-      "hn_stories": [],
-      "license": "CC0-1.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://auditcommons.org/",
-      "discovery_lanes": [
-        "active",
-        "hidden",
-        "prompts",
-        "skills"
-      ],
-      "is_hidden_gem": true,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "mastra-ai/mastra",
-      "name": "mastra",
-      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "url": "https://github.com/mastra-ai/mastra",
-      "stars": 30437,
-      "growth24h": 187,
-      "growth7d": 78,
-      "growth1d": 9,
-      "growth30d": 537,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.26,
-      "updated_at": "2026-12-31T01:46:47Z",
-      "language": "TypeScript",
-      "topics": [
-        "agents",
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
         "ai",
-        "chatbots",
-        "evals",
-        "javascript",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
         "llm",
-        "mcp",
-        "nextjs",
+        "multi-agent",
         "nodejs",
-        "reactjs",
-        "tts",
-        "typescript",
-        "workflows"
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
       ],
       "category": "AI",
-      "hn_points": 2714,
-      "hn_count": 20,
+      "hn_points": 21,
+      "hn_count": 9,
       "hn_stories": [
         {
-          "title": "Show HN: Mastra – Open-source JS agent framework, by the developers of Gatsby",
-          "url": "https://github.com/mastra-ai/mastra",
-          "points": 442
+          "title": "Exploring ByteDance's DeerFlow (Deep Research AI)",
+          "url": "https://medium.com/@Fredtaylor1/install-deerflow-effortlessly-servbay-provides-a-one-stop-solution-769ad24471d3",
+          "points": 2
         },
         {
-          "title": "Show HN: A “Course” as an MCP Server",
-          "url": "https://mastra.ai/course",
-          "points": 213
+          "title": "Has Anyone Tried Deerflow?",
+          "url": "https://github.com/bytedance/deer-flow",
+          "points": 4
         },
         {
-          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-          "url": "https://news.ycombinator.com/item?id=50548660",
-          "points": 160
+          "title": "DeerFlow, a community-driven Deep Research framework",
+          "url": "https://github.com/bytedance/deer-flow",
+          "points": 4
         },
         {
-          "title": "Show HN: Mastra 1.0, open-source JavaScript agent framework from the Gatsby devs",
-          "url": "https://github.com/mastra-ai/mastra",
-          "points": 213
+          "title": "Deer-Flow Installing Line",
+          "url": "https://github.com/bytedance/deer-flow",
+          "points": 3
         },
         {
-          "title": "Show HN: Principles of Building AI Agents book [pdf]",
-          "url": "https://github.com/mastra-ai/mastra/blob/main/book/principles-of-building-ai-agents.pdf",
-          "points": 5
+          "title": "Deep Exploration and Efficient Research Flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "points": 2
         }
       ],
-      "license": "NOASSERTION",
+      "license": "MIT",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://mastra.ai",
+      "homepage": "https://deerflow.tech",
       "discovery_lanes": [
-        "active",
-        "rising",
-        "prompts",
-        "skills"
+        "rising"
       ],
       "is_hidden_gem": false,
       "is_rising_star": false,
@@ -2036,408 +1899,63 @@
       "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
     },
     {
-      "full_name": "Keychron/Keychron-Keyboards-Hardware-Design",
-      "name": "Keychron-Keyboards-Hardware-Design",
-      "description": "Industrial design files for Keychron keyboards and mice. 100+ models with CAD assets in STEP, DXF, DWG, and PDF. Source-available, with commercial use allowed for original compatible accessories within the license terms.",
-      "url": "https://github.com/Keychron/Keychron-Keyboards-Hardware-Design",
-      "stars": 3893,
+      "full_name": "NVIDIA/SkillEvaluator",
+      "name": "SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "stars": 5340,
       "growth24h": null,
-      "growth7d": 10,
-      "growth1d": 0,
-      "growth30d": 47,
+      "growth7d": 185,
+      "growth1d": 123,
+      "growth30d": 580,
       "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.26,
-      "updated_at": "2026-12-31T01:42:10Z",
-      "language": null,
+      "star_growth_rate7d": 3.59,
+      "updated_at": "2027-01-01T01:56:43Z",
+      "language": "Python",
       "topics": [
-        "3d-printing",
-        "cad",
-        "gaming",
-        "gaming-keyboard",
-        "gaming-mouse",
-        "hardware-designs",
-        "keyboard",
-        "keyboard-firmware",
-        "keychron",
-        "mechanical-keyboard",
-        "mouse",
-        "qmk",
-        "qmk-firmware",
-        "zephyr",
-        "zmk",
-        "zmk-firmware"
-      ],
-      "category": "practical",
-      "hn_points": 473,
-      "hn_count": 3,
-      "hn_stories": [
-        {
-          "title": "Industrial design files for Keychron keyboards and mice",
-          "url": "https://github.com/Keychron/Keychron-Keyboards-Hardware-Design",
-          "points": 460
-        },
-        {
-          "title": "Keychron has open sourced its hardware",
-          "url": "https://github.com/Keychron/Keychron-Keyboards-Hardware-Design/tree/main",
-          "points": 10
-        },
-        {
-          "title": "Keychron's keyboards are now open source",
-          "url": "https://github.com/Keychron/Keychron-Keyboards-Hardware-Design",
-          "points": 3
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.keychron.com/",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "different-ai/openwork",
-      "name": "openwork",
-      "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
-      "url": "https://github.com/different-ai/openwork",
-      "stars": 24940,
-      "growth24h": null,
-      "growth7d": 77,
-      "growth1d": 16,
-      "growth30d": 370,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.31,
-      "updated_at": "2026-12-31T01:40:07Z",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
         "ai-agents",
-        "claude-cowork",
-        "claude-cowork-alternative",
-        "claude-desktop",
-        "desktop-app",
-        "local-llm",
-        "mcp",
-        "mcp-apps",
-        "mcp-client",
-        "ollama",
-        "open-source",
-        "opencode",
-        "self-hosted"
+        "benchmark",
+        "ci-templates",
+        "claude-code",
+        "codex",
+        "evaluation",
+        "github-actions",
+        "harbor-framework",
+        "harness",
+        "plugin",
+        "plugin-evaluation",
+        "security-scanner",
+        "skill-evaluation",
+        "skill-evaluator",
+        "skills"
       ],
       "category": "AI",
-      "hn_points": 231,
+      "hn_points": 2,
       "hn_count": 1,
       "hn_stories": [
         {
-          "title": "Show HN: OpenWork – An open-source alternative to Claude Cowork",
-          "url": "https://github.com/different-ai/openwork",
-          "points": 231
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://openworklabs.com",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "gpustack/gpustack",
-      "name": "gpustack",
-      "description": "A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances.",
-      "url": "https://github.com/gpustack/gpustack",
-      "stars": 6312,
-      "growth24h": null,
-      "growth7d": 29,
-      "growth1d": 6,
-      "growth30d": 173,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.46,
-      "updated_at": "2026-12-31T01:41:04Z",
-      "language": "Python",
-      "topics": [
-        "ascend",
-        "cuda",
-        "deepseek",
-        "distributed-inference",
-        "genai",
-        "high-performance-inference",
-        "inference",
-        "llama",
-        "llm",
-        "llm-inference",
-        "llm-serving",
-        "maas",
-        "mindie",
-        "openai",
-        "qwen",
-        "rocm",
-        "sglang",
-        "vllm"
-      ],
-      "category": "AI",
-      "hn_points": 108,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "AMD Working to \"Push Rust Deep into the GPU Stack\"",
-          "url": "https://www.phoronix.com/news/AMD-Rust-Deep-Into-GPU-Stack",
-          "points": 4
-        },
-        {
-          "title": "I'm tired of LLM skill slop, so I built mine with regression tests",
-          "url": "https://news.ycombinator.com/item?id=48405221",
-          "points": 9
-        },
-        {
-          "title": "Gstack-auto: automated gstack builds with parallelized runs",
-          "url": "https://github.com/loperanger7/gstack-auto",
-          "points": 1
-        },
-        {
-          "title": "Show HN: GetStack.dev – Track GitHub open-source trends",
-          "url": "https://getstack.dev",
-          "points": 50
-        },
-        {
-          "title": "GeaStack Now Runs on Apple TV",
-          "url": "https://geastack.com/blog-geastack-on-apple-tv",
+          "title": "Show HN: We Evaluates Medical Research Agent Skills",
+          "url": "https://github.com/aipoch/medical-research-skills",
           "points": 2
         }
       ],
       "license": "Apache-2.0",
       "source": "GitHub Search",
       "directory_sources": [],
-      "homepage": "https://gpustack.ai",
+      "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
       "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "3441293738/creatorhub",
-      "name": "creatorhub",
-      "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monitoring & Matrix Workbench",
-      "url": "https://github.com/3441293738/creatorhub",
-      "stars": 5791,
-      "growth24h": null,
-      "growth7d": 272,
-      "growth1d": 33,
-      "growth30d": 1450,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.93,
-      "updated_at": "2026-12-31T01:47:30Z",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "bilibili",
-        "content-monitoring",
-        "douyin",
-        "facebook",
-        "instagram",
-        "kuaishou",
-        "mcp-server",
-        "rednote",
-        "self-hosted",
-        "shipinhao",
-        "social-media-automation",
-        "social-media-management",
-        "social-media-monitoring",
-        "tiktok",
-        "twitter",
-        "video-downloader",
-        "web-scraping",
-        "xiaohongshu",
-        "youtube"
-      ],
-      "category": "AI",
-      "hn_points": 26,
-      "hn_count": 20,
-      "hn_stories": [
-        {
-          "title": "Roblox’s new Creator Hub could make things a lot easier for developers",
-          "url": "https://www.theverge.com/2023/1/11/23547488/roblox-creator-hub-developers-metaverse",
-          "points": 1
-        },
-        {
-          "title": "Show HN: Creatohunt – Find, connect and track creators at 1/10 the cost",
-          "url": "https://creatohunt.com",
-          "points": 2
-        },
-        {
-          "title": "CreatorUp Teaches You How to Make Awesome Online Content",
-          "url": "http://reyhanilaw.com/blog/creatorup_teaches_you_how_to_make_awesome_online_content/",
-          "points": 1
-        },
-        {
-          "title": "Website idea to combat censorship on major platforms",
-          "url": "https://news.ycombinator.com/item?id=23355794",
-          "points": 4
-        },
-        {
-          "title": "Show HN: Creator Jobs – List of Companies That Work Like Gumroad",
-          "url": "https://creatorjobs.co/",
-          "points": 4
-        }
-      ],
-      "license": "NOASSERTION",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://3441293738.github.io/creatorhub/",
-      "discovery_lanes": [
-        "rising"
+        "active",
+        "rising",
+        "prompts",
+        "skills"
       ],
       "is_hidden_gem": false,
       "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "jub0t/Concat",
-      "name": "Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
-      "url": "https://github.com/jub0t/Concat",
-      "stars": 30829,
-      "growth24h": null,
-      "growth7d": 1247,
-      "growth1d": 300,
-      "growth30d": 6982,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 4.22,
-      "updated_at": "2026-12-31T01:39:58Z",
-      "language": "Rust",
-      "topics": [
-        "ffmpeg",
-        "free-video-editor",
-        "model-context-protocol",
-        "non-linear-editor",
-        "offline-first",
-        "open-source-video-editor",
-        "self-hosted",
-        "video-editing",
-        "video-editing-automation",
-        "video-editing-software",
-        "video-editing-tools",
-        "video-editor",
-        "voice-cloning",
-        "youtube-automation",
-        "youtube-shorts"
-      ],
-      "category": "AI",
-      "hn_points": 6,
-      "hn_count": 2,
-      "hn_stories": [
-        {
-          "title": "Show HN: Concat: the open-source CapCut replacement.",
-          "url": "https://github.com/jub0t/Concat",
-          "points": 5
-        },
-        {
-          "title": "Behold: The AI-First Video Editor (19,000 GitHub Stars)",
-          "url": "https://github.com/jub0t/concat",
-          "points": 1
-        }
-      ],
-      "license": "AGPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://concatapp.com",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": true,
-      "quality_score": 95,
-      "quality_flags": [],
-      "review_status": "needs_human_verification",
-      "safe_to_download": false,
-      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
-      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
-    },
-    {
-      "full_name": "mengxi-ream/read-frog",
-      "name": "read-frog",
-      "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代",
-      "url": "https://github.com/mengxi-ream/read-frog",
-      "stars": 10822,
-      "growth24h": null,
-      "growth7d": 51,
-      "growth1d": 7,
-      "growth30d": 283,
-      "growth_source": "GitHub daily star history",
-      "star_growth_rate7d": 0.47,
-      "updated_at": "2026-12-31T01:43:45Z",
-      "language": "TypeScript",
-      "topics": [
-        "anki",
-        "bilingual-subtitles",
-        "browser-extension",
-        "chinese",
-        "chrome-extension",
-        "deepseek",
-        "english",
-        "english-learning",
-        "flashcards",
-        "gpt",
-        "immersive-translate",
-        "japanese",
-        "language-learning",
-        "llm",
-        "open-source",
-        "openai",
-        "spaced-repetition",
-        "translate",
-        "wxt",
-        "youtube-subtitles"
-      ],
-      "category": "AI",
-      "hn_points": 1,
-      "hn_count": 1,
-      "hn_stories": [
-        {
-          "title": "Read Frog – Open-Source AI Language Translator and Teacher in Browser",
-          "url": "https://github.com/mengxi-ream/read-frog",
-          "points": 1
-        }
-      ],
-      "license": "GPL-3.0",
-      "source": "GitHub Search",
-      "directory_sources": [],
-      "homepage": "https://www.readfrog.app",
-      "discovery_lanes": [
-        "rising"
-      ],
-      "is_hidden_gem": false,
-      "is_rising_star": false,
       "quality_score": 95,
       "quality_flags": [],
       "review_status": "needs_human_verification",

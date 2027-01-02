@@ -1,0 +1,1768 @@
+{
+  "generated_at": "2027-01-02T02:05:46.146399+00:00",
+  "project_count": 27,
+  "github_project_count": 27,
+  "duplicate_guard": "30-day cooldown by canonical repository/site URL",
+  "external_candidate_count": 0,
+  "hidden_gem_count": 17,
+  "sources": [
+    "GitHub Search API",
+    "Hacker News Algolia API（含外部网站/产品发现）",
+    "精选目录 README 链接解析"
+  ],
+  "seed_directories": [
+    {
+      "name": "HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub"
+    },
+    {
+      "name": "awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+    },
+    {
+      "name": "awesome-curated",
+      "url": "https://github.com/JuanTorchia/awesome-curated"
+    },
+    {
+      "name": "awesome-tools",
+      "url": "https://github.com/kritagyadubey/awesome-tools"
+    },
+    {
+      "name": "trending-open-sources",
+      "url": "https://github.com/tawanorg/trending-open-sources"
+    },
+    {
+      "name": "awesome-free-tools",
+      "url": "https://github.com/leoraclet/awesome-free-tools"
+    }
+  ],
+  "projects": [
+    {
+      "full_name": "skudra-go/ant",
+      "name": "ant",
+      "description": "🐜 Go ORM where a typo in a query is a compile error. Columns are field probes, pointers to your struct fields, so there are no strings and no codegen. PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, plain SQL migrations.",
+      "url": "https://github.com/skudra-go/ant",
+      "stars": 160,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 2,
+      "growth30d": 92,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 3.9,
+      "updated_at": "2027-01-02T02:05:46Z",
+      "language": "Go",
+      "topics": [
+        "change-tracking",
+        "database",
+        "generics",
+        "go",
+        "go-orm",
+        "golang",
+        "golang-orm",
+        "mariadb-database",
+        "migrations",
+        "mysql-database",
+        "orm",
+        "postgresql-database",
+        "query-builder",
+        "sql-server-database",
+        "sqlite-database",
+        "sqlserver",
+        "type-safe"
+      ],
+      "category": "magic",
+      "hn_points": 20388,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "points": 3103
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "points": 2953
+        },
+        {
+          "title": "Anthropic acquires Bun",
+          "url": "https://bun.com/blog/bun-joins-anthropic",
+          "points": 2192
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "points": 2076
+        },
+        {
+          "title": "Antirender: remove the glossy shine on architectural renderings",
+          "url": "https://antirender.com/",
+          "points": 1844
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://antorm.dev",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "judder659/Forven",
+      "name": "Forven",
+      "description": "An open-source research lab for crypto strategies. Build trading rules, backtest them on historical prices and paper trade on your own computer.",
+      "url": "https://github.com/judder659/Forven",
+      "stars": 365,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 1,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2027-01-02T01:44:30Z",
+      "language": "Python",
+      "topics": [
+        "backtesting",
+        "cryptocurrency",
+        "paper-trading",
+        "python",
+        "self-hosted",
+        "sveltekit",
+        "trading-strategies"
+      ],
+      "category": "magic",
+      "hn_points": 3575,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "iOS 11.4 to Disable USB Port After 7 Days: What It Means for Mobile Forensics",
+          "url": "https://blog.elcomsoft.com/2018/05/ios-11-4-to-disable-usb-port-after-7-days-what-it-means-for-mobile-forensics/",
+          "points": 544
+        },
+        {
+          "title": "A case study in PDF forensics: The Epstein PDFs",
+          "url": "https://pdfa.org/a-case-study-in-pdf-forensics-the-epstein-pdfs/",
+          "points": 409
+        },
+        {
+          "title": "The FBI faked an entire field of forensic science (2015)",
+          "url": "http://www.slate.com/articles/news_and_politics/jurisprudence/2015/04/fbi_s_flawed_forensics_expert_testimony_hair_analysis_bite_marks_fingerprints.html",
+          "points": 398
+        },
+        {
+          "title": "Usbkill – anti-forensic tool to halt computer when new USB device is connected",
+          "url": "https://github.com/hephaest0s/usbkill",
+          "points": 385
+        },
+        {
+          "title": "FBI overstated forensic hair matches in nearly all trials before 2000",
+          "url": "http://www.washingtonpost.com/local/crime/fbi-overstated-forensic-hair-matches-in-nearly-all-criminal-trials-for-decades/2015/04/18/39c8d8c6-e515-11e4-b510-962fcfabc310_story.html",
+          "points": 338
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://forven.app",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "lyren-lang/lyren",
+      "name": "lyren",
+      "description": "Lyren is a functional systems language for writing native code and proving properties of programs.",
+      "url": "https://github.com/lyren-lang/lyren",
+      "stars": 130,
+      "growth24h": null,
+      "growth7d": 106,
+      "growth1d": 64,
+      "growth30d": 131,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 441.67,
+      "updated_at": "2027-01-02T02:05:33Z",
+      "language": null,
+      "topics": [
+        "algebraic-effects",
+        "compiler",
+        "dependent-types",
+        "formal-verification",
+        "functional-programming",
+        "lyren",
+        "programming-language",
+        "simd",
+        "spir-v",
+        "systems-programming",
+        "webassembly"
+      ],
+      "category": "magic",
+      "hn_points": 2816,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Lyrebird – An API to copy the voice of anyone",
+          "url": "https://lyrebird.ai/demo",
+          "points": 1401
+        },
+        {
+          "title": "Loren wants to work at Airbnb",
+          "url": "http://www.lorenburton.com",
+          "points": 423
+        },
+        {
+          "title": "Launch HN: Lyrebird (YC S17) – Create a digital copy of your voice",
+          "url": "https://news.ycombinator.com/item?id=15185089",
+          "points": 154
+        },
+        {
+          "title": "Lorentz forces and cheating at the Pinewood Derby",
+          "url": "http://ch00ftech.com/2015/10/12/lorentz-forces-and-cheating-at-the-pinewood-derby/",
+          "points": 153
+        },
+        {
+          "title": "First-Time Buyer Lorenz Curves (2020)",
+          "url": "https://doodles.mountainmath.ca/blog/2020/09/28/first-time-buyer-lorenz-curves/",
+          "points": 138
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://lyren.cc",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "ThreeNativeHQ/threeblood",
+      "name": "threeblood",
+      "description": "The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.",
+      "url": "https://github.com/ThreeNativeHQ/threeblood",
+      "stars": 241,
+      "growth24h": null,
+      "growth7d": 242,
+      "growth1d": 221,
+      "growth30d": 242,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 24200.0,
+      "updated_at": "2027-01-02T02:01:50Z",
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "3d-graphics",
+        "android",
+        "blood-lang",
+        "cross-platform",
+        "game-development",
+        "graphics",
+        "metal",
+        "native",
+        "renderer",
+        "rendering",
+        "three-js",
+        "threejs",
+        "tsl",
+        "vulkan",
+        "wasm",
+        "webassembly",
+        "webgpu"
+      ],
+      "category": "fun",
+      "hn_points": 523,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "$928,314 for Three Blood Tests: Companies Setting High Prices for Care",
+          "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+          "points": 11
+        },
+        {
+          "title": "Show HN: ThreeBody – Can you keep the masses together?",
+          "url": "http://nbodyphysics.com/blog/threebody-web/",
+          "points": 4
+        },
+        {
+          "title": "ThreeBody – can gravity “keep it all together”?",
+          "url": "http://nbodyphysics.com/blog/2014/12/23/threebody-can-gravity-keep-it-all-together/",
+          "points": 1
+        },
+        {
+          "title": "Don't miss theBlood Moonif you are insomniac",
+          "url": "https://www.facebook.com/photo.php?fbid=802840276406093&set=a.164474606909333.29919.100000403853774&type=1&theater",
+          "points": 1
+        },
+        {
+          "title": "Pixel Face of Guybrush Threepwood from Monkey Island 1 Upscaled by AI",
+          "url": "https://twitter.com/micha/status/1307661747709501441",
+          "points": 1
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://threeblood.com",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "aethersdr/AetherSDR",
+      "name": "AetherSDR",
+      "description": "Native amateur-radio workstation for FlexRadio (FLEX-6000/8000/Aurora) — Linux, macOS, Windows · Qt6 + C++20",
+      "url": "https://github.com/aethersdr/AetherSDR",
+      "stars": 285,
+      "growth24h": null,
+      "growth7d": 3,
+      "growth1d": 0,
+      "growth30d": 13,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.06,
+      "updated_at": "2027-01-02T02:00:23Z",
+      "language": "C++",
+      "topics": [
+        "amateur-radio",
+        "cpp",
+        "flex-6000",
+        "flex-8600",
+        "flexradio",
+        "ham-radio",
+        "hf-radio",
+        "linux",
+        "qt6",
+        "radio-client",
+        "sdr",
+        "smartsdr",
+        "software-defined-radio",
+        "vita49"
+      ],
+      "category": "magic",
+      "hn_points": 15,
+      "hn_count": 17,
+      "hn_stories": [
+        {
+          "title": "AetherScript: AI-Assisted Development That You Can Trust",
+          "url": "https://news.ycombinator.com/item?id=44451621",
+          "points": 1
+        },
+        {
+          "title": "AetherScope v2.2.1 – open-source SAST",
+          "url": "https://github.com/maxxwwim/AetherScope-SAST-150-CWE-MCP",
+          "points": 3
+        },
+        {
+          "title": "AetherSAST v2.3 200 CWE MCP",
+          "url": "https://github.com/maxxwwim/AetherSAST-150-CWE-MCP",
+          "points": 2
+        },
+        {
+          "title": "AetherSAST-150-CWE-MCP",
+          "url": "https://github.com/maxxwwim/AetherSAST-150-CWE-MCP",
+          "points": 2
+        },
+        {
+          "title": "AetherScope – WebGL2 codebase visualizer and <50ms SAST in Rust",
+          "url": "https://github.com/maxxwwim/AetherScope-SAST-150-CWE-MCP",
+          "points": 2
+        }
+      ],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.aethersdr.com/",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "iagoesteevezz/toysRust",
+      "name": "toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "stars": 1104,
+      "growth24h": null,
+      "growth7d": 1107,
+      "growth1d": 851,
+      "growth30d": 1107,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 110700.0,
+      "updated_at": "2027-01-02T01:55:13Z",
+      "language": "Rust",
+      "topics": [
+        "color-picker",
+        "command-palette",
+        "fancyzones",
+        "keyboard-remapping",
+        "launcher",
+        "lightweight",
+        "microsoft",
+        "ocr",
+        "open-source",
+        "powertoys",
+        "powertoys-alternative",
+        "productivity",
+        "rust",
+        "rust-lang",
+        "screen-ruler",
+        "utilities",
+        "win32",
+        "window-manager",
+        "windows",
+        "windows-11"
+      ],
+      "category": "fun",
+      "hn_points": 5,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust",
+          "url": "https://github.com/iagoesteevezz/toysRust",
+          "points": 5
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://toysrust.iagoestevez.com/",
+      "discovery_lanes": [
+        "fresh"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "wincelau/ratpstatus",
+      "name": "ratpstatus",
+      "description": "Page de suivi et d'historisation de l'état du trafic des Ⓜ️ Métros, 🚆 RER / Transiliens et 🚈 Tramways d'Île de France",
+      "url": "https://github.com/wincelau/ratpstatus",
+      "stars": 144,
+      "growth24h": null,
+      "growth7d": 0,
+      "growth1d": 0,
+      "growth30d": 1,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.0,
+      "updated_at": "2027-01-02T02:01:29Z",
+      "language": null,
+      "topics": [
+        "metro",
+        "ratp",
+        "rer",
+        "sncf",
+        "status",
+        "status-page",
+        "statut",
+        "trains",
+        "transilien"
+      ],
+      "category": "magic",
+      "hn_points": 4,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "RapStats",
+          "url": "http://rapgenius.com/rapstats",
+          "points": 1
+        },
+        {
+          "title": "Rap Stats: 'f*ck that shit, Google'",
+          "url": "http://rapgenius.com/rapstats?q=fuck%20that%20shit%2C%20google",
+          "points": 3
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://ratpStatus.fr/",
+      "discovery_lanes": [
+        "active"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "joaomlourenco/novathesis",
+      "name": "novathesis",
+      "description": "A LaTeX template for academic monographs (e.g., dissertations and thesis). This template serves both beginners and proficient LaTeX users.",
+      "url": "https://github.com/joaomlourenco/novathesis",
+      "stars": 1015,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 4,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.1,
+      "updated_at": "2027-01-02T02:00:20Z",
+      "language": "TeX",
+      "topics": [
+        "latex",
+        "latex-template",
+        "lualatex",
+        "monography",
+        "msc",
+        "msc-template",
+        "msc-thesis-template",
+        "novathesis",
+        "phd",
+        "phd-template",
+        "phd-thesis-template",
+        "tex",
+        "thesis-template",
+        "unlthesis",
+        "xelatex"
+      ],
+      "category": "magic",
+      "hn_points": 3,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Nova the Squirrel – an open source NES platformer game",
+          "url": "https://github.com/NovaSquirrel/NovaTheSquirrel",
+          "points": 3
+        }
+      ],
+      "license": "LPPL-1.3c",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "http://joaomlourenco.github.io/novathesis/",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "stamparm/ipsum",
+      "name": "ipsum",
+      "description": "Daily feed of bad IPs (with blacklist hit scores)",
+      "url": "https://github.com/stamparm/ipsum",
+      "stars": 2478,
+      "growth24h": null,
+      "growth7d": 8,
+      "growth1d": 0,
+      "growth30d": 53,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.32,
+      "updated_at": "2027-01-02T02:04:34Z",
+      "language": null,
+      "topics": [
+        "blacklist",
+        "ipset",
+        "iptables",
+        "security",
+        "threats"
+      ],
+      "category": "magic",
+      "hn_points": 1,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "What does Hacker News think of ipsum: a daily feed of bad IPs",
+          "url": "https://github.com/stamparm/ipsum",
+          "points": 1
+        }
+      ],
+      "license": "Unlicense",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.sekuripy.hr/labs/ipsum/",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "hidden"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "monicahq/monica",
+      "name": "monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "url": "https://github.com/monicahq/monica",
+      "stars": 26454,
+      "growth24h": null,
+      "growth7d": 312,
+      "growth1d": 275,
+      "growth30d": 626,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.19,
+      "updated_at": "2027-01-02T01:59:43Z",
+      "language": "PHP",
+      "topics": [
+        "crm",
+        "family",
+        "friends",
+        "laravel",
+        "php",
+        "prm",
+        "social"
+      ],
+      "category": "magic",
+      "hn_points": 2390,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Ask HN: What do you use as your personal CRM?",
+          "url": "https://news.ycombinator.com/item?id=19650368",
+          "points": 38
+        },
+        {
+          "title": "Ask HN: As a hobbyist developer, what are the odds of getting hired as a pro?",
+          "url": "https://news.ycombinator.com/item?id=38178757",
+          "points": 5
+        },
+        {
+          "title": "Ask HN: Tool to assemble and archive communications from multiple platforms",
+          "url": "https://news.ycombinator.com/item?id=35206795",
+          "points": 3
+        },
+        {
+          "title": "Monica: Personal CRM. Remember everything about your friends, family and etc.",
+          "url": "https://github.com/monicahq/monica",
+          "points": 414
+        },
+        {
+          "title": "Monica – Personal CRM, Remember everything about friends and family",
+          "url": "https://github.com/monicahq/monica",
+          "points": 167
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.monicahq.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "freedns-my/freedns",
+      "name": "freedns",
+      "description": "Free second-level domain registry - plain PHP 8.2 + MySQL",
+      "url": "https://github.com/freedns-my/freedns",
+      "stars": 2536,
+      "growth24h": 521,
+      "growth7d": 139,
+      "growth1d": 2,
+      "growth30d": 2532,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 5.8,
+      "updated_at": "2027-01-02T01:59:17Z",
+      "language": "PHP",
+      "topics": [
+        "domain",
+        "domains",
+        "freedns",
+        "freedomain",
+        "freedomains"
+      ],
+      "category": "magic",
+      "hn_points": 321,
+      "hn_count": 9,
+      "hn_stories": [
+        {
+          "title": "Tell HN: I want out",
+          "url": "https://news.ycombinator.com/item?id=7928687",
+          "points": 238
+        },
+        {
+          "title": "Ask HN: What is a non-developer to do?",
+          "url": "https://news.ycombinator.com/item?id=1620264",
+          "points": 52
+        },
+        {
+          "title": "Ask HN: What is your purpose in life?",
+          "url": "https://news.ycombinator.com/item?id=784048",
+          "points": 14
+        },
+        {
+          "title": "Show HN: Making passive investing safer and better for everyone",
+          "url": "https://www.altsat.net/",
+          "points": 5
+        },
+        {
+          "title": "Ask HN: What is your impression about new friend list feature in Facebook?",
+          "url": "https://news.ycombinator.com/item?id=3008897",
+          "points": 5
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "freedns.my",
+      "discovery_lanes": [
+        "fresh",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "oppia/oppia",
+      "name": "oppia",
+      "description": "A free, online learning platform to make quality education accessible for all.",
+      "url": "https://github.com/oppia/oppia",
+      "stars": 7096,
+      "growth24h": null,
+      "growth7d": 19,
+      "growth1d": 0,
+      "growth30d": 91,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.27,
+      "updated_at": "2027-01-02T02:01:05Z",
+      "language": "Python",
+      "topics": [
+        "angular",
+        "appengine",
+        "appengine-python",
+        "education",
+        "hacktoberfest",
+        "interactive",
+        "javascript",
+        "learning",
+        "nonprofit",
+        "python",
+        "sdg",
+        "sdg-4",
+        "sdg4",
+        "sdgs",
+        "teaching",
+        "tutor",
+        "tutorials",
+        "typescript",
+        "web"
+      ],
+      "category": "magic",
+      "hn_points": 31,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Google Debuts Open Source Online Education Tool Oppia",
+          "url": "http://thenextweb.com/google/2014/02/27/google-debuts-online-education-tool-oppia-help-anyone-create-interactive-activities-teaching-others/#!xIzL9",
+          "points": 3
+        },
+        {
+          "title": "Google debuts online education tool Oppia",
+          "url": "http://thenextweb.com/google/2014/02/27/google-debuts-online-education-tool-oppia-help-anyone-create-interactive-activities-teaching-others/",
+          "points": 3
+        },
+        {
+          "title": "Oppia: a tool for creating interactive online activities from Google",
+          "url": "http://www.oppia.org",
+          "points": 2
+        },
+        {
+          "title": "Meet Oppia",
+          "url": "http://techcrunch.com/2014/02/26/meet-oppia-googles-new-open-source-project-that-lets-anyone-create-an-interactive-learning-experience/",
+          "points": 2
+        },
+        {
+          "title": "Oppia by Google",
+          "url": "https://www.oppia.org/",
+          "points": 2
+        }
+      ],
+      "license": "Apache-2.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://www.oppia.org",
+      "discovery_lanes": [
+        "active",
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "pelican/panel",
+      "name": "panel",
+      "description": "Free, open source game server management panel built on Laravel and Docker.",
+      "url": "https://github.com/pelican/panel",
+      "stars": 2534,
+      "growth24h": null,
+      "growth7d": 8,
+      "growth1d": 0,
+      "growth30d": 80,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.32,
+      "updated_at": "2027-01-02T01:27:40Z",
+      "language": "PHP",
+      "topics": [
+        "admin",
+        "docker",
+        "egg",
+        "filamentphp",
+        "free",
+        "game",
+        "game-panel",
+        "game-server-hosting",
+        "game-servers",
+        "hacktoberfest",
+        "laravel",
+        "management",
+        "opensource",
+        "panel",
+        "pelican",
+        "php",
+        "pterodactyl",
+        "self-hosted",
+        "selfhosted",
+        "server"
+      ],
+      "category": "fun",
+      "hn_points": 2,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Ask HN: How would you move a hobby WordPress blog to static, hosted on GH Pages?",
+          "url": "https://news.ycombinator.com/item?id=31375784",
+          "points": 2
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://pelican.dev",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Minglink/Antigravity-jailbreak",
+      "name": "Antigravity-jailbreak",
+      "description": "无限N代反重力破甲 v4.0.9 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases",
+      "url": "https://github.com/Minglink/Antigravity-jailbreak",
+      "stars": 2995,
+      "growth24h": null,
+      "growth7d": 898,
+      "growth1d": 62,
+      "growth30d": 2922,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 42.82,
+      "updated_at": "2027-01-02T01:53:47Z",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "armor",
+        "electron",
+        "jailbreak",
+        "open-source",
+        "reverse-engineering",
+        "windows"
+      ],
+      "category": "magic",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://openorigin.link/",
+      "discovery_lanes": [
+        "fresh"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "HFZL4444/agy-bili",
+      "name": "agy-bili",
+      "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-refresh, cursor-paged subtitles, hot/latest comment radar, and on-demand FFmpeg keyframes/audio/clips.",
+      "url": "https://github.com/HFZL4444/agy-bili",
+      "stars": 156,
+      "growth24h": null,
+      "growth7d": 139,
+      "growth1d": 18,
+      "growth30d": 156,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 817.65,
+      "updated_at": "2027-01-02T02:03:26Z",
+      "language": "Python",
+      "topics": [
+        "agy-plugin",
+        "ai-agent",
+        "antigravity",
+        "antigravity-plugin",
+        "bilibili",
+        "claude-code",
+        "codex",
+        "ffmpeg",
+        "mcp",
+        "mcp-server",
+        "plugin",
+        "python",
+        "subtitles"
+      ],
+      "category": "AI",
+      "hn_points": 37,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Ask HN: I am stateless – trouble learning from feedback",
+          "url": "https://news.ycombinator.com/item?id=30793197",
+          "points": 37
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://glama.ai/mcp/servers/HFZL4444/agy-bili",
+      "discovery_lanes": [
+        "fresh",
+        "active",
+        "hidden",
+        "prompts"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "Aero-by-AI/live-weights",
+      "name": "live-weights",
+      "description": "Edit the weights of a running local LLM (GGUF, llama.cpp or Gufo): live weight editor, debugger and interpretability tools. No retraining, no reload.",
+      "url": "https://github.com/Aero-by-AI/live-weights",
+      "stars": 334,
+      "growth24h": null,
+      "growth7d": 187,
+      "growth1d": 4,
+      "growth30d": 334,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 127.21,
+      "updated_at": "2027-01-02T02:01:23Z",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "activation-steering",
+        "ai-agents",
+        "ai-debugger",
+        "gguf",
+        "interpretability",
+        "llama-cpp",
+        "llm",
+        "llm-tools",
+        "local-llm",
+        "mcp",
+        "mechanistic-interpretability",
+        "mixture-of-experts",
+        "model-editing",
+        "qwen",
+        "recursive-self-improvement",
+        "rocm",
+        "strix-halo",
+        "weight-space-programming"
+      ],
+      "category": "AI",
+      "hn_points": 14,
+      "hn_count": 4,
+      "hn_stories": [
+        {
+          "title": "Cancer drug could help millions battling osteoporosis and mid-life weight gain",
+          "url": "https://www.uea.ac.uk/about/news/article/cancer-drug-could-help-millions-battling-osteoporosis-and-mid-life-weight-gain",
+          "points": 3
+        },
+        {
+          "title": "Live Weight Quantization",
+          "url": "https://akliluyirgalem.github.io/project/live-quantization/",
+          "points": 2
+        },
+        {
+          "title": "Moore’s Law Isn’t Dead: It’s Wrong – Long Live Wright’s Law",
+          "url": "https://ark-invest.com/research/wrights-law-2",
+          "points": 7
+        },
+        {
+          "title": "Weighing the Costs of the Cloud Against Dwindling Capital",
+          "url": "http://gigaom.com/2013/09/25/this-startup-life-weighing-the-costs-of-the-cloud-against-your-dwindling-capital/",
+          "points": 2
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://aero-by-ai.github.io/live-weights/demo/",
+      "discovery_lanes": [
+        "fresh"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "YIWANG3/AfterFrame",
+      "name": "AfterFrame",
+      "description": "Local-first photo library for Mac and Windows. Browse, cull and search thousands of photos and RAWs, find people and places on-device, and edit with LUTs, text, stickers, camera frames and collages. Agent-ready over MCP.",
+      "url": "https://github.com/YIWANG3/AfterFrame",
+      "stars": 349,
+      "growth24h": null,
+      "growth7d": 6,
+      "growth1d": 5,
+      "growth30d": 29,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.75,
+      "updated_at": "2027-01-02T02:02:36Z",
+      "language": "JavaScript",
+      "topics": [
+        "electron",
+        "exif",
+        "local-first",
+        "lut",
+        "macos",
+        "mcp",
+        "photo-editor",
+        "photo-library",
+        "photo-management",
+        "photography",
+        "raw",
+        "windows"
+      ],
+      "category": "AI",
+      "hn_points": 8,
+      "hn_count": 2,
+      "hn_stories": [
+        {
+          "title": "heap overflow in vp8_encode_frame after frame re-sizing",
+          "url": "https://bugs.chromium.org/p/chromium/issues/detail?id=1486441",
+          "points": 1
+        },
+        {
+          "title": "Stock market goes haywire after'fake news'reports on future of Trump tariff plan",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-tariffs-pause-report-stock-market-b2728866.html",
+          "points": 7
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://yiwang3.github.io/AfterFrame/",
+      "discovery_lanes": [
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "zapplyjobs/awesome-ml-internships-2027",
+      "name": "awesome-ml-internships-2027",
+      "description": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "stars": 481,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 6,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.42,
+      "updated_at": "2027-01-02T02:02:22Z",
+      "language": null,
+      "topics": [
+        "ai-internships",
+        "awesome-list",
+        "awesome-resources",
+        "data-science",
+        "data-science-internships",
+        "internships",
+        "machine-learning",
+        "machine-learning-internships"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://softwarejobs.dev/?ref=gh-awesome-ml-internships",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "XiHanFun/XiHan.BasicApp",
+      "name": "XiHan.BasicApp",
+      "description": "🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.",
+      "url": "https://github.com/XiHanFun/XiHan.BasicApp",
+      "stars": 318,
+      "growth24h": null,
+      "growth7d": 5,
+      "growth1d": 1,
+      "growth30d": 29,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.6,
+      "updated_at": "2027-01-02T02:04:57Z",
+      "language": "C#",
+      "topics": [
+        "abac",
+        "admin",
+        "rbac",
+        "vue",
+        "xihan"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://basicapp.docs.xihanfun.com",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "ai4protein/VenusFactory2",
+      "name": "VenusFactory2",
+      "description": "🏭 AI agent platform with skills for protein engineering, the noob-friendly AI tutorial tool for life science professionals. (ACL Demo2025, arXiv 2026) venusfactory.bio/",
+      "url": "https://github.com/ai4protein/VenusFactory2",
+      "stars": 258,
+      "growth24h": null,
+      "growth7d": 1,
+      "growth1d": 0,
+      "growth30d": 5,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.39,
+      "updated_at": "2027-01-02T02:02:21Z",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "database",
+        "fine-tuning",
+        "language-model",
+        "life-science",
+        "noob-friendly",
+        "protein",
+        "protein-science",
+        "skill",
+        "tutorial"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://venusfactory.bio/",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "xixihhhh/ai-short-drama-skill",
+      "name": "ai-short-drama-skill",
+      "description": "Dramake — Open-source AI short-drama director skill for Claude Code, Codex, Cursor & WorkBuddy. Script, character bible, storyboard, Wan 3 / Seedance 2.5 / MiniMax H3 routing, dubbing & offline QA | 文字转 AI 短剧开源导演 Skill",
+      "url": "https://github.com/xixihhhh/ai-short-drama-skill",
+      "stars": 168,
+      "growth24h": null,
+      "growth7d": 8,
+      "growth1d": 0,
+      "growth30d": 39,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 5.0,
+      "updated_at": "2027-01-02T02:02:40Z",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-filmmaking",
+        "ai-short-drama",
+        "ai-short-film",
+        "claude-code",
+        "codex",
+        "douyin",
+        "dramake",
+        "dubbing",
+        "hongguo-drama",
+        "minimax-h3",
+        "seedance-2",
+        "seedance-2-5",
+        "short-drama",
+        "storyboard",
+        "text-to-video",
+        "video-editing",
+        "video-generation",
+        "wan-3",
+        "workbuddy"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://xixihhhh.github.io/ai-short-drama-skill/",
+      "discovery_lanes": [
+        "active",
+        "hidden",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "lbedner/aegis-stack",
+      "name": "aegis-stack",
+      "description": "Generate full-stack Python apps you can hand to an agent and still understand. FastAPI, AI agents, and a built-in control plane. Contributors and their agents welcome.",
+      "url": "https://github.com/lbedner/aegis-stack",
+      "stars": 154,
+      "growth24h": null,
+      "growth7d": 2,
+      "growth1d": 0,
+      "growth30d": 4,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 1.32,
+      "updated_at": "2027-01-02T01:33:57Z",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "contributions-welcome",
+        "copier-template",
+        "fastapi",
+        "fastapi-starter",
+        "fastapi-template",
+        "flet",
+        "good-first-issue",
+        "htmx",
+        "langchain",
+        "llm",
+        "local-llm",
+        "mcp",
+        "ollama",
+        "project-generator",
+        "pydantic-ai",
+        "python",
+        "rag",
+        "self-hosted",
+        "voice-ai"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://aegis-stack.io",
+      "discovery_lanes": [
+        "selfhosted"
+      ],
+      "is_hidden_gem": true,
+      "is_rising_star": false,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "name": "context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 45648,
+      "growth24h": null,
+      "growth7d": 974,
+      "growth1d": 172,
+      "growth30d": 11098,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 2.18,
+      "updated_at": "2027-01-02T01:59:10Z",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "category": "AI",
+      "hn_points": 657,
+      "hn_count": 5,
+      "hn_stories": [
+        {
+          "title": "Show HN: Context Mode – 315 KB of MCP output becomes 5.4 KB in Claude Code",
+          "url": "https://github.com/mksglu/claude-context-mode",
+          "points": 84
+        },
+        {
+          "title": "Show HN: Context Mode – 315 KB of MCP output becomes 5.4 KB in Claude Code",
+          "url": "https://news.ycombinator.com/item?id=47158002",
+          "points": 1
+        },
+        {
+          "title": "Context Mode – An Open-Source MCP Server That Reduces AI Coding Context Usage",
+          "url": "https://github.com/mksglu/context-mode",
+          "points": 1
+        },
+        {
+          "title": "Show HN: Context Mode Insight – observability layer for AI coding agents",
+          "url": "https://context-mode.com/",
+          "points": 1
+        },
+        {
+          "title": "MCP server that reduces Claude Code context consumption by 98%",
+          "url": "https://mksg.lu/blog/context-mode",
+          "points": 570
+        }
+      ],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://contextmode.ai/engine",
+      "discovery_lanes": [
+        "rising",
+        "prompts"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "InukaAsith/TwinDesk",
+      "name": "TwinDesk",
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "stars": 8775,
+      "growth24h": null,
+      "growth7d": 821,
+      "growth1d": 49,
+      "growth30d": 3377,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 10.32,
+      "updated_at": "2027-01-02T02:05:00Z",
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "apple-ecosystem",
+        "connect",
+        "electron",
+        "file-sharing",
+        "intel-unison-alternative",
+        "ios",
+        "ios-windows",
+        "kde-connect-alternative",
+        "kvm",
+        "linux",
+        "macbook",
+        "macos",
+        "mouse-sharing",
+        "phone-link-alternative",
+        "productivity",
+        "screen-sharing",
+        "sidecar-alternative",
+        "synergy-alternative",
+        "windows"
+      ],
+      "category": "productivity",
+      "hn_points": 20,
+      "hn_count": 20,
+      "hn_stories": [
+        {
+          "title": "Twitter Unveils the Twindex, a New Political Index",
+          "url": "http://bits.blogs.nytimes.com/2012/08/01/twitter-unveils-the-twindex-a-new-political-index/",
+          "points": 5
+        },
+        {
+          "title": "Flu is expected to flare up in U.S. this Winter, raising fears of a 'twindemic'",
+          "url": "https://text.npr.org/1124311571",
+          "points": 3
+        },
+        {
+          "title": "Twinder – the App that lets you find your long lost twin",
+          "url": "http://gotwinder.com/",
+          "points": 2
+        },
+        {
+          "title": "Return of the flu: EU faces threat of prolonged 'twindemic'",
+          "url": "https://www.reuters.com/world/europe/return-flu-eu-faces-threat-prolonged-twindemic-2022-01-17/",
+          "points": 2
+        },
+        {
+          "title": "Fears of 'twindemic' recede as US influenza rates stay low",
+          "url": "https://www.theguardian.com/society/2021/jan/09/flu-covid-twindemic-us-fears-recede-influenza",
+          "points": 2
+        }
+      ],
+      "license": "GPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://twindesk.org",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "koodo-reader/koodo-reader",
+      "name": "koodo-reader",
+      "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
+      "url": "https://github.com/koodo-reader/koodo-reader",
+      "stars": 29413,
+      "growth24h": null,
+      "growth7d": 125,
+      "growth1d": 41,
+      "growth30d": 433,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 0.43,
+      "updated_at": "2027-01-02T01:57:19Z",
+      "language": "JavaScript",
+      "topics": [
+        "book",
+        "cb7",
+        "cbr",
+        "cbt",
+        "cbz",
+        "comic",
+        "docx",
+        "ebook",
+        "epub",
+        "fb2",
+        "html",
+        "markdown",
+        "mobi",
+        "pdf",
+        "reader",
+        "rtf",
+        "txt",
+        "xml"
+      ],
+      "category": "practical",
+      "hn_points": 3,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "Koodo Reader – A cross-platform eBook reader",
+          "url": "https://github.com/koodo-reader/koodo-reader",
+          "points": 3
+        }
+      ],
+      "license": "AGPL-3.0",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://koodoreader.com",
+      "discovery_lanes": [
+        "rising"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": false,
+      "quality_score": 93,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "zhitongblog/solomd",
+      "name": "solomd",
+      "description": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
+      "url": "https://github.com/zhitongblog/solomd",
+      "stars": 2089,
+      "growth24h": null,
+      "growth7d": 65,
+      "growth1d": 12,
+      "growth30d": 285,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 3.21,
+      "updated_at": "2027-01-02T02:00:14Z",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "android",
+        "autogit",
+        "byok",
+        "cross-platform",
+        "ios",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "mcp-server",
+        "mdzip",
+        "note-taking",
+        "obsidian-alternative",
+        "tauri",
+        "typora-alternative",
+        "vue",
+        "whiteboard",
+        "wikilinks"
+      ],
+      "category": "AI",
+      "hn_points": 1,
+      "hn_count": 1,
+      "hn_stories": [
+        {
+          "title": "SoloMD: Open-Source Markdown Editor for macOS, Windows, Linux, Android, and iOS",
+          "url": "https://github.com/zhitongblog/solomd",
+          "points": 1
+        }
+      ],
+      "license": "MIT",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://solomd.app",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "prompts",
+        "skills"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    },
+    {
+      "full_name": "kajisho5/ffmpeg-skill",
+      "name": "ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "stars": 20111,
+      "growth24h": null,
+      "growth7d": 1271,
+      "growth1d": 229,
+      "growth30d": 6067,
+      "growth_source": "GitHub daily star history",
+      "star_growth_rate7d": 6.75,
+      "updated_at": "2027-01-02T02:03:39Z",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "whisper"
+      ],
+      "category": "AI",
+      "hn_points": 0,
+      "hn_count": 0,
+      "hn_stories": [],
+      "license": "NOASSERTION",
+      "source": "GitHub Search",
+      "directory_sources": [],
+      "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
+      "discovery_lanes": [
+        "active",
+        "rising",
+        "skills"
+      ],
+      "is_hidden_gem": false,
+      "is_rising_star": true,
+      "quality_score": 95,
+      "quality_flags": [],
+      "review_status": "needs_human_verification",
+      "safe_to_download": false,
+      "video_angle": "用一个具体任务演示它如何节省时间、降低成本或替代复杂操作。",
+      "verification_note": "发布前需亲自安装/试用，核对官网、价格、系统要求与中文平台内容。"
+    }
+  ]
+}
